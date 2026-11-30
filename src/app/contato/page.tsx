@@ -92,7 +92,7 @@ export default function ContatoPage() {
                 <dt className="label text-[0.75rem] text-gold-600">Endereço</dt>
                 <dd className="t-body mt-2 text-navy-900/85">
                   <address className="not-italic">
-                    Av. Marechal Tito, 677, 1º andar, sala 23
+                    Av. Marechal Tito, 677, 1º andar, conjunto 23
                     <br />
                     {BUSINESS.district}, {BUSINESS.city}/{BUSINESS.region}, CEP{" "}
                     {BUSINESS.postalCode}

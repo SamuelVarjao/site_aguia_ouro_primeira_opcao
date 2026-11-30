@@ -76,7 +76,7 @@ const jsonLd = {
   sameAs: [INSTAGRAM.url, FACEBOOK_URL, TIKTOK_URL],
   address: {
     "@type": "PostalAddress",
-    streetAddress: "Av. Marechal Tito, 677, 1º andar, sala 23",
+    streetAddress: "Av. Marechal Tito, 677, 1º andar, conjunto 23",
     addressLocality: BUSINESS.city,
     addressRegion: BUSINESS.region,
     postalCode: BUSINESS.postalCode,

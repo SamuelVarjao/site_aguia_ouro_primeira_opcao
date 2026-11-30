@@ -8,7 +8,7 @@ export const BUSINESS = {
   legalName: "Farmácia Águia de Ouro LTDA",
   cnpj: "58.593.096/0001-29", // corrigido: o site atual mostra ".0001-29"
   foundingDate: "1988",
-  street: "Av. Marechal Tito, 677, 1º andar, sala 23",
+  street: "Av. Marechal Tito, 677, 1º andar, conjunto 23",
   district: "São Miguel Paulista",
   city: "São Paulo",
   region: "SP",

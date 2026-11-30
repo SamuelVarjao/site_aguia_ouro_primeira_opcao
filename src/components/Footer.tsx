@@ -119,7 +119,7 @@ export default function Footer() {
           <Reveal>
             <h2 className="eyebrow eyebrow-light">Contato</h2>
             <address className="t-small mt-4 text-white/75 not-italic">
-              Av. Marechal Tito, 677, 1º andar, sala 23
+              Av. Marechal Tito, 677, 1º andar, conjunto 23
               <br />
               {BUSINESS.district}, {BUSINESS.city}/{BUSINESS.region}, CEP{" "}
               {BUSINESS.postalCode}

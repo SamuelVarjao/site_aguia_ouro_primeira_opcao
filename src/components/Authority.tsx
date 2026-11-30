@@ -15,17 +15,17 @@ const POINTS: Array<{ Icon: LucideIcon; title: string; text: string }> = [
   {
     Icon: ClipboardCheck,
     title: "Conferência farmacêutica",
-    text: "Nenhuma fórmula é manipulada sem passar pela análise de uma farmacêutica. É como fazemos há 38 anos.",
+    text: "Nenhuma fórmula é manipulada sem passar pela análise de uma farmacêutica. É o nosso compromisso há 38 anos.",
   },
   {
     Icon: FileCheck2,
     title: "Matéria-prima com laudo",
-    text: "Trabalhamos apenas com fornecedores qualificados, seguindo rigorosamente as normas da Anvisa. Cada lote chega com laudo de análise e é conferido na entrada.",
+    text: "Trabalhamos com fornecedores qualificados, que fornecem laudos de matérias-primas certificadas, garantindo a qualidade dos nossos ativos. Ativos patenteados, com selo de autenticidade, são recebidos e conferidos ao chegar na loja, para garantir sua total segurança.",
   },
   {
     Icon: Scale,
     title: "Registro de cada etapa",
-    text: "Cada etapa do processo tem documentação, e todo produto manipulado recebe registro de rastreabilidade. Se precisar conferir uma fórmula daqui a dois anos, está tudo guardado.",
+    text: "Conferência detalhada do seu receituário ou pedido e pesagem dos insumos em balança analítica. Análise e conferência final do processo realizado em todas as etapas da fórmula manipulada.",
   },
 ];
 
@@ -102,11 +102,12 @@ export default function Authority() {
                 </span>
               </p>
               <p className="t-body measure mt-8 text-white/80">
-                Antes de qualquer procedimento, a farmacêutica confere as doses
-                e a compatibilidade entre os ativos. Se houver necessidade,
-                conversamos com o prescritor para as devidas correções. Depois
-                de pesada e manipulada, a prescrição é conferida outra vez:
-                doses, forma farmacêutica, interações, incompatibilidades.
+                Antes de qualquer procedimento, a farmacêutica confere as doses,
+                a compatibilidade entre os ativos e a validade do receituário.
+                Se houver necessidade, conversamos com o prescritor para as
+                devidas correções. Depois de pesada e manipulada, a prescrição é
+                conferida outra vez — doses, forma farmacêutica, interações,
+                incompatibilidades — na conferência final.
               </p>
               <a
                 href={url("/quem-somos/")}

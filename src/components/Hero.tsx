@@ -78,7 +78,8 @@ export default function Hero() {
           className="t-small hero-enter mt-6 text-navy-900/65"
           style={{ animationDelay: "340ms" }}
         >
-          Av. Marechal Tito, 677 · Seg a sex, 8h30 às 17h30 · Sáb, 9h às 13h
+          Av. Marechal Tito, 677, conjunto 23 · Seg a sex, 8h30 às 17h30 · Sáb,
+          9h às 13h
         </p>
       </div>
 

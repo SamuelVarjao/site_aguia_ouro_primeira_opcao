@@ -4,18 +4,25 @@ import {
   Scale,
   type LucideIcon,
 } from "lucide-react";
+import type { ReactNode } from "react";
 import Chalk from "./Chalk";
 import CtaLink from "./CtaLink";
 import Drawing from "./Drawing";
+import IdadeFarmacia from "./IdadeFarmacia";
 import Reveal from "./Reveal";
 import { url } from "@/lib/base-path";
 import { WHATSAPP_LINKS } from "@/lib/site";
 
-const POINTS: Array<{ Icon: LucideIcon; title: string; text: string }> = [
+const POINTS: Array<{ Icon: LucideIcon; title: string; text: ReactNode }> = [
   {
     Icon: ClipboardCheck,
     title: "Conferência farmacêutica",
-    text: "Nenhuma fórmula é manipulada sem passar pela análise de uma farmacêutica. É o nosso compromisso há 38 anos.",
+    text: (
+      <>
+        Nenhuma fórmula é manipulada sem passar pela análise de uma
+        farmacêutica. É o nosso compromisso há <IdadeFarmacia />.
+      </>
+    ),
   },
   {
     Icon: FileCheck2,
@@ -43,6 +50,7 @@ export default function Authority() {
           <div className="relative bg-pastel-gold px-6 pt-24 pb-10 sm:px-10 md:px-14 md:pt-16 md:pb-16">
             <Drawing
               name="estetoscopio"
+              decorativo
               sizes="(min-width: 768px) 300px, 150px"
               className="absolute -top-10 right-2 w-[150px] rotate-[8deg] md:-top-16 md:right-6 md:w-[220px] lg:-top-20 lg:right-10 lg:w-[300px]"
             />
@@ -126,6 +134,7 @@ export default function Authority() {
               />
               <Drawing
                 name="manipulacao"
+                alt="Mãos com luvas vertendo a fórmula no gral, sobre a balança de precisão"
                 sizes="(min-width: 1024px) 680px, 100vw"
                 className="w-full lg:scale-[1.12]"
               />

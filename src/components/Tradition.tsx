@@ -1,5 +1,6 @@
 import Chalk from "./Chalk";
 import Drawing from "./Drawing";
+import IdadeFarmacia from "./IdadeFarmacia";
 import Reveal from "./Reveal";
 import { url } from "@/lib/base-path";
 
@@ -28,7 +29,7 @@ export default function Tradition() {
             <div className="relative aspect-square overflow-hidden bg-pastel-gray sm:aspect-[4/5]">
               <Drawing
                 name="fundador"
-                alt="Ilustração em giz de Antônio Cesar, fundador da farmácia, sorrindo apoiado no balcão"
+                alt="Antônio Cesar, fundador da farmácia, sorrindo apoiado no balcão"
                 sizes="(min-width: 1024px) 380px, 80vw"
                 className="absolute bottom-0 left-1/2 h-[94%] w-auto max-w-[86%] -translate-x-1/2 object-contain object-bottom"
               />
@@ -43,7 +44,7 @@ export default function Tradition() {
             <div className="absolute -bottom-10 left-1/2 w-[64%] -translate-x-1/2 rotate-[-5deg] bg-paper px-4 py-3 shadow-lg sm:left-auto sm:-right-8 sm:w-[58%] sm:translate-x-0">
               <Drawing
                 name="logo_antiga"
-                alt="Logo antigo da farmácia: Águia de Ouro, desde 1988"
+                alt="Logo antigo da Farmácia Águia de Ouro, usado desde 1988"
                 sizes="260px"
                 className="w-full"
               />
@@ -74,7 +75,7 @@ export default function Tradition() {
             </p>
 
             <p className="t-body measure mt-5 text-navy-900/80">
-              Passados trinta e oito anos, a farmácia segue com o mesmo sonho:
+              Depois de <IdadeFarmacia />, a farmácia segue com o mesmo sonho:
               manipular com excelência. Boa parte de quem chega hoje veio
               porque a mãe ou a avó já confiava em nós.
             </p>

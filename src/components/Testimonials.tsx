@@ -1,45 +1,35 @@
-import { Star } from "lucide-react";
 import Chalk from "./Chalk";
 import Drawing from "./Drawing";
 import Reveal from "./Reveal";
+import { GOOGLE_PROFILE } from "@/lib/site";
 
 /**
  * Avaliações reais do perfil da farmácia no Google Maps, conferidas
  * manualmente (nome abreviado para reduzir exposição de dado pessoal).
- * Atualizar de tempos em tempos — não há integração automática.
+ *
+ * O que NÃO fica aqui: nota média, estrelas e quantidade de avaliações. Esses
+ * números mudam sozinhos no Google e, escritos no código, viram informação
+ * desatualizada que ninguém consegue conferir. Quem quiser o número atual
+ * clica em "Ver todas as avaliações no Google", logo abaixo dos cartões.
  */
 const REVIEWS = [
   {
     name: "Fernanda P.",
-    meta: "10 avaliações",
     text: "Sempre fui muito bem atendida. Um dos melhores preços da região de São Miguel Paulista. Moro em Guarulhos e mesmo assim só compro com eles. Peço tudo pelo WhatsApp e recebo em casa. Super indico.",
   },
   {
     name: "Jennifer A.",
-    meta: "11 avaliações",
     text: "O atendimento é sempre atencioso e profissional, garantindo que cada necessidade seja atendida com cuidado e precisão. A qualidade dos produtos e a pontualidade na entrega fazem toda a diferença. Cliente fiel!",
   },
   {
     name: "Valderez R.",
-    meta: "9 avaliações",
     text: "É uma excelente farmácia, tudo que preciso faço com eles. Me atendem muito bem pelo WhatsApp e só vou retirar. Para mim, a melhor. Sempre.",
   },
   {
     name: "Ana C.",
-    meta: "6 avaliações",
     text: "Farmácia nota 10! Ótimo atendimento, produtos de qualidade, não tenho o que reclamar. Do WhatsApp ao presencial, vocês estão de parabéns.",
   },
 ] as const;
-
-function Stars({ className = "" }: { className?: string }) {
-  return (
-    <span className={`flex gap-0.5 ${className}`} aria-hidden="true">
-      {Array.from({ length: 5 }).map((_, i) => (
-        <Star key={i} className="size-4 fill-gold-400 text-gold-600" />
-      ))}
-    </span>
-  );
-}
 
 /** Cor do monograma alterna entre os três pastéis. */
 const AVATAR = ["bg-pastel-navy", "bg-pastel-gold", "bg-pastel-gray"];
@@ -51,6 +41,7 @@ export default function Testimonials() {
         <Reveal className="text-center">
           <Drawing
             name="like"
+            decorativo
             sizes="96px"
             className="mx-auto h-20 w-auto -rotate-6 md:h-24"
           />
@@ -99,14 +90,45 @@ export default function Testimonials() {
                     <p className="label text-[0.75rem] text-navy-900">
                       {review.name}
                     </p>
-                    <p className="t-small text-navy-900/60">{review.meta}</p>
+                    <p className="t-small text-navy-900/60">
+                      Avaliação no Google
+                    </p>
                   </div>
-                  <Stars className="ml-auto hidden sm:flex md:hidden lg:flex" />
                 </div>
               </Reveal>
             ))}
           </ul>
         </div>
+
+        {/* As avaliações completas, e a nota atual, ficam no próprio Google:
+            é lá que elas são verificáveis. */}
+        <Reveal className="mt-12 flex flex-col items-center gap-5 md:mt-16">
+          <a
+            href={GOOGLE_PROFILE.url}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Ver todas as avaliações no Google (abre em nova aba)"
+            data-ga-event="avaliacoes_google"
+            data-ga-origem="depoimentos-ver-todas"
+            className="btn btn-navy w-full sm:w-auto"
+          >
+            Ver todas as avaliações no Google
+          </a>
+
+          {GOOGLE_PROFILE.reviewUrl ? (
+            <a
+              href={GOOGLE_PROFILE.reviewUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Avalie a farmácia no Google (abre em nova aba)"
+              data-ga-event="avaliar_google"
+              data-ga-origem="depoimentos-avaliar"
+              className="link-chalk t-small font-semibold text-navy-900"
+            >
+              Avalie a farmácia no Google
+            </a>
+          ) : null}
+        </Reveal>
       </div>
     </section>
   );

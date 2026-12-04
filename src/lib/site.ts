@@ -7,7 +7,8 @@ export const BUSINESS = {
   name: "Farmácia Águia de Ouro",
   legalName: "Farmácia Águia de Ouro LTDA",
   cnpj: "58.593.096/0001-29", // corrigido: o site atual mostra ".0001-29"
-  foundingDate: "1988",
+  /** Data completa — o JSON-LD e o cálculo da idade leem daqui. */
+  foundingDate: "1988-02-02",
   street: "Av. Marechal Tito, 677, 1º andar, conjunto 23",
   district: "São Miguel Paulista",
   city: "São Paulo",
@@ -23,6 +24,11 @@ export const BUSINESS = {
     weekdays: "Segunda a sexta, 8h30 às 17h30",
     saturday: "Sábado, 9h às 13h",
   },
+  /**
+   * Coordenadas do ponto, lidas da própria URL do perfil no Google Maps
+   * (`@-23.4937913,-46.4387785` / `!3d...!4d...`). Não são estimadas.
+   */
+  geo: { latitude: -23.4937913, longitude: -46.4387785 },
   pharmacist: {
     name: "Midiã Castro Varjão de Melo",
     crf: "CRF-SP 44084",
@@ -51,14 +57,82 @@ export const FACEBOOK_URL =
 export const TIKTOK_URL = "https://www.tiktok.com/@farmcia.guia.de.o";
 
 /**
- * Avaliações do perfil no Google Maps. Conferido manualmente em 17/09/2026 —
- * não é automático, então rating/count pedem atualização periódica.
+ * Perfil da farmácia no Google. Só links — nada de nota média ou contagem de
+ * avaliações fixada no código: esses números mudam sozinhos e, publicados
+ * pelo próprio negócio, não são verificáveis (o Google também não aceita
+ * AggregateRating sobre si mesmo).
  */
-export const GOOGLE_REVIEWS = {
-  ratingValue: "4.5",
-  reviewCount: "182",
-  bestRating: "5",
+export const GOOGLE_PROFILE = {
+  /** Perfil público: usado no botão "ver todas" e no `hasMap` do JSON-LD. */
   url: "https://www.google.com/maps/place/Farm%C3%A1cia+%C3%81guia+de+Ouro/@-23.4937913,-46.4387785,17z/data=!4m6!3m5!1s0x94ce63df37366f6d:0xfc6d7bd6176c9053!8m2!3d-23.4937913!4d-46.4387785!16s%2Fg%2F1tdd1twx",
+  /**
+   * TODO(pendente): link direto do formulário "escrever avaliação".
+   *
+   * Ele tem a forma
+   * `https://search.google.com/local/writereview?placeid=ChIJ...`, e o
+   * `placeid` não dá para deduzir a partir da URL do perfil acima — ela traz
+   * o CID (`0x94ce63df37366f6d:0xfc6d7bd6176c9053`), que é outro
+   * identificador. Para pegar o valor certo: abrir o perfil no Google
+   * Business Profile > "Peça avaliações" (o link copiado já vem pronto),
+   * ou usar o Place ID Finder do Google Maps Platform.
+   *
+   * Enquanto estiver `null`, o link secundário "Avalie a farmácia no Google"
+   * simplesmente não é renderizado — ninguém vê um link quebrado.
+   */
+  reviewUrl: null as string | null,
+} as const;
+
+/**
+ * Região atendida, para o `areaServed` do JSON-LD. O site diz "Entregamos em
+ * São Paulo" (passo a passo da home) e "entrega em São Paulo" (Serviços):
+ * é a cidade inteira, não um recorte de bairros.
+ */
+export const AREA_ATENDIDA = {
+  name: "São Paulo",
+  sameAs: "https://pt.wikipedia.org/wiki/S%C3%A3o_Paulo",
+} as const;
+
+/**
+ * Responsáveis técnicas. Mesma lista para a página Quem Somos e para as
+ * entidades `Person` do JSON-LD — o `slug` vira a âncora do `@id`.
+ */
+export const FARMACEUTICAS = [
+  {
+    slug: "midia-varjao",
+    /** Como aparece na página (nome curto). */
+    displayName: "Dra. Midiã Varjão",
+    /** Nome completo, para o schema.org. */
+    fullName: "Midiã Castro Varjão de Melo",
+    honorificPrefix: "Dra.",
+    jobTitle: "Farmacêutica Responsável Técnica",
+    crfNumber: "44084",
+    crf: "CRF-SP 44084",
+    formacao: [
+      "2007 · Graduação em Farmácia",
+      "2010 · Pós-graduação em Manipulação Magistral Alopática",
+      "2017 · Pós-graduação em Farmácia Clínica",
+    ],
+  },
+  {
+    slug: "juliana-araujo",
+    displayName: "Dra. Juliana Araujo",
+    fullName: "Juliana Araujo",
+    honorificPrefix: "Dra.",
+    jobTitle: "Farmacêutica",
+    crfNumber: "48533",
+    crf: "CRF-SP 48533",
+    formacao: [
+      "2009 · Graduação em Farmácia",
+      "2014 · Pós-graduação em Farmacologia Clínica e Farmacoterapia",
+      "2026 · Pós-graduação em Medicina Funcional Integrativa",
+    ],
+  },
+] as const;
+
+/** Conselho que emite o registro das farmacêuticas (`recognizedBy`). */
+export const CRF_SP = {
+  name: "Conselho Regional de Farmácia do Estado de São Paulo",
+  url: "https://www.crfsp.org.br/",
 } as const;
 
 function whatsappUrl(text: string): string {

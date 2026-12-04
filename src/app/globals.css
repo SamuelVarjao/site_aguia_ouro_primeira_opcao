@@ -22,10 +22,19 @@
   --color-board: #0a1150;
 
   /* Dourado em rampa (mesmo matiz):
-       gold-400 -> preenchimentos e texto SOBRE NAVY  (7,85:1)
-       gold-600 -> texto SOBRE CLARO e bordas         (4,68:1 no branco) */
+       gold-400 -> preenchimentos e texto SOBRE NAVY
+                   (7,85:1 no navy-900, 7,15:1 na lousa)
+       gold-600 -> texto SOBRE CLARO e bordas
+
+     O gold-600 era #8a7138 e reprovava no contraste: a eyebrow, que é texto
+     pequeno (0,72rem), ficava em 4,43:1 sobre o papel — o Lighthouse apontou,
+     e sobre os pastéis era pior ainda, 3,7:1. Este valor é o mesmo matiz um
+     pouco mais fechado, e passa no AA (4,5:1) em TODOS os fundos claros do
+     site: papel 5,53 · branco 5,82 · pastel dourado 4,60 · pastel navy 4,58 ·
+     pastel cinza 4,66. Mexer aqui conserta de uma vez a eyebrow, os rótulos
+     da página de contato e a numeração dos serviços. */
   --color-gold-400: #bfa364;
-  --color-gold-600: #8a7138;
+  --color-gold-600: #7a622c;
 
   /* Pastéis — os três "quadrados" de fundo. Texto navy passa AAA em todos. */
   --color-pastel-navy: #dfe4f3;
@@ -132,7 +141,8 @@
   .t-quote {
     font-family: var(--font-serif);
     font-weight: 380;
-    font-variation-settings: "SOFT" 50, "WONK" 0;
+    /* Só SOFT: o WONK saiu também da lista de eixos em layout.tsx. */
+    font-variation-settings: "SOFT" 50;
   }
 
   .t-display {

@@ -86,7 +86,7 @@ export default function QuemSomosPage() {
               />
               <div className="relative rotate-1 bg-white p-3 pb-12 shadow-lg md:p-4 md:pb-14">
                 <Photo
-                  src="/img/fundador-1988.jpg"
+                  src="fundador-1988.jpg"
                   alt="Antônio Cesar no laboratório da farmácia, nos primeiros anos"
                   hint="Foto histórica, 16:9, sem filtro"
                   sizes="(min-width: 1024px) 45vw, (min-width: 640px) 512px, 92vw"
@@ -154,7 +154,7 @@ export default function QuemSomosPage() {
               />
               <div className="relative grid gap-4 lg:gap-5">
                 <Photo
-                  src="/img/lab-manipulacao.jpg"
+                  src="lab-manipulacao.jpg"
                   alt="Farmacêutica preparando cápsulas na encapsuladora do laboratório"
                   hint="Foto do laboratório, 3:2"
                   sizes="(min-width: 1024px) 50vw, 92vw"
@@ -162,14 +162,14 @@ export default function QuemSomosPage() {
                 />
                 <div className="grid grid-cols-2 gap-4 lg:gap-5">
                   <Photo
-                    src="/img/lab-balanca.jpg"
+                    src="lab-balanca.jpg"
                     alt="Balança de precisão e gral de porcelana na bancada de pesagem"
                     hint="Foto do laboratório, 4:3"
                     sizes="(min-width: 1024px) 25vw, 45vw"
                     className="aspect-4/3"
                   />
                   <Photo
-                    src="/img/lab-paramentacao.jpg"
+                    src="lab-paramentacao.jpg"
                     alt="Entrada da área de paramentação e do laboratório de antibióticos"
                     hint="Foto do laboratório, 4:3"
                     sizes="(min-width: 1024px) 25vw, 45vw"

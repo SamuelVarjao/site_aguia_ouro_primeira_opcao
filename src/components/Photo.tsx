@@ -1,13 +1,13 @@
-import Image from "next/image";
-import { url } from "@/lib/base-path";
+import ResponsiveImage, { type ArquivoImagem } from "./ResponsiveImage";
 
 type Props = {
   /**
-   * Caminho em /public/img. `null` renderiza um placeholder com a proporção
-   * final — nada de banco de imagens: foto genérica de laboratório destrói
-   * exatamente a credibilidade que a seção existe para construir.
+   * Nome do arquivo em /img, como no manifesto de imagens. `null` renderiza um
+   * placeholder com a proporção final — nada de banco de imagens: foto genérica
+   * de laboratório destrói exatamente a credibilidade que a seção existe para
+   * construir.
    */
-  src: string | null;
+  src: ArquivoImagem | null;
   alt: string;
   /** Descrição da foto que falta, visível no placeholder. */
   hint: string;
@@ -30,11 +30,11 @@ export default function Photo({
       className={`photo-frame relative overflow-hidden rounded-card shadow-sm ${className ?? ""}`}
     >
       {src ? (
-        <Image
-          src={url(src)}
+        <ResponsiveImage
+          arquivo={src}
           alt={alt}
-          fill
           sizes={sizes}
+          preencher
           className={`object-cover ${imgClassName ?? ""}`}
         />
       ) : (

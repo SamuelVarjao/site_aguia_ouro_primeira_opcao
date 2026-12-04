@@ -1,0 +1,226 @@
+{
+  "desenhos/blog.webp": {
+    "largura": 1200,
+    "altura": 1113,
+    "formato": "webp",
+    "larguras": [
+      96,
+      160,
+      240,
+      320,
+      400
+    ]
+  },
+  "desenhos/estetoscopio.webp": {
+    "largura": 1200,
+    "altura": 955,
+    "formato": "webp",
+    "larguras": [
+      96,
+      160,
+      240,
+      320,
+      400,
+      480,
+      560,
+      640
+    ]
+  },
+  "desenhos/frasco.webp": {
+    "largura": 1200,
+    "altura": 1200,
+    "formato": "webp",
+    "larguras": [
+      96,
+      160,
+      240,
+      320,
+      400,
+      480,
+      560,
+      640,
+      720,
+      800,
+      960
+    ]
+  },
+  "desenhos/fundador.webp": {
+    "largura": 749,
+    "altura": 1200,
+    "formato": "webp",
+    "larguras": [
+      96,
+      160,
+      240,
+      320,
+      400,
+      480,
+      560,
+      640,
+      720,
+      749
+    ]
+  },
+  "desenhos/like.webp": {
+    "largura": 973,
+    "altura": 1200,
+    "formato": "webp",
+    "larguras": [
+      96,
+      160,
+      240,
+      320,
+      400,
+      480,
+      560,
+      640,
+      720
+    ]
+  },
+  "desenhos/logo_antiga.webp": {
+    "largura": 1200,
+    "altura": 527,
+    "formato": "webp",
+    "larguras": [
+      96,
+      160,
+      240,
+      320,
+      400,
+      480,
+      560,
+      640,
+      720
+    ]
+  },
+  "desenhos/manipulacao.webp": {
+    "largura": 1200,
+    "altura": 720,
+    "formato": "webp",
+    "larguras": [
+      96,
+      160,
+      240,
+      320,
+      400,
+      480,
+      560,
+      640,
+      720,
+      800,
+      960,
+      1120,
+      1200
+    ]
+  },
+  "desenhos/pote_capsula.webp": {
+    "largura": 732,
+    "altura": 1200,
+    "formato": "webp",
+    "larguras": [
+      96,
+      160,
+      240,
+      320,
+      400,
+      480,
+      560,
+      640,
+      720
+    ]
+  },
+  "desenhos/selo_qualidade.webp": {
+    "largura": 1200,
+    "altura": 1093,
+    "formato": "webp",
+    "larguras": [
+      96,
+      160,
+      240,
+      320,
+      400
+    ]
+  },
+  "fundador-1988.jpg": {
+    "largura": 870,
+    "altura": 461,
+    "formato": "webp",
+    "larguras": [
+      96,
+      160,
+      240,
+      320,
+      400,
+      480,
+      560,
+      640,
+      720,
+      800,
+      870
+    ]
+  },
+  "lab-balanca.jpg": {
+    "largura": 1600,
+    "altura": 1218,
+    "formato": "webp",
+    "larguras": [
+      96,
+      160,
+      240,
+      320,
+      400,
+      480,
+      560,
+      640,
+      720
+    ]
+  },
+  "lab-manipulacao.jpg": {
+    "largura": 1600,
+    "altura": 1200,
+    "formato": "webp",
+    "larguras": [
+      96,
+      160,
+      240,
+      320,
+      400,
+      480,
+      560,
+      640,
+      720,
+      800,
+      960,
+      1120,
+      1200,
+      1440
+    ]
+  },
+  "lab-paramentacao.jpg": {
+    "largura": 1600,
+    "altura": 1462,
+    "formato": "webp",
+    "larguras": [
+      96,
+      160,
+      240,
+      320,
+      400,
+      480,
+      560,
+      640,
+      720
+    ]
+  },
+  "logo-marca.png": {
+    "largura": 900,
+    "altura": 649,
+    "formato": "webp",
+    "larguras": [
+      96,
+      160,
+      240,
+      320
+    ]
+  }
+}

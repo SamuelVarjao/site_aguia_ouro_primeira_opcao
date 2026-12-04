@@ -30,7 +30,7 @@ export default function Tradition() {
               <Drawing
                 name="fundador"
                 alt="Antônio Cesar, fundador da farmácia, sorrindo apoiado no balcão"
-                sizes="(min-width: 1024px) 380px, 80vw"
+                sizes="(min-width: 1024px) 340px, 58vw"
                 className="absolute bottom-0 left-1/2 h-[94%] w-auto max-w-[86%] -translate-x-1/2 object-contain object-bottom"
               />
               <Chalk

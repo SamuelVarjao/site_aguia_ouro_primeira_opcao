@@ -103,6 +103,7 @@ export default function Hero() {
 
         <Drawing
           name="frasco"
+          alt="Frasco de laboratório graduado com uma fórmula em preparo"
           priority
           sizes="(min-width: 768px) 420px, 54vw"
           className="float-slow absolute bottom-0 left-1/2 w-[54%] -translate-x-1/2 md:w-[48%]"
@@ -111,7 +112,11 @@ export default function Hero() {
           className="float-slower absolute bottom-[6%] left-[2%] w-[18%] md:left-[8%] md:w-[17%]"
           style={{ "--r": "-12deg" } as React.CSSProperties}
         >
-          <Drawing name="pote_capsula" sizes="(min-width: 768px) 150px, 18vw" />
+          <Drawing
+            name="pote_capsula"
+            decorativo
+            sizes="(min-width: 768px) 150px, 18vw"
+          />
         </div>
         <div
           className="float-slower absolute top-[12%] right-[2%] w-[21%] md:right-[10%] md:w-[19%]"
@@ -119,6 +124,7 @@ export default function Hero() {
         >
           <Drawing
             name="selo_qualidade"
+            decorativo
             sizes="(min-width: 768px) 170px, 21vw"
           />
         </div>

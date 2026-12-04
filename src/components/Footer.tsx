@@ -81,7 +81,7 @@ export default function Footer() {
       <div className="container-page relative">
         <div className="flex flex-col gap-10 md:flex-row md:items-center md:justify-between">
           <Reveal>
-            <Logo size="footer" />
+            <Logo size="footer" alt="Farmácia Águia de Ouro, farmácia de manipulação" />
           </Reveal>
 
           <Reveal className="flex items-center gap-4 md:max-w-md">

@@ -43,6 +43,7 @@ export default function HowToOrder() {
           <Reveal className="text-center">
             <Drawing
               name="pote_capsula"
+              decorativo
               sizes="96px"
               className="mx-auto h-20 w-auto -rotate-12 md:h-24"
             />

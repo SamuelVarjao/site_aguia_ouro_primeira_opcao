@@ -9,6 +9,11 @@ type Props = {
   lead?: ReactNode;
   /** Sem desenho, o cabeçalho fica em coluna única (páginas legais). */
   drawing?: DrawingName;
+  /**
+   * Texto alternativo do desenho. É a ilustração principal da página, então
+   * aqui ela descreve mesmo — obrigatória sempre que houver `drawing`.
+   */
+  drawingAlt?: string;
   /** Cor do quadrado pastel atrás do desenho. */
   tone?: "navy" | "gold" | "gray";
 };
@@ -25,6 +30,7 @@ export default function PageHero({
   title,
   lead,
   drawing,
+  drawingAlt,
   tone = "gold",
 }: Props) {
   return (
@@ -71,6 +77,7 @@ export default function PageHero({
             />
             <Drawing
               name={drawing}
+              alt={drawingAlt ?? ""}
               priority
               sizes="(min-width: 768px) 340px, 80vw"
               className="float-slow relative mx-auto h-full w-auto object-contain p-[6%]"

@@ -27,8 +27,10 @@ export default function Nav() {
       className="nav-bar fixed inset-x-0 top-0 z-50 h-[var(--nav-height)]"
     >
       <div className="container-page flex h-full items-center justify-between gap-3 sm:gap-4">
-        <Link href="/" aria-label="Página inicial" className="shrink-0">
-          <Logo />
+        {/* Sem aria-label no link: o alt do logo já é o nome acessível, e
+            dois nomes concorrentes fariam o leitor de tela ignorar um deles. */}
+        <Link href="/" className="shrink-0">
+          <Logo alt="Farmácia Águia de Ouro – página inicial" />
         </Link>
 
         <nav aria-label="Principal" className="hidden md:block">

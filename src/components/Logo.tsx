@@ -4,6 +4,12 @@ import { url } from "@/lib/base-path";
 type Props = {
   /** "nav" na barra clara; "footer" dentro de um selo de papel sobre o navy. */
   size?: "nav" | "footer";
+  /**
+   * O alt muda com o contexto: na barra o logo É o link para a home, e é isso
+   * que o leitor de tela precisa anunciar; no rodapé ele só identifica a
+   * farmácia.
+   */
+  alt: string;
 };
 
 /**
@@ -11,13 +17,13 @@ type Props = {
  * claro — as folhas e a faixa são navy —, por isso no rodapé ele vai dentro de
  * um cartão cor de papel em vez de direto sobre o marinho.
  */
-export default function Logo({ size = "nav" }: Props) {
+export default function Logo({ size = "nav", alt }: Props) {
   const nav = size === "nav";
 
   const img = (
     <Image
       src={url("/img/logo-marca.png")}
-      alt="Farmácia Águia de Ouro, farmácia de manipulação"
+      alt={alt}
       width={900}
       height={649}
       priority={nav}

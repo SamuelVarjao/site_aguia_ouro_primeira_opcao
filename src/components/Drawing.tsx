@@ -25,28 +25,37 @@ const DRAWINGS = {
 
 export type DrawingName = keyof typeof DRAWINGS;
 
-type Props = {
+type Base = {
   name: DrawingName;
-  /** Vazio quando o desenho é decorativo (o padrão). */
-  alt?: string;
   sizes: string;
   className?: string;
   priority?: boolean;
 };
 
-export default function Drawing({
-  name,
-  alt = "",
-  sizes,
-  className,
-  priority = false,
-}: Props) {
+/**
+ * Ou o desenho diz alguma coisa e tem `alt`, ou é enfeite e é marcado
+ * `decorativo` — não existe terceira opção, e é o TypeScript que cobra isso em
+ * cada uso. O mesmo arquivo pode ser as duas coisas em páginas diferentes:
+ * o pote de cápsulas ilustra a página de Serviços, mas na home é só um
+ * desenho ao lado de um título que já diz tudo.
+ */
+type Props =
+  | (Base & { alt: string; decorativo?: false })
+  | (Base & { decorativo: true; alt?: never });
+
+export default function Drawing(props: Props) {
+  const { name, sizes, className, priority = false } = props;
+  const decorativo = props.decorativo === true;
   const [width, height] = DRAWINGS[name];
 
   return (
     <Image
       src={url(`/img/desenhos/${name}.webp`)}
-      alt={alt}
+      alt={decorativo ? "" : props.alt}
+      // Enfeite fica fora da árvore de acessibilidade: com alt="" o leitor de
+      // tela já pula, e o aria-hidden cobre também navegadores que insistem
+      // em anunciar a imagem pelo nome do arquivo.
+      aria-hidden={decorativo || undefined}
       width={width}
       height={height}
       sizes={sizes}

@@ -84,6 +84,7 @@ export default function Newsletter() {
           <div className="relative grid items-center gap-8 bg-pastel-navy px-6 py-10 shadow-lg sm:px-10 md:grid-cols-[auto_1fr] md:gap-10 md:px-12 md:py-12">
             <Drawing
               name="blog"
+              decorativo
               sizes="(min-width: 768px) 170px, 130px"
               className="w-32 -rotate-6 md:w-40"
             />

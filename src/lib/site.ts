@@ -76,11 +76,23 @@ export const GOOGLE_PROFILE = {
    * Business Profile > "Peça avaliações" (o link copiado já vem pronto),
    * ou usar o Place ID Finder do Google Maps Platform.
    *
-   * Enquanto estiver `null`, o link secundário "Avalie a farmácia no Google"
-   * simplesmente não é renderizado — ninguém vê um link quebrado.
+   * Enquanto estiver `null`, quem clica em "Avalie a farmácia no Google"
+   * cai no próprio perfil — ver `LINK_AVALIAR` logo abaixo. Preenchendo
+   * aqui, o botão passa a abrir o formulário direto, sem mais nenhuma
+   * alteração no código.
    */
   reviewUrl: null as string | null,
 } as const;
+
+/**
+ * Para onde vai quem quer avaliar a farmácia.
+ *
+ * Sem o link direto do formulário, o destino é o perfil: é lá que fica o
+ * botão "Escrever avaliação" do próprio Google. Um clique a mais, mas é um
+ * caminho que existe e funciona — melhor do que esconder o convite.
+ */
+export const LINK_AVALIAR: string =
+  GOOGLE_PROFILE.reviewUrl ?? GOOGLE_PROFILE.url;
 
 /**
  * Região atendida, para o `areaServed` do JSON-LD. O site diz "Entregamos em

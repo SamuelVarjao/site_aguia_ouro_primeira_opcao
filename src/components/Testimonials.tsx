@@ -1,7 +1,7 @@
 import Chalk from "./Chalk";
 import Drawing from "./Drawing";
 import Reveal from "./Reveal";
-import { GOOGLE_PROFILE } from "@/lib/site";
+import { GOOGLE_PROFILE, LINK_AVALIAR } from "@/lib/site";
 
 /**
  * Avaliações reais do perfil da farmácia no Google Maps, conferidas
@@ -115,19 +115,17 @@ export default function Testimonials() {
             Ver todas as avaliações no Google
           </a>
 
-          {GOOGLE_PROFILE.reviewUrl ? (
-            <a
-              href={GOOGLE_PROFILE.reviewUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="Avalie a farmácia no Google (abre em nova aba)"
-              data-ga-event="avaliar_google"
-              data-ga-origem="depoimentos-avaliar"
-              className="link-chalk t-small font-semibold text-navy-900"
-            >
-              Avalie a farmácia no Google
-            </a>
-          ) : null}
+          <a
+            href={LINK_AVALIAR}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Avalie a farmácia no Google: abre o perfil em nova aba, onde fica o botão de escrever avaliação"
+            data-ga-event="avaliar_google"
+            data-ga-origem="depoimentos-avaliar"
+            className="link-chalk t-small font-semibold text-navy-900"
+          >
+            Avalie a farmácia no Google
+          </a>
         </Reveal>
       </div>
     </section>

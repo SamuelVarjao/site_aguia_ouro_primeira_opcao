@@ -6,6 +6,8 @@ type Props = {
   variant?: "up" | "left" | "right" | "scale";
   /** Atraso em ms, para escalonar itens de uma mesma lista. */
   delay?: number;
+  /** Âncora do elemento, quando algo precisa apontar para ele (ex.: JSON-LD). */
+  id?: string;
   className?: string;
   children: ReactNode;
 };
@@ -22,11 +24,13 @@ export default function Reveal({
   as: Tag = "div",
   variant = "up",
   delay = 0,
+  id,
   className,
   children,
 }: Props) {
   return (
     <Tag
+      id={id}
       data-reveal={variant === "up" ? "" : variant}
       style={delay ? { transitionDelay: `${delay}ms` } : undefined}
       className={className}

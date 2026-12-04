@@ -3,10 +3,18 @@ import { GraduationCap } from "lucide-react";
 import Chalk from "@/components/Chalk";
 import CtaBand from "@/components/CtaBand";
 import Drawing from "@/components/Drawing";
+import IdadeFarmacia from "@/components/IdadeFarmacia";
+import JsonLd from "@/components/JsonLd";
 import PageHero from "@/components/PageHero";
 import Photo from "@/components/Photo";
 import Reveal from "@/components/Reveal";
-import { BUSINESS, SITE_URL, WHATSAPP_LINKS } from "@/lib/site";
+import { gerarBreadcrumb, nosFarmaceuticas } from "@/lib/json-ld";
+import {
+  BUSINESS,
+  FARMACEUTICAS,
+  SITE_URL,
+  WHATSAPP_LINKS,
+} from "@/lib/site";
 
 const TITLE = "Quem Somos | Farmácia Águia de Ouro";
 const DESCRIPTION =
@@ -23,19 +31,15 @@ export const metadata: Metadata = {
   },
 };
 
-const jsonLd = {
-  "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  itemListElement: [
-    { "@type": "ListItem", position: 1, name: "Início", item: `${SITE_URL}/` },
-    {
-      "@type": "ListItem",
-      position: 2,
-      name: "Quem somos",
-      item: `${SITE_URL}/quem-somos/`,
-    },
-  ],
-};
+/**
+ * Esta é a página que apresenta as farmacêuticas, então é aqui que as
+ * entidades `Person` ficam por extenso — nas outras páginas a farmácia só
+ * aponta para elas por `@id`.
+ */
+const extrasJsonLd = [
+  gerarBreadcrumb([{ nome: "Quem somos", caminho: "/quem-somos/" }]),
+  ...nosFarmaceuticas(),
+];
 
 const PILARES = [
   {
@@ -52,50 +56,19 @@ const PILARES = [
   },
 ] as const;
 
-/**
- * Formação no mesmo padrão nos dois currículos: "ano · curso", do mais antigo
- * para o mais recente, sem instituição.
- */
-const FARMACEUTICAS: ReadonlyArray<{
-  name: string;
-  crf: string;
-  formacao: readonly string[];
-}> = [
-  {
-    name: "Dra. Midiã Varjão",
-    crf: "CRF-SP 44084",
-    formacao: [
-      "2007 · Graduação em Farmácia",
-      "2010 · Pós-graduação em Manipulação Magistral Alopática",
-      "2017 · Pós-graduação em Farmácia Clínica",
-    ],
-  },
-  {
-    name: "Dra. Juliana Araujo",
-    crf: "CRF-SP 48533",
-    formacao: [
-      "2009 · Graduação em Farmácia",
-      "2014 · Pós-graduação em Farmacologia Clínica e Farmacoterapia",
-      "2026 · Pós-graduação em Medicina Funcional Integrativa",
-    ],
-  },
-];
-
 const PILAR_TONE = ["bg-pastel-navy", "bg-pastel-gold", "bg-pastel-gray"];
 
 export default function QuemSomosPage() {
   return (
     <main>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
+      <JsonLd extras={extrasJsonLd} />
 
       <PageHero
         eyebrow="Quem somos"
         title="Uma farmácia que ainda acredita na dedicação."
         lead="Desde 1988, sempre com o mesmo princípio de manipular com excelência."
         drawing="logo_antiga"
+        drawingAlt="Logo antigo da Farmácia Águia de Ouro, com a águia e o letreiro Desde 1988"
         tone="gray"
       />
 
@@ -147,9 +120,9 @@ export default function QuemSomosPage() {
                 a legislação, com qualidade e autenticidade.
               </p>
               <p className="t-body measure mt-4 text-navy-900/80">
-                Passados trinta e oito anos, a farmácia segue com o mesmo sonho:
-                manipular com excelência. Boa parte de quem chega hoje veio
-                porque a mãe ou a avó já confiava em nós.
+                Depois de <IdadeFarmacia />, a farmácia segue com o mesmo
+                sonho: manipular com excelência. Boa parte de quem chega hoje
+                veio porque a mãe ou a avó já confiava em nós.
               </p>
             </Reveal>
           </div>
@@ -251,6 +224,7 @@ export default function QuemSomosPage() {
             </Reveal>
             <Drawing
               name="estetoscopio"
+              decorativo
               sizes="220px"
               className="hidden w-52 rotate-6 md:block"
             />
@@ -260,12 +234,15 @@ export default function QuemSomosPage() {
             {FARMACEUTICAS.map((item, i) => (
               <Reveal
                 as="li"
-                key={item.name}
+                key={item.slug}
+                // Mesma âncora usada no `@id` da entidade Person do JSON-LD,
+                // para o identificador apontar para algo que existe na página.
+                id={item.slug}
                 delay={i * 90}
                 className="lift border border-border-subtle bg-white p-6 md:p-9"
               >
                 <h3 className="t-h2 text-[1.625rem] md:text-[1.75rem]">
-                  {item.name}
+                  {item.displayName}
                 </h3>
                 <p className="t-small mt-1 text-navy-900/60">{item.crf}</p>
                 <ul className="mt-6 flex flex-col gap-3 border-t border-border-subtle pt-6">
@@ -291,6 +268,7 @@ export default function QuemSomosPage() {
           <Reveal className="flex flex-col items-start gap-6 border-y border-border-subtle py-10 sm:flex-row sm:items-center sm:gap-10">
             <Drawing
               name="selo_qualidade"
+              alt="Selo de qualidade com medalha de primeiro lugar e fitas"
               sizes="112px"
               className="w-24 shrink-0 -rotate-6 md:w-28"
             />

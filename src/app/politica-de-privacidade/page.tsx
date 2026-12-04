@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
+import JsonLd from "@/components/JsonLd";
 import PageHero from "@/components/PageHero";
 import Reveal from "@/components/Reveal";
+import { gerarBreadcrumb } from "@/lib/json-ld";
 import { BUSINESS, SITE_URL, STORE_URL } from "@/lib/site";
 
 const TITLE = "Política de Privacidade | Farmácia Águia de Ouro";
@@ -14,11 +16,17 @@ export const metadata: Metadata = {
   robots: { index: true, follow: true },
 };
 
+const trilha = gerarBreadcrumb([
+  { nome: "Política de privacidade", caminho: "/politica-de-privacidade/" },
+]);
+
 const ATUALIZADO_EM = "setembro de 2026";
 
 export default function PoliticaDePrivacidadePage() {
   return (
     <main>
+      <JsonLd extras={[trilha]} />
+
       <PageHero
         eyebrow="Política de privacidade"
         title={<>Política de Privacidade</>}

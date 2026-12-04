@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
+import JsonLd from "@/components/JsonLd";
 import PageHero from "@/components/PageHero";
 import Reveal from "@/components/Reveal";
 import { url } from "@/lib/base-path";
+import { gerarBreadcrumb } from "@/lib/json-ld";
 import { BUSINESS, SITE_URL, STORE_URL } from "@/lib/site";
 
 const TITLE = "Termos de Uso | Farmácia Águia de Ouro";
@@ -15,11 +17,17 @@ export const metadata: Metadata = {
   robots: { index: true, follow: true },
 };
 
+const trilha = gerarBreadcrumb([
+  { nome: "Termos de uso", caminho: "/termos-de-uso/" },
+]);
+
 const ATUALIZADO_EM = "setembro de 2026";
 
 export default function TermosDeUsoPage() {
   return (
     <main>
+      <JsonLd extras={[trilha]} />
+
       <PageHero
         eyebrow="Termos de uso"
         title={<>Termos de Uso</>}

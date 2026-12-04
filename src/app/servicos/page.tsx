@@ -4,8 +4,10 @@ import Chalk from "@/components/Chalk";
 import CtaBand from "@/components/CtaBand";
 import CtaLink from "@/components/CtaLink";
 import Drawing from "@/components/Drawing";
+import JsonLd from "@/components/JsonLd";
 import PageHero from "@/components/PageHero";
 import Reveal from "@/components/Reveal";
+import { gerarBreadcrumb } from "@/lib/json-ld";
 import { SITE_URL, WHATSAPP_LINKS } from "@/lib/site";
 
 const TITLE = "Serviços | Farmácia Águia de Ouro";
@@ -23,19 +25,9 @@ export const metadata: Metadata = {
   },
 };
 
-const jsonLd = {
-  "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  itemListElement: [
-    { "@type": "ListItem", position: 1, name: "Início", item: `${SITE_URL}/` },
-    {
-      "@type": "ListItem",
-      position: 2,
-      name: "Serviços",
-      item: `${SITE_URL}/servicos/`,
-    },
-  ],
-};
+const trilha = gerarBreadcrumb([
+  { nome: "Serviços", caminho: "/servicos/" },
+]);
 
 const ESPECIALIDADES = [
   {
@@ -104,16 +96,14 @@ const ATENDIMENTO = [
 export default function ServicosPage() {
   return (
     <main>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
+      <JsonLd extras={[trilha]} />
 
       <PageHero
         eyebrow="Serviços"
         title="Cada fórmula manipulada é única!"
         lead="Trabalhamos com diversas especialidades de manipulação."
         drawing="pote_capsula"
+        drawingAlt="Pote de medicamento manipulado, com uma cápsula ao lado"
         tone="gold"
       />
 
@@ -192,6 +182,7 @@ export default function ServicosPage() {
           <Reveal className="mx-auto mt-14 flex max-w-3xl flex-col items-start gap-5 border-l-4 border-gold-400 bg-white px-6 py-6 sm:flex-row sm:items-center md:px-8">
             <Drawing
               name="frasco"
+              decorativo
               sizes="72px"
               className="w-16 shrink-0 -rotate-6"
             />

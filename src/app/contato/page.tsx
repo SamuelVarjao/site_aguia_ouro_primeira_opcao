@@ -1,9 +1,11 @@
 import type { Metadata } from "next";
 import Chalk from "@/components/Chalk";
 import ContactForm from "@/components/ContactForm";
+import JsonLd from "@/components/JsonLd";
 import CtaLink from "@/components/CtaLink";
 import PageHero from "@/components/PageHero";
 import Reveal from "@/components/Reveal";
+import { gerarBreadcrumb } from "@/lib/json-ld";
 import { BUSINESS, SITE_URL, WHATSAPP_LINKS } from "@/lib/site";
 
 const TITLE = "Contato | Farmácia Águia de Ouro";
@@ -21,19 +23,9 @@ export const metadata: Metadata = {
   },
 };
 
-const jsonLd = {
-  "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  itemListElement: [
-    { "@type": "ListItem", position: 1, name: "Início", item: `${SITE_URL}/` },
-    {
-      "@type": "ListItem",
-      position: 2,
-      name: "Contato",
-      item: `${SITE_URL}/contato/`,
-    },
-  ],
-};
+const trilha = gerarBreadcrumb([
+  { nome: "Contato", caminho: "/contato/" },
+]);
 
 const MAPS_URL =
   "https://www.google.com/maps/search/?api=1&query=" +
@@ -44,16 +36,14 @@ const MAPS_URL =
 export default function ContatoPage() {
   return (
     <main>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
+      <JsonLd extras={[trilha]} />
 
       <PageHero
         eyebrow="Contato"
         title="Fale Conosco"
         lead="Para orçamento, envie sua receita ou solicitação pelo WhatsApp. Se preferir, você também pode falar com a gente pelo formulário abaixo."
         drawing="like"
+        drawingAlt="Mão fazendo sinal de positivo"
         tone="navy"
       />
 

@@ -6,14 +6,7 @@ import FloatingWhatsApp from "@/components/FloatingWhatsApp";
 import Footer from "@/components/Footer";
 import Nav from "@/components/Nav";
 import SiteInteractions from "@/components/SiteInteractions";
-import {
-  BUSINESS,
-  FACEBOOK_URL,
-  GOOGLE_REVIEWS,
-  INSTAGRAM,
-  SITE_URL,
-  TIKTOK_URL,
-} from "@/lib/site";
+import { BUSINESS, SITE_URL } from "@/lib/site";
 import "./globals.css";
 
 /* Serifa editorial nos títulos, sans limpa no texto — mesma dupla da
@@ -59,57 +52,6 @@ export const metadata: Metadata = {
   robots: { index: true, follow: true },
 };
 
-/**
- * Pharmacy, e não LocalBusiness genérico: o tipo específico é o que sustenta a
- * elegibilidade em resultados de saúde e em respostas geradas por IA.
- */
-const jsonLd = {
-  "@context": "https://schema.org",
-  "@type": "Pharmacy",
-  name: BUSINESS.name,
-  legalName: BUSINESS.legalName,
-  url: `${SITE_URL}/`,
-  image: `${SITE_URL}/opengraph-image.jpg`,
-  telephone: BUSINESS.phoneE164,
-  email: BUSINESS.email,
-  foundingDate: BUSINESS.foundingDate,
-  sameAs: [INSTAGRAM.url, FACEBOOK_URL, TIKTOK_URL],
-  address: {
-    "@type": "PostalAddress",
-    streetAddress: "Av. Marechal Tito, 677, 1º andar, conjunto 23",
-    addressLocality: BUSINESS.city,
-    addressRegion: BUSINESS.region,
-    postalCode: BUSINESS.postalCode,
-    addressCountry: "BR",
-  },
-  openingHoursSpecification: [
-    {
-      "@type": "OpeningHoursSpecification",
-      dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
-      opens: "08:30",
-      closes: "17:30",
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      dayOfWeek: "Saturday",
-      opens: "09:00",
-      closes: "13:00",
-    },
-  ],
-  employee: {
-    "@type": "Person",
-    name: BUSINESS.pharmacist.name,
-    jobTitle: "Farmacêutica responsável",
-    identifier: BUSINESS.pharmacist.crf,
-  },
-  aggregateRating: {
-    "@type": "AggregateRating",
-    ratingValue: GOOGLE_REVIEWS.ratingValue,
-    reviewCount: GOOGLE_REVIEWS.reviewCount,
-    bestRating: GOOGLE_REVIEWS.bestRating,
-  },
-};
-
 // [PENDENTE] ID de medição do fluxo de dados web (G-XXXXXXXXXX).
 // O 329327830 informado é o ID da propriedade, que o GoogleAnalytics não aceita.
 const GA_ID = process.env.NEXT_PUBLIC_GA_ID;
@@ -143,10 +85,6 @@ export default function RootLayout({
         <Footer />
         <FloatingWhatsApp />
         <SiteInteractions />
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-        />
         {GA_ID ? <GoogleAnalytics gaId={GA_ID} /> : null}
       </body>
     </html>

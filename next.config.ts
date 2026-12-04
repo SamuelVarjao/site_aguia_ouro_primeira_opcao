@@ -106,6 +106,17 @@ const basePath = isGithubPages ? "/site_aguia_ouro_primeira_opcao" : "";
 
 const nextConfig: NextConfig = {
   trailingSlash: true,
+  /*
+   * Sobre o "elimine recursos que bloqueiam a renderização" do Lighthouse:
+   * o alvo é a folha de estilo do Next (9,6 KB comprimidos). Tentamos
+   * `experimental.optimizeCss`, que deveria inlinar o CSS crítico — com
+   * output: "export" ele não faz nada: o build passa, instala critters, e o
+   * HTML continua saindo com o mesmo <link rel="stylesheet"> bloqueante,
+   * porque o passo do critters roda no documento do Pages Router, não nas
+   * páginas exportadas do App Router. Foi removido para não carregar uma
+   * dependência depreciada em troca de nada. Não há @import nem CSS de
+   * terceiros para cortar: a folha é só o Tailwind mais o globals.css.
+   */
   images: {
     formats: ["image/avif", "image/webp"],
     ...(isGithubPages ? { unoptimized: true } : {}),

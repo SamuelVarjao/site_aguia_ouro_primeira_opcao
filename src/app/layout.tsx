@@ -11,10 +11,16 @@ import "./globals.css";
 
 /* Serifa editorial nos títulos, sans limpa no texto — mesma dupla da
    referência. Fraunces é variável: o eixo SOFT arredonda as serifas e casa
-   com o traço de giz dos desenhos. */
+   com o traço de giz dos desenhos.
+
+   `axes` pede só o que o CSS realmente usa. O WONK saiu: ele estava na lista,
+   mas o globals.css o fixa em 0, que já é o padrão da fonte — era eixo
+   carregado à toa nos dois arquivos de Fraunces. O opsz fica porque o
+   navegador o aplica sozinho pelo tamanho do texto (font-optical-sizing:
+   auto), e é ele que afina as serifas nos títulos grandes. */
 const fraunces = Fraunces({
   subsets: ["latin"],
-  axes: ["SOFT", "WONK", "opsz"],
+  axes: ["SOFT", "opsz"],
   style: ["normal", "italic"],
   variable: "--font-fraunces",
   display: "swap",
@@ -85,7 +91,21 @@ export default function RootLayout({
         <Footer />
         <FloatingWhatsApp />
         <SiteInteractions />
-        {GA_ID ? <GoogleAnalytics gaId={GA_ID} /> : null}
+        {/* O Lighthouse pedia preconnect para a origem do GA: a conexão só
+            começava depois de o HTML ser lido. O React 19 iça estes <link>
+            para o <head> sozinho. Só entram quando há GA para carregar — na
+            prévia do GitHub Pages não há. */}
+        {GA_ID ? (
+          <>
+            <link rel="preconnect" href="https://www.googletagmanager.com" />
+            <link
+              rel="preconnect"
+              href="https://www.google-analytics.com"
+              crossOrigin=""
+            />
+            <GoogleAnalytics gaId={GA_ID} />
+          </>
+        ) : null}
       </body>
     </html>
   );

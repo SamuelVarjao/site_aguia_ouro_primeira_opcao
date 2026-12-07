@@ -1,0 +1,68 @@
+[
+  {
+    "slug": "beleza-e-estetica",
+    "nome": "Beleza e Estética",
+    "descricao": "Dicas e artigos sobre cuidados com a aparência e autoestima. Conteúdo sobre maquiagem, tendências e técnicas de beleza que valorizam o bem-estar no dia a dia.",
+    "urlOriginal": "https://farmaciaaguiadeouro.com.br/topico/beleza-e-estetica/"
+  },
+  {
+    "slug": "dermocosmeticos-e-skincare",
+    "nome": "Dermocosméticos e Skincare",
+    "descricao": "Rotinas de cuidado com a pele, cremes manipulados, tratamentos para acne, manchas, hidratação e antienvelhecimento com soluções personalizadas.",
+    "urlOriginal": "https://farmaciaaguiadeouro.com.br/topico/dermocosmeticos-e-skincare/"
+  },
+  {
+    "slug": "emagrecimento-e-gerenciamento-de-peso",
+    "nome": "Emagrecimento e Gerenciamento de Peso",
+    "descricao": "Estratégias seguras para perda de peso com foco em alimentos termogênicos, compostos manipulados e hábitos saudáveis de controle do peso.",
+    "urlOriginal": "https://farmaciaaguiadeouro.com.br/topico/emagrecimento-e-gerenciamento-de-peso/"
+  },
+  {
+    "slug": "institucional-e-servicos",
+    "nome": "Institucional e Serviços",
+    "descricao": "Conheça a Farmácia Águia de Ouro: 37 anos em São Miguel Paulista, nossos serviços de manipulação e como podemos ajudar na sua saúde.",
+    "urlOriginal": "https://farmaciaaguiadeouro.com.br/topico/institucional-e-servicos/"
+  },
+  {
+    "slug": "longevidade-e-atividade-fisica",
+    "nome": "Longevidade e Atividade Física",
+    "descricao": "Envelhecimento saudável, exercícios físicos, suplementação esportiva e hábitos de vida que promovem mais qualidade de vida e longevidade.",
+    "urlOriginal": "https://farmaciaaguiadeouro.com.br/topico/longevidade-e-atividade-fisica/"
+  },
+  {
+    "slug": "nutricao-e-alimentacao-saudavel",
+    "nome": "Nutrição e Alimentação Saudável",
+    "descricao": "Guia de alimentação equilibrada: alimentos funcionais, macronutrientes, substituições inteligentes e impacto da dieta na saúde diária.",
+    "urlOriginal": "https://farmaciaaguiadeouro.com.br/topico/nutricao-e-alimentacao-saudavel/"
+  },
+  {
+    "slug": "saude-capilar",
+    "nome": "Saúde Capilar",
+    "descricao": "Cuidados com cabelos e couro cabeludo: queda, ressecamento, frizz e fortalecimento dos fios, incluindo soluções manipuladas para saúde capilar.",
+    "urlOriginal": "https://farmaciaaguiadeouro.com.br/topico/saude-capilar/"
+  },
+  {
+    "slug": "saude-e-prevencao",
+    "nome": "Saúde e Prevenção",
+    "descricao": "Prevenção de doenças, vacinas, cuidados sazonais e orientações para manter a saúde em dia para toda a família ao longo do ano.",
+    "urlOriginal": "https://farmaciaaguiadeouro.com.br/topico/saude-e-prevencao/"
+  },
+  {
+    "slug": "saude-mental-e-bem-estar",
+    "nome": "Saúde Mental e Bem-estar",
+    "descricao": "Ansiedade, estresse, insônia e equilíbrio emocional: compostos naturais manipulados e práticas que promovem bem-estar no dia a dia.",
+    "urlOriginal": "https://farmaciaaguiadeouro.com.br/topico/saude-mental-e-bem-estar/"
+  },
+  {
+    "slug": "suplementacao-e-nutraceuticos",
+    "nome": "Suplementação e Nutracêuticos",
+    "descricao": "Vitaminas, minerais, ômega-3, probióticos e fórmulas manipuladas personalizadas para saúde, performance e qualidade de vida.",
+    "urlOriginal": "https://farmaciaaguiadeouro.com.br/topico/suplementacao-e-nutraceuticos/"
+  },
+  {
+    "slug": "terapias-naturais-e-aromaterapia",
+    "nome": "Terapias Naturais e Aromaterapia",
+    "descricao": "Óleos essenciais, aromaterapia e terapias integrativas que complementam os cuidados com a saúde física e emocional de forma natural.",
+    "urlOriginal": "https://farmaciaaguiadeouro.com.br/topico/terapias-naturais-e-aromaterapia/"
+  }
+]

@@ -1,0 +1,499 @@
+{
+  "geradoEm": "2026-12-07T13:38:59.201Z",
+  "fonte": "https://farmaciaaguiadeouro.com.br/wp-json/wp/v2 (REST pública, somente leitura)",
+  "posts": {
+    "esperados": 78,
+    "exportados": 78,
+    "slugs": [
+      "10-razoes-para-consumir-leite-em-todas-as-fases-da-vida",
+      "15-habitos-que-podem-ajudar-a-controlar-a-ansiedade",
+      "4-maneiras-de-substituir-o-acucar-no-dia-a-dia",
+      "5-dicas-para-evitar-resfriados-no-inverno",
+      "5-estrategias-para-minimizar-a-dor-muscular-pos-treino",
+      "5-habitos-podem-acrescentar-ate-14-anos-a-sua-vida",
+      "5-lanches-que-favorecem-a-perda-de-peso",
+      "5-oleos-essenciais-e-suas-vantagens-para-cada-tipo-de-pele",
+      "7-especiarias-que-aceleram-o-metabolismo",
+      "a-ciencia-por-tras-da-aromaterapia-como-os-oleos-essenciais-impactam-a-saude-mental",
+      "a-verdade-por-tras-dos-oleos-essenciais-funcionam-mesmo",
+      "agua-com-gas-hidrata-tanto-quanto-a-agua-normal",
+      "barriga-chapada-dicas-para-tonificar-o-abdomen",
+      "beneficios-do-oleo-de-abacate-para-a-saude",
+      "berinjelas-suas-aliadas-na-perda-de-peso",
+      "cabelos-conheca-os-erros-mais-comuns-ao-usar-o-secador",
+      "cabelos-secos-como-lidar-com-frizz-e-outros-problemas",
+      "cafe-verde-como-usa-lo-para-emagrecer",
+      "coenzima-q10-o-que-e-e-quem-deve-utilizar",
+      "como-conviver-bem-com-o-sol-no-verao",
+      "como-diminuir-o-consumo-de-acucar-no-dia-a-dia",
+      "como-escolher-a-rotina-de-exercicios-certa-para-voce",
+      "como-escolher-compostos-manipulados-para-estresse-e-sono",
+      "como-os-cremes-manipulados-podem-ajudar-no-tratamento-da-acne",
+      "como-turbinar-a-hidratacao-nos-dias-mais-secos-de-inverno",
+      "conheca-15-incriveis-beneficios-do-alho-para-a-saude",
+      "conheca-os-liquidos-poderosos-que-aceleram-a-perda-de-peso",
+      "creatina-beneficios-e-efeitos",
+      "da-para-emagrecer-sem-recorrer-a-extremismos",
+      "deixe-seus-cabelos-mais-bonitos-cuidando-do-couro-cabeludo",
+      "descubra-as-melhores-formas-de-obter-vitamina-d",
+      "descubra-os-beneficios-da-farmacia-de-manipulacao-na-zona-leste-de-sao-paulo",
+      "emagrecimento-saudavel-dicas-e-produtos-para-ajudar-na-sua-jornada",
+      "encontre-a-farmacia-de-manipulacao-mais-proxima-solucoes-personalizadas-ao-seu-alcance",
+      "entenda-a-importancia-da-vacinacao-para-criancas-e-adultos",
+      "entenda-por-que-voce-nao-consegue-ganhar-musculos",
+      "exercicio-de-respiracao-para-aliviar-dores-no-corpo",
+      "exercicio-no-frio-emagrece-mais",
+      "exercicios-para-fortalecer-costas-e-ombros",
+      "extrato-de-propolis-para-imunidade-beneficios-e-como-usar",
+      "farmacia-de-manipulacao-em-sao-miguel",
+      "formulas-manipuladas-que-fortalecem-a-imunidade-infantil",
+      "frutas-citricas-os-verdadeiros-beneficios",
+      "habitos-que-fazem-o-seu-cabelo-ficar-mais-fraco-e-fino",
+      "hidratacao-com-protecao-solar-para-uma-pele-saudavel-conheca-o-produto-certo",
+      "inverno-e-estacao-propicia-para-a-alergia-ocular",
+      "luzes-no-cabelo-dicas-para-clarear-os-fios-sem-danifica-los",
+      "manipulados-para-ansiedade-como-ativos-naturais-ajudam-no-controle-emocional-no-sono-e-no-bem-estar",
+      "manipulados-para-menopausa-equilibrio-hormonal",
+      "minoxidil-manipulado",
+      "musculacao-x-funcional-qual-a-diferenca",
+      "nao-saia-de-casa-nos-vamos-ate-voce",
+      "novembro-azul-solucoes-manipuladas-para-a-saude-do-homem",
+      "o-coentro-e-um-superaliado-da-saude",
+      "o-que-acontece-ao-tomar-suco-de-laranja-no-cafe-da-manha",
+      "o-que-e-a-dieta-nordica-e-como-adapta-la-ao-brasil",
+      "oleo-essencial-de-melaleuca-beneficios-para-a-pele-e-o-sistema-imunologico",
+      "omegas-quais-tipos-e-como-escolher-o-melhor",
+      "opcoes-de-alimentos-para-fugir-da-gordura-trans",
+      "os-melhores-alimentos-para-perder-peso",
+      "os-perigos-da-ma-alimentacao",
+      "pilates-pode-ser-a-salvacao-no-combate-as-dores-cronicas",
+      "pimenta-preta-e-aliada-na-perda-de-peso",
+      "proteinas-saiba-qual-e-a-quantidade-ideal-de-consumo",
+      "remedio-em-estudo-pode-ser-a-cura-do-resfriado",
+      "riscos-de-cortar-o-carboidrato-da-sua-alimentacao",
+      "rotina-basica-para-o-cuidado-da-pele",
+      "sua-saude-sob-medida-bem-estar-e-qualidade-de-vida",
+      "suplementacao-manipulada-para-atletas-energia-recuperacao-e-performance",
+      "treino-hiit-pode-retardar-o-envelhecimento",
+      "treino-todo-dia-saiba-por-que-isso-nao-e-uma-boa-ideia",
+      "truque-de-meditacao-ajuda-a-controlar-a-ansiedade-em-2-minutos",
+      "truques-simples-para-dar-um-up-no-visual",
+      "veja-5-motivos-para-comer-mais-gordura",
+      "vitamina-c-manipulada-inverno-beneficios-doses",
+      "vitamina-d-para-adultos-descubra-como-fortalecer-ossos-imunidade-e-disposicao",
+      "vitaminas-para-imunidade",
+      "vive-de-dieta-veja-equivocos-para-deixar-de-acreditar"
+    ]
+  },
+  "categorias": 12,
+  "tags": 5,
+  "imagens": {
+    "capas": 78,
+    "corpo": 16,
+    "variantes": 272,
+    "bytesOriginais": 16915080,
+    "bytesGerados": 7788262
+  },
+  "imagensComFalha": [],
+  "linksNaoMapeados": [
+    {
+      "slug": "como-diminuir-o-consumo-de-acucar-no-dia-a-dia",
+      "href": "https://www.farmaciaaguiadeouro.com.br/",
+      "tipo": "outra-pagina-do-dominio"
+    },
+    {
+      "slug": "como-diminuir-o-consumo-de-acucar-no-dia-a-dia",
+      "href": "https://www.farmaciaaguiadeouro.com.br/",
+      "tipo": "outra-pagina-do-dominio"
+    },
+    {
+      "slug": "manipulados-para-ansiedade-como-ativos-naturais-ajudam-no-controle-emocional-no-sono-e-no-bem-estar",
+      "href": "https://www.farmaciaaguiadeouro.com.br/blog/como-os-medicamentos-fitoterapicos-podem-complementar-seu-tratamento-de-forma-natural",
+      "tipo": "post-do-blog-inexistente"
+    },
+    {
+      "slug": "hidratacao-com-protecao-solar-para-uma-pele-saudavel-conheca-o-produto-certo",
+      "href": "https://www.farmaciaaguiadeouro.com.br/blog/vive-de-dieta-veja-equivocos-para-deixar-de-acreditar-67",
+      "tipo": "post-do-blog-inexistente"
+    },
+    {
+      "slug": "hidratacao-com-protecao-solar-para-uma-pele-saudavel-conheca-o-produto-certo",
+      "href": "https://www.farmaciaaguiadeouro.com.br/produto/protetor-diario-proteja-a-suas-ferias",
+      "tipo": "outra-pagina-do-dominio"
+    },
+    {
+      "slug": "omegas-quais-tipos-e-como-escolher-o-melhor",
+      "href": "http://www.farmaciaaguiadeouro.com.br/produto/omega3",
+      "tipo": "outra-pagina-do-dominio"
+    },
+    {
+      "slug": "extrato-de-propolis-para-imunidade-beneficios-e-como-usar",
+      "href": "https://www.farmaciaaguiadeouro.com.br/blog/como-os-medicamentos-fitoterapicos-podem-complementar-seu-tratamento-de-forma-natural",
+      "tipo": "post-do-blog-inexistente"
+    },
+    {
+      "slug": "vitamina-d-para-adultos-descubra-como-fortalecer-ossos-imunidade-e-disposicao",
+      "href": "https://www.farmaciaaguiadeouro.com.br/produto/omega-3-oleo-de-peixe-em-capsulas",
+      "tipo": "outra-pagina-do-dominio"
+    },
+    {
+      "slug": "oleo-essencial-de-melaleuca-beneficios-para-a-pele-e-o-sistema-imunologico",
+      "href": "https://www.farmaciaaguiadeouro.com.br/produto/oleo-essencial-de-melaleuca-tea-tree",
+      "tipo": "outra-pagina-do-dominio"
+    },
+    {
+      "slug": "suplementacao-manipulada-para-atletas-energia-recuperacao-e-performance",
+      "href": "https://www.farmaciaaguiadeouro.com.br/blog/como-os-medicamentos-fitoterapicos-podem-complementar-seu-tratamento-de-forma-natural",
+      "tipo": "post-do-blog-inexistente"
+    },
+    {
+      "slug": "minoxidil-manipulado",
+      "href": "https://farmaciaaguiadeouro.com.br/produto/minoxidil-5-na-base-trichosol/",
+      "tipo": "outra-pagina-do-dominio"
+    },
+    {
+      "slug": "minoxidil-manipulado",
+      "href": "https://farmaciaaguiadeouro.com.br/necessidades/cabelos-e-unhas/",
+      "tipo": "outra-pagina-do-dominio"
+    },
+    {
+      "slug": "vitaminas-para-imunidade",
+      "href": "https://farmaciaaguiadeouro.com.br/necessidades/imunidade/",
+      "tipo": "outra-pagina-do-dominio"
+    },
+    {
+      "slug": "vitaminas-para-imunidade",
+      "href": "https://farmaciaaguiadeouro.com.br/necessidades/vitaminas-e-minerais/",
+      "tipo": "outra-pagina-do-dominio"
+    }
+  ],
+  "linksRedirecionados": [
+    {
+      "slug": "extrato-de-propolis-para-imunidade-beneficios-e-como-usar",
+      "href": "https://www.farmaciaaguiadeouro.com.br/blog/sua-saude-sob-medida",
+      "destino": "/blog/sua-saude-sob-medida-bem-estar-e-qualidade-de-vida/"
+    },
+    {
+      "slug": "creatina-beneficios-e-efeitos",
+      "href": "https://farmaciaaguiadeouro.com.br/suplementacao-manipulada-para-atletas-energia-recuperacao-e-performance/",
+      "destino": "/blog/suplementacao-manipulada-para-atletas-energia-recuperacao-e-performance/"
+    },
+    {
+      "slug": "creatina-beneficios-e-efeitos",
+      "href": "https://farmaciaaguiadeouro.com.br/como-diminuir-o-consumo-de-acucar-no-dia-a-dia/",
+      "destino": "/blog/como-diminuir-o-consumo-de-acucar-no-dia-a-dia/"
+    },
+    {
+      "slug": "farmacia-de-manipulacao-em-sao-miguel",
+      "href": "https://farmaciaaguiadeouro.com.br/vitamina-d-para-adultos-descubra-como-fortalecer-ossos-imunidade-e-disposicao/",
+      "destino": "/blog/vitamina-d-para-adultos-descubra-como-fortalecer-ossos-imunidade-e-disposicao/"
+    },
+    {
+      "slug": "farmacia-de-manipulacao-em-sao-miguel",
+      "href": "https://farmaciaaguiadeouro.com.br/formulas-manipuladas-que-fortalecem-a-imunidade-infantil/",
+      "destino": "/blog/formulas-manipuladas-que-fortalecem-a-imunidade-infantil/"
+    }
+  ],
+  "postsSemDescricao": [],
+  "imagensSemAlt": [
+    {
+      "slug": "o-coentro-e-um-superaliado-da-saude",
+      "imagem": "capa"
+    },
+    {
+      "slug": "pimenta-preta-e-aliada-na-perda-de-peso",
+      "imagem": "capa"
+    },
+    {
+      "slug": "conheca-15-incriveis-beneficios-do-alho-para-a-saude",
+      "imagem": "capa"
+    },
+    {
+      "slug": "entenda-a-importancia-da-vacinacao-para-criancas-e-adultos",
+      "imagem": "capa"
+    },
+    {
+      "slug": "4-maneiras-de-substituir-o-acucar-no-dia-a-dia",
+      "imagem": "capa"
+    },
+    {
+      "slug": "5-dicas-para-evitar-resfriados-no-inverno",
+      "imagem": "capa"
+    },
+    {
+      "slug": "5-estrategias-para-minimizar-a-dor-muscular-pos-treino",
+      "imagem": "capa"
+    },
+    {
+      "slug": "5-habitos-podem-acrescentar-ate-14-anos-a-sua-vida",
+      "imagem": "capa"
+    },
+    {
+      "slug": "5-lanches-que-favorecem-a-perda-de-peso",
+      "imagem": "capa"
+    },
+    {
+      "slug": "5-oleos-essenciais-e-suas-vantagens-para-cada-tipo-de-pele",
+      "imagem": "capa"
+    },
+    {
+      "slug": "7-especiarias-que-aceleram-o-metabolismo",
+      "imagem": "capa"
+    },
+    {
+      "slug": "10-razoes-para-consumir-leite-em-todas-as-fases-da-vida",
+      "imagem": "capa"
+    },
+    {
+      "slug": "como-conviver-bem-com-o-sol-no-verao",
+      "imagem": "capa"
+    },
+    {
+      "slug": "15-habitos-que-podem-ajudar-a-controlar-a-ansiedade",
+      "imagem": "capa"
+    },
+    {
+      "slug": "agua-com-gas-hidrata-tanto-quanto-a-agua-normal",
+      "imagem": "capa"
+    },
+    {
+      "slug": "barriga-chapada-dicas-para-tonificar-o-abdomen",
+      "imagem": "capa"
+    },
+    {
+      "slug": "beneficios-do-oleo-de-abacate-para-a-saude",
+      "imagem": "capa"
+    },
+    {
+      "slug": "berinjelas-suas-aliadas-na-perda-de-peso",
+      "imagem": "capa"
+    },
+    {
+      "slug": "cabelos-conheca-os-erros-mais-comuns-ao-usar-o-secador",
+      "imagem": "capa"
+    },
+    {
+      "slug": "cabelos-secos-como-lidar-com-frizz-e-outros-problemas",
+      "imagem": "capa"
+    },
+    {
+      "slug": "cafe-verde-como-usa-lo-para-emagrecer",
+      "imagem": "capa"
+    },
+    {
+      "slug": "como-escolher-a-rotina-de-exercicios-certa-para-voce",
+      "imagem": "capa"
+    },
+    {
+      "slug": "como-turbinar-a-hidratacao-nos-dias-mais-secos-de-inverno",
+      "imagem": "capa"
+    },
+    {
+      "slug": "conheca-os-liquidos-poderosos-que-aceleram-a-perda-de-peso",
+      "imagem": "capa"
+    },
+    {
+      "slug": "da-para-emagrecer-sem-recorrer-a-extremismos",
+      "imagem": "capa"
+    },
+    {
+      "slug": "deixe-seus-cabelos-mais-bonitos-cuidando-do-couro-cabeludo",
+      "imagem": "capa"
+    },
+    {
+      "slug": "descubra-as-melhores-formas-de-obter-vitamina-d",
+      "imagem": "capa"
+    },
+    {
+      "slug": "entenda-por-que-voce-nao-consegue-ganhar-musculos",
+      "imagem": "capa"
+    },
+    {
+      "slug": "exercicio-de-respiracao-para-aliviar-dores-no-corpo",
+      "imagem": "capa"
+    },
+    {
+      "slug": "exercicios-para-fortalecer-costas-e-ombros",
+      "imagem": "capa"
+    },
+    {
+      "slug": "exercicio-no-frio-emagrece-mais",
+      "imagem": "capa"
+    },
+    {
+      "slug": "frutas-citricas-os-verdadeiros-beneficios",
+      "imagem": "capa"
+    },
+    {
+      "slug": "habitos-que-fazem-o-seu-cabelo-ficar-mais-fraco-e-fino",
+      "imagem": "capa"
+    },
+    {
+      "slug": "inverno-e-estacao-propicia-para-a-alergia-ocular",
+      "imagem": "capa"
+    },
+    {
+      "slug": "luzes-no-cabelo-dicas-para-clarear-os-fios-sem-danifica-los",
+      "imagem": "capa"
+    },
+    {
+      "slug": "musculacao-x-funcional-qual-a-diferenca",
+      "imagem": "capa"
+    },
+    {
+      "slug": "o-que-acontece-ao-tomar-suco-de-laranja-no-cafe-da-manha",
+      "imagem": "capa"
+    },
+    {
+      "slug": "o-que-e-a-dieta-nordica-e-como-adapta-la-ao-brasil",
+      "imagem": "capa"
+    },
+    {
+      "slug": "opcoes-de-alimentos-para-fugir-da-gordura-trans",
+      "imagem": "capa"
+    },
+    {
+      "slug": "os-melhores-alimentos-para-perder-peso",
+      "imagem": "capa"
+    },
+    {
+      "slug": "os-perigos-da-ma-alimentacao",
+      "imagem": "capa"
+    },
+    {
+      "slug": "pilates-pode-ser-a-salvacao-no-combate-as-dores-cronicas",
+      "imagem": "capa"
+    },
+    {
+      "slug": "remedio-em-estudo-pode-ser-a-cura-do-resfriado",
+      "imagem": "capa"
+    },
+    {
+      "slug": "proteinas-saiba-qual-e-a-quantidade-ideal-de-consumo",
+      "imagem": "capa"
+    },
+    {
+      "slug": "riscos-de-cortar-o-carboidrato-da-sua-alimentacao",
+      "imagem": "capa"
+    },
+    {
+      "slug": "rotina-basica-para-o-cuidado-da-pele",
+      "imagem": "capa"
+    },
+    {
+      "slug": "vive-de-dieta-veja-equivocos-para-deixar-de-acreditar",
+      "imagem": "capa"
+    },
+    {
+      "slug": "truques-simples-para-dar-um-up-no-visual",
+      "imagem": "capa"
+    },
+    {
+      "slug": "veja-5-motivos-para-comer-mais-gordura",
+      "imagem": "capa"
+    },
+    {
+      "slug": "treino-todo-dia-saiba-por-que-isso-nao-e-uma-boa-ideia",
+      "imagem": "capa"
+    },
+    {
+      "slug": "truque-de-meditacao-ajuda-a-controlar-a-ansiedade-em-2-minutos",
+      "imagem": "capa"
+    },
+    {
+      "slug": "treino-hiit-pode-retardar-o-envelhecimento",
+      "imagem": "capa"
+    },
+    {
+      "slug": "nao-saia-de-casa-nos-vamos-ate-voce",
+      "imagem": "capa"
+    },
+    {
+      "slug": "hidratacao-com-protecao-solar-para-uma-pele-saudavel-conheca-o-produto-certo",
+      "imagem": "capa"
+    },
+    {
+      "slug": "omegas-quais-tipos-e-como-escolher-o-melhor",
+      "imagem": "capa"
+    },
+    {
+      "slug": "omegas-quais-tipos-e-como-escolher-o-melhor",
+      "imagem": "86-1749048567.webp"
+    },
+    {
+      "slug": "encontre-a-farmacia-de-manipulacao-mais-proxima-solucoes-personalizadas-ao-seu-alcance",
+      "imagem": "capa"
+    },
+    {
+      "slug": "descubra-os-beneficios-da-farmacia-de-manipulacao-na-zona-leste-de-sao-paulo",
+      "imagem": "capa"
+    },
+    {
+      "slug": "a-ciencia-por-tras-da-aromaterapia-como-os-oleos-essenciais-impactam-a-saude-mental",
+      "imagem": "capa"
+    },
+    {
+      "slug": "sua-saude-sob-medida-bem-estar-e-qualidade-de-vida",
+      "imagem": "capa"
+    },
+    {
+      "slug": "emagrecimento-saudavel-dicas-e-produtos-para-ajudar-na-sua-jornada",
+      "imagem": "capa"
+    },
+    {
+      "slug": "a-verdade-por-tras-dos-oleos-essenciais-funcionam-mesmo",
+      "imagem": "capa"
+    },
+    {
+      "slug": "extrato-de-propolis-para-imunidade-beneficios-e-como-usar",
+      "imagem": "capa"
+    },
+    {
+      "slug": "extrato-de-propolis-para-imunidade-beneficios-e-como-usar",
+      "imagem": "87-1749648414.webp"
+    },
+    {
+      "slug": "extrato-de-propolis-para-imunidade-beneficios-e-como-usar",
+      "imagem": "87-1749648432.webp"
+    },
+    {
+      "slug": "extrato-de-propolis-para-imunidade-beneficios-e-como-usar",
+      "imagem": "87-1749648446.webp"
+    },
+    {
+      "slug": "como-os-cremes-manipulados-podem-ajudar-no-tratamento-da-acne",
+      "imagem": "capa"
+    },
+    {
+      "slug": "como-os-cremes-manipulados-podem-ajudar-no-tratamento-da-acne",
+      "imagem": "acne.webp"
+    },
+    {
+      "slug": "coenzima-q10-o-que-e-e-quem-deve-utilizar",
+      "imagem": "capa"
+    },
+    {
+      "slug": "creatina-beneficios-e-efeitos",
+      "imagem": "capa"
+    },
+    {
+      "slug": "creatina-beneficios-e-efeitos",
+      "imagem": "protein-powder-pouring-into-cup-scaled.webp"
+    },
+    {
+      "slug": "farmacia-de-manipulacao-em-sao-miguel",
+      "imagem": "capa"
+    },
+    {
+      "slug": "vitamina-c-manipulada-inverno-beneficios-doses",
+      "imagem": "capa"
+    },
+    {
+      "slug": "manipulados-para-menopausa-equilibrio-hormonal",
+      "imagem": "capa"
+    }
+  ],
+  "postsSemCapa": [],
+  "conversaoSuspeita": [],
+  "seoSemRankMath": []
+}

@@ -1,0 +1,838 @@
+{
+  "/blog/img/10-razoes-para-consumir-leite-em-todas-as-fases-da-vida/capa.webp": {
+    "largura": 1200,
+    "altura": 630,
+    "larguras": [
+      640,
+      960,
+      1200
+    ]
+  },
+  "/blog/img/15-habitos-que-podem-ajudar-a-controlar-a-ansiedade/capa.webp": {
+    "largura": 1200,
+    "altura": 630,
+    "larguras": [
+      640,
+      960,
+      1200
+    ]
+  },
+  "/blog/img/4-maneiras-de-substituir-o-acucar-no-dia-a-dia/capa.webp": {
+    "largura": 1200,
+    "altura": 630,
+    "larguras": [
+      640,
+      960,
+      1200
+    ]
+  },
+  "/blog/img/5-dicas-para-evitar-resfriados-no-inverno/capa.webp": {
+    "largura": 1200,
+    "altura": 630,
+    "larguras": [
+      640,
+      960,
+      1200
+    ]
+  },
+  "/blog/img/5-estrategias-para-minimizar-a-dor-muscular-pos-treino/capa.webp": {
+    "largura": 1200,
+    "altura": 630,
+    "larguras": [
+      640,
+      960,
+      1200
+    ]
+  },
+  "/blog/img/5-habitos-podem-acrescentar-ate-14-anos-a-sua-vida/capa.webp": {
+    "largura": 1200,
+    "altura": 630,
+    "larguras": [
+      640,
+      960,
+      1200
+    ]
+  },
+  "/blog/img/5-lanches-que-favorecem-a-perda-de-peso/capa.webp": {
+    "largura": 1200,
+    "altura": 630,
+    "larguras": [
+      640,
+      960,
+      1200
+    ]
+  },
+  "/blog/img/5-oleos-essenciais-e-suas-vantagens-para-cada-tipo-de-pele/capa.webp": {
+    "largura": 1200,
+    "altura": 630,
+    "larguras": [
+      640,
+      960,
+      1200
+    ]
+  },
+  "/blog/img/7-especiarias-que-aceleram-o-metabolismo/capa.webp": {
+    "largura": 1200,
+    "altura": 630,
+    "larguras": [
+      640,
+      960,
+      1200
+    ]
+  },
+  "/blog/img/a-ciencia-por-tras-da-aromaterapia-como-os-oleos-essenciais-impactam-a-saude-mental/capa.webp": {
+    "largura": 1200,
+    "altura": 630,
+    "larguras": [
+      640,
+      960,
+      1200
+    ]
+  },
+  "/blog/img/a-verdade-por-tras-dos-oleos-essenciais-funcionam-mesmo/capa.webp": {
+    "largura": 1200,
+    "altura": 630,
+    "larguras": [
+      640,
+      960,
+      1200
+    ]
+  },
+  "/blog/img/agua-com-gas-hidrata-tanto-quanto-a-agua-normal/capa.webp": {
+    "largura": 1200,
+    "altura": 630,
+    "larguras": [
+      640,
+      960,
+      1200
+    ]
+  },
+  "/blog/img/barriga-chapada-dicas-para-tonificar-o-abdomen/capa.webp": {
+    "largura": 1200,
+    "altura": 630,
+    "larguras": [
+      640,
+      960,
+      1200
+    ]
+  },
+  "/blog/img/beneficios-do-oleo-de-abacate-para-a-saude/capa.webp": {
+    "largura": 1200,
+    "altura": 630,
+    "larguras": [
+      640,
+      960,
+      1200
+    ]
+  },
+  "/blog/img/berinjelas-suas-aliadas-na-perda-de-peso/capa.webp": {
+    "largura": 1200,
+    "altura": 630,
+    "larguras": [
+      640,
+      960,
+      1200
+    ]
+  },
+  "/blog/img/cabelos-conheca-os-erros-mais-comuns-ao-usar-o-secador/capa.webp": {
+    "largura": 1200,
+    "altura": 630,
+    "larguras": [
+      640,
+      960,
+      1200
+    ]
+  },
+  "/blog/img/cabelos-secos-como-lidar-com-frizz-e-outros-problemas/capa.webp": {
+    "largura": 1200,
+    "altura": 630,
+    "larguras": [
+      640,
+      960,
+      1200
+    ]
+  },
+  "/blog/img/cafe-verde-como-usa-lo-para-emagrecer/capa.webp": {
+    "largura": 1200,
+    "altura": 630,
+    "larguras": [
+      640,
+      960,
+      1200
+    ]
+  },
+  "/blog/img/coenzima-q10-o-que-e-e-quem-deve-utilizar/capa.webp": {
+    "largura": 1200,
+    "altura": 630,
+    "larguras": [
+      640,
+      960,
+      1200
+    ]
+  },
+  "/blog/img/coenzima-q10-o-que-e-e-quem-deve-utilizar/coezima.webp": {
+    "largura": 1200,
+    "altura": 630,
+    "larguras": [
+      640,
+      960,
+      1200
+    ]
+  },
+  "/blog/img/como-conviver-bem-com-o-sol-no-verao/capa.webp": {
+    "largura": 1200,
+    "altura": 630,
+    "larguras": [
+      640,
+      960,
+      1200
+    ]
+  },
+  "/blog/img/como-diminuir-o-consumo-de-acucar-no-dia-a-dia/capa.webp": {
+    "largura": 1200,
+    "altura": 630,
+    "larguras": [
+      640,
+      960,
+      1200
+    ]
+  },
+  "/blog/img/como-escolher-a-rotina-de-exercicios-certa-para-voce/capa.webp": {
+    "largura": 1200,
+    "altura": 630,
+    "larguras": [
+      640,
+      960,
+      1200
+    ]
+  },
+  "/blog/img/como-escolher-compostos-manipulados-para-estresse-e-sono/capa.webp": {
+    "largura": 1200,
+    "altura": 630,
+    "larguras": [
+      640,
+      960,
+      1200
+    ]
+  },
+  "/blog/img/como-escolher-compostos-manipulados-para-estresse-e-sono/zembrin.webp": {
+    "largura": 640,
+    "altura": 800,
+    "larguras": [
+      640
+    ]
+  },
+  "/blog/img/como-os-cremes-manipulados-podem-ajudar-no-tratamento-da-acne/acne.webp": {
+    "largura": 1200,
+    "altura": 630,
+    "larguras": [
+      640,
+      960,
+      1200
+    ]
+  },
+  "/blog/img/como-os-cremes-manipulados-podem-ajudar-no-tratamento-da-acne/capa.webp": {
+    "largura": 1200,
+    "altura": 630,
+    "larguras": [
+      640,
+      960,
+      1200
+    ]
+  },
+  "/blog/img/como-turbinar-a-hidratacao-nos-dias-mais-secos-de-inverno/capa.webp": {
+    "largura": 1200,
+    "altura": 630,
+    "larguras": [
+      640,
+      960,
+      1200
+    ]
+  },
+  "/blog/img/conheca-15-incriveis-beneficios-do-alho-para-a-saude/capa.webp": {
+    "largura": 1200,
+    "altura": 630,
+    "larguras": [
+      640,
+      960,
+      1200
+    ]
+  },
+  "/blog/img/conheca-os-liquidos-poderosos-que-aceleram-a-perda-de-peso/capa.webp": {
+    "largura": 1200,
+    "altura": 630,
+    "larguras": [
+      640,
+      960,
+      1200
+    ]
+  },
+  "/blog/img/creatina-beneficios-e-efeitos/capa.webp": {
+    "largura": 910,
+    "altura": 455,
+    "larguras": [
+      640,
+      910
+    ]
+  },
+  "/blog/img/creatina-beneficios-e-efeitos/image.webp": {
+    "largura": 758,
+    "altura": 430,
+    "larguras": [
+      640,
+      758
+    ]
+  },
+  "/blog/img/creatina-beneficios-e-efeitos/protein-powder-pouring-into-cup-scaled.webp": {
+    "largura": 1200,
+    "altura": 654,
+    "larguras": [
+      640,
+      960,
+      1200
+    ]
+  },
+  "/blog/img/da-para-emagrecer-sem-recorrer-a-extremismos/capa.webp": {
+    "largura": 1200,
+    "altura": 630,
+    "larguras": [
+      640,
+      960,
+      1200
+    ]
+  },
+  "/blog/img/deixe-seus-cabelos-mais-bonitos-cuidando-do-couro-cabeludo/capa.webp": {
+    "largura": 1200,
+    "altura": 630,
+    "larguras": [
+      640,
+      960,
+      1200
+    ]
+  },
+  "/blog/img/descubra-as-melhores-formas-de-obter-vitamina-d/capa.webp": {
+    "largura": 1200,
+    "altura": 630,
+    "larguras": [
+      640,
+      960,
+      1200
+    ]
+  },
+  "/blog/img/descubra-os-beneficios-da-farmacia-de-manipulacao-na-zona-leste-de-sao-paulo/capa.webp": {
+    "largura": 1200,
+    "altura": 630,
+    "larguras": [
+      640,
+      960,
+      1200
+    ]
+  },
+  "/blog/img/emagrecimento-saudavel-dicas-e-produtos-para-ajudar-na-sua-jornada/capa.webp": {
+    "largura": 1200,
+    "altura": 630,
+    "larguras": [
+      640,
+      960,
+      1200
+    ]
+  },
+  "/blog/img/encontre-a-farmacia-de-manipulacao-mais-proxima-solucoes-personalizadas-ao-seu-alcance/capa.webp": {
+    "largura": 1200,
+    "altura": 629,
+    "larguras": [
+      640,
+      960,
+      1200
+    ]
+  },
+  "/blog/img/entenda-a-importancia-da-vacinacao-para-criancas-e-adultos/capa.webp": {
+    "largura": 1200,
+    "altura": 630,
+    "larguras": [
+      640,
+      960,
+      1200
+    ]
+  },
+  "/blog/img/entenda-por-que-voce-nao-consegue-ganhar-musculos/capa.webp": {
+    "largura": 1200,
+    "altura": 630,
+    "larguras": [
+      640,
+      960,
+      1200
+    ]
+  },
+  "/blog/img/exercicio-de-respiracao-para-aliviar-dores-no-corpo/capa.webp": {
+    "largura": 1200,
+    "altura": 630,
+    "larguras": [
+      640,
+      960,
+      1200
+    ]
+  },
+  "/blog/img/exercicio-no-frio-emagrece-mais/capa.webp": {
+    "largura": 1200,
+    "altura": 630,
+    "larguras": [
+      640,
+      960,
+      1200
+    ]
+  },
+  "/blog/img/exercicios-para-fortalecer-costas-e-ombros/capa.webp": {
+    "largura": 1200,
+    "altura": 630,
+    "larguras": [
+      640,
+      960,
+      1200
+    ]
+  },
+  "/blog/img/extrato-de-propolis-para-imunidade-beneficios-e-como-usar/87-1749648414.webp": {
+    "largura": 1080,
+    "altura": 600,
+    "larguras": [
+      640,
+      960,
+      1080
+    ]
+  },
+  "/blog/img/extrato-de-propolis-para-imunidade-beneficios-e-como-usar/87-1749648432.webp": {
+    "largura": 1080,
+    "altura": 600,
+    "larguras": [
+      640,
+      960,
+      1080
+    ]
+  },
+  "/blog/img/extrato-de-propolis-para-imunidade-beneficios-e-como-usar/87-1749648446.webp": {
+    "largura": 1080,
+    "altura": 600,
+    "larguras": [
+      640,
+      960,
+      1080
+    ]
+  },
+  "/blog/img/extrato-de-propolis-para-imunidade-beneficios-e-como-usar/capa.webp": {
+    "largura": 1080,
+    "altura": 600,
+    "larguras": [
+      640,
+      960,
+      1080
+    ]
+  },
+  "/blog/img/farmacia-de-manipulacao-em-sao-miguel/capa.webp": {
+    "largura": 1200,
+    "altura": 800,
+    "larguras": [
+      640,
+      960,
+      1200
+    ]
+  },
+  "/blog/img/farmacia-de-manipulacao-em-sao-miguel/image-1.webp": {
+    "largura": 757,
+    "altura": 465,
+    "larguras": [
+      640,
+      757
+    ]
+  },
+  "/blog/img/farmacia-de-manipulacao-em-sao-miguel/image-2.webp": {
+    "largura": 755,
+    "altura": 496,
+    "larguras": [
+      640,
+      755
+    ]
+  },
+  "/blog/img/formulas-manipuladas-que-fortalecem-a-imunidade-infantil/capa.webp": {
+    "largura": 1200,
+    "altura": 630,
+    "larguras": [
+      640,
+      960,
+      1200
+    ]
+  },
+  "/blog/img/frutas-citricas-os-verdadeiros-beneficios/capa.webp": {
+    "largura": 1200,
+    "altura": 630,
+    "larguras": [
+      640,
+      960,
+      1200
+    ]
+  },
+  "/blog/img/habitos-que-fazem-o-seu-cabelo-ficar-mais-fraco-e-fino/capa.webp": {
+    "largura": 1200,
+    "altura": 630,
+    "larguras": [
+      640,
+      960,
+      1200
+    ]
+  },
+  "/blog/img/hidratacao-com-protecao-solar-para-uma-pele-saudavel-conheca-o-produto-certo/capa.webp": {
+    "largura": 1200,
+    "altura": 600,
+    "larguras": [
+      640,
+      960,
+      1200
+    ]
+  },
+  "/blog/img/inverno-e-estacao-propicia-para-a-alergia-ocular/capa.webp": {
+    "largura": 1200,
+    "altura": 630,
+    "larguras": [
+      640,
+      960,
+      1200
+    ]
+  },
+  "/blog/img/luzes-no-cabelo-dicas-para-clarear-os-fios-sem-danifica-los/capa.webp": {
+    "largura": 1200,
+    "altura": 630,
+    "larguras": [
+      640,
+      960,
+      1200
+    ]
+  },
+  "/blog/img/manipulados-para-ansiedade-como-ativos-naturais-ajudam-no-controle-emocional-no-sono-e-no-bem-estar/capa.webp": {
+    "largura": 1200,
+    "altura": 630,
+    "larguras": [
+      640,
+      960,
+      1200
+    ]
+  },
+  "/blog/img/manipulados-para-menopausa-equilibrio-hormonal/amora.webp": {
+    "largura": 640,
+    "altura": 800,
+    "larguras": [
+      640
+    ]
+  },
+  "/blog/img/manipulados-para-menopausa-equilibrio-hormonal/capa.webp": {
+    "largura": 1200,
+    "altura": 800,
+    "larguras": [
+      640,
+      960,
+      1200
+    ]
+  },
+  "/blog/img/minoxidil-manipulado/capa.webp": {
+    "largura": 1200,
+    "altura": 672,
+    "larguras": [
+      640,
+      960,
+      1200
+    ]
+  },
+  "/blog/img/musculacao-x-funcional-qual-a-diferenca/capa.webp": {
+    "largura": 1200,
+    "altura": 630,
+    "larguras": [
+      640,
+      960,
+      1200
+    ]
+  },
+  "/blog/img/nao-saia-de-casa-nos-vamos-ate-voce/capa.webp": {
+    "largura": 1200,
+    "altura": 630,
+    "larguras": [
+      640,
+      960,
+      1200
+    ]
+  },
+  "/blog/img/novembro-azul-solucoes-manipuladas-para-a-saude-do-homem/capa.webp": {
+    "largura": 1200,
+    "altura": 630,
+    "larguras": [
+      640,
+      960,
+      1200
+    ]
+  },
+  "/blog/img/o-coentro-e-um-superaliado-da-saude/capa.webp": {
+    "largura": 1200,
+    "altura": 630,
+    "larguras": [
+      640,
+      960,
+      1200
+    ]
+  },
+  "/blog/img/o-que-acontece-ao-tomar-suco-de-laranja-no-cafe-da-manha/capa.webp": {
+    "largura": 1200,
+    "altura": 630,
+    "larguras": [
+      640,
+      960,
+      1200
+    ]
+  },
+  "/blog/img/o-que-e-a-dieta-nordica-e-como-adapta-la-ao-brasil/capa.webp": {
+    "largura": 1200,
+    "altura": 630,
+    "larguras": [
+      640,
+      960,
+      1200
+    ]
+  },
+  "/blog/img/oleo-essencial-de-melaleuca-beneficios-para-a-pele-e-o-sistema-imunologico/c393leo-essencial-de-melaleuca.webp": {
+    "largura": 1200,
+    "altura": 630,
+    "larguras": [
+      640,
+      960,
+      1200
+    ]
+  },
+  "/blog/img/oleo-essencial-de-melaleuca-beneficios-para-a-pele-e-o-sistema-imunologico/capa.webp": {
+    "largura": 1200,
+    "altura": 630,
+    "larguras": [
+      640,
+      960,
+      1200
+    ]
+  },
+  "/blog/img/omegas-quais-tipos-e-como-escolher-o-melhor/86-1749048567.webp": {
+    "largura": 1200,
+    "altura": 630,
+    "larguras": [
+      640,
+      960,
+      1200
+    ]
+  },
+  "/blog/img/omegas-quais-tipos-e-como-escolher-o-melhor/capa.webp": {
+    "largura": 1200,
+    "altura": 630,
+    "larguras": [
+      640,
+      960,
+      1200
+    ]
+  },
+  "/blog/img/opcoes-de-alimentos-para-fugir-da-gordura-trans/capa.webp": {
+    "largura": 1200,
+    "altura": 630,
+    "larguras": [
+      640,
+      960,
+      1200
+    ]
+  },
+  "/blog/img/os-melhores-alimentos-para-perder-peso/capa.webp": {
+    "largura": 1200,
+    "altura": 630,
+    "larguras": [
+      640,
+      960,
+      1200
+    ]
+  },
+  "/blog/img/os-perigos-da-ma-alimentacao/capa.webp": {
+    "largura": 1200,
+    "altura": 630,
+    "larguras": [
+      640,
+      960,
+      1200
+    ]
+  },
+  "/blog/img/pilates-pode-ser-a-salvacao-no-combate-as-dores-cronicas/capa.webp": {
+    "largura": 1200,
+    "altura": 630,
+    "larguras": [
+      640,
+      960,
+      1200
+    ]
+  },
+  "/blog/img/pimenta-preta-e-aliada-na-perda-de-peso/capa.webp": {
+    "largura": 1200,
+    "altura": 630,
+    "larguras": [
+      640,
+      960,
+      1200
+    ]
+  },
+  "/blog/img/proteinas-saiba-qual-e-a-quantidade-ideal-de-consumo/capa.webp": {
+    "largura": 1200,
+    "altura": 630,
+    "larguras": [
+      640,
+      960,
+      1200
+    ]
+  },
+  "/blog/img/remedio-em-estudo-pode-ser-a-cura-do-resfriado/capa.webp": {
+    "largura": 1200,
+    "altura": 630,
+    "larguras": [
+      640,
+      960,
+      1200
+    ]
+  },
+  "/blog/img/riscos-de-cortar-o-carboidrato-da-sua-alimentacao/capa.webp": {
+    "largura": 1200,
+    "altura": 630,
+    "larguras": [
+      640,
+      960,
+      1200
+    ]
+  },
+  "/blog/img/rotina-basica-para-o-cuidado-da-pele/capa.webp": {
+    "largura": 1200,
+    "altura": 630,
+    "larguras": [
+      640,
+      960,
+      1200
+    ]
+  },
+  "/blog/img/sua-saude-sob-medida-bem-estar-e-qualidade-de-vida/capa.webp": {
+    "largura": 1200,
+    "altura": 630,
+    "larguras": [
+      640,
+      960,
+      1200
+    ]
+  },
+  "/blog/img/suplementacao-manipulada-para-atletas-energia-recuperacao-e-performance/capa.webp": {
+    "largura": 1200,
+    "altura": 630,
+    "larguras": [
+      640,
+      960,
+      1200
+    ]
+  },
+  "/blog/img/suplementacao-manipulada-para-atletas-energia-recuperacao-e-performance/l-carnitina.webp": {
+    "largura": 640,
+    "altura": 800,
+    "larguras": [
+      640
+    ]
+  },
+  "/blog/img/treino-hiit-pode-retardar-o-envelhecimento/capa.webp": {
+    "largura": 1200,
+    "altura": 630,
+    "larguras": [
+      640,
+      960,
+      1200
+    ]
+  },
+  "/blog/img/treino-todo-dia-saiba-por-que-isso-nao-e-uma-boa-ideia/capa.webp": {
+    "largura": 1200,
+    "altura": 630,
+    "larguras": [
+      640,
+      960,
+      1200
+    ]
+  },
+  "/blog/img/truque-de-meditacao-ajuda-a-controlar-a-ansiedade-em-2-minutos/capa.webp": {
+    "largura": 1200,
+    "altura": 630,
+    "larguras": [
+      640,
+      960,
+      1200
+    ]
+  },
+  "/blog/img/truques-simples-para-dar-um-up-no-visual/capa.webp": {
+    "largura": 1200,
+    "altura": 630,
+    "larguras": [
+      640,
+      960,
+      1200
+    ]
+  },
+  "/blog/img/veja-5-motivos-para-comer-mais-gordura/capa.webp": {
+    "largura": 1200,
+    "altura": 630,
+    "larguras": [
+      640,
+      960,
+      1200
+    ]
+  },
+  "/blog/img/vitamina-c-manipulada-inverno-beneficios-doses/2762.webp": {
+    "largura": 1200,
+    "altura": 672,
+    "larguras": [
+      640,
+      960,
+      1200
+    ]
+  },
+  "/blog/img/vitamina-c-manipulada-inverno-beneficios-doses/capa.webp": {
+    "largura": 1200,
+    "altura": 673,
+    "larguras": [
+      640,
+      960,
+      1200
+    ]
+  },
+  "/blog/img/vitamina-d-para-adultos-descubra-como-fortalecer-ossos-imunidade-e-disposicao/capa.webp": {
+    "largura": 1200,
+    "altura": 630,
+    "larguras": [
+      640,
+      960,
+      1200
+    ]
+  },
+  "/blog/img/vitamina-d-para-adultos-descubra-como-fortalecer-ossos-imunidade-e-disposicao/descubra-as-melhores-formas-de-obter-vitamina-d-1556819653.webp": {
+    "largura": 1200,
+    "altura": 630,
+    "larguras": [
+      640,
+      960,
+      1200
+    ]
+  },
+  "/blog/img/vitaminas-para-imunidade/capa.webp": {
+    "largura": 1200,
+    "altura": 800,
+    "larguras": [
+      640,
+      960,
+      1200
+    ]
+  },
+  "/blog/img/vive-de-dieta-veja-equivocos-para-deixar-de-acreditar/capa.webp": {
+    "largura": 1200,
+    "altura": 630,
+    "larguras": [
+      640,
+      960,
+      1200
+    ]
+  }
+}

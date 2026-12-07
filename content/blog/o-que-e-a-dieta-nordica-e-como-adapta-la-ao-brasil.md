@@ -34,11 +34,11 @@ cardápio. “Em indivíduos obesos, a inflamação deve ser controlada com a re
 
 Toda vez que alguma dieta gringa ganha fama, é muito comum a gente se decepcionar logo de cara: os ingredientes e alimentos são muito caros ou difíceis de achar. A alimentação nórdica leva em conta nutrientes encontrados em diversos tipos de frutas, verduras, peixes e óleos, e por isso se torna fácil escolher aqueles em maior abundância no Brasil (nosso bolso agradece!):
 
-1) As “berries” podem ser substituídas por frutas vermelhas brasileiras ricas em polifenóis: jabuticaba, amora, romã, pitanga, morangos orgânicos, além de outras fontes já bem consumidas pelos brasileiros (cebola, repolho, batata-inglesa, manga, mamão papaia, tangerina, laranja, banana e abacaxi);
+1\) As “berries” podem ser substituídas por frutas vermelhas brasileiras ricas em polifenóis: jabuticaba, amora, romã, pitanga, morangos orgânicos, além de outras fontes já bem consumidas pelos brasileiros (cebola, repolho, batata-inglesa, manga, mamão papaia, tangerina, laranja, banana e abacaxi);
 
-2) Priorize peixes ricos em ômega-3 quando for ao mercado (atum, sardinha, salmão e arenque). O óleo de canola e o azeite de oliva extra-virgem vão no lugar do óleo de colza, uma vez que têm ácidos graxos insaturados;
+2\) Priorize peixes ricos em ômega-3 quando for ao mercado (atum, sardinha, salmão e arenque). O óleo de canola e o azeite de oliva extra-virgem vão no lugar do óleo de colza, uma vez que têm ácidos graxos insaturados;
 
-3) Para os grãos integrais, aposte em: aveia não-transgênica, sementes (chia, girassol, abóbora) e leguminosas (feijões, ervilha, lentilha e grão-de-bico). “As frutas e vegetais, em geral, devem ser orgânicos para reduzir a exposição aos compostos químicos maléficos à saúde, denominados xenobióticos”, lembra a nutricionista.
+3\) Para os grãos integrais, aposte em: aveia não-transgênica, sementes (chia, girassol, abóbora) e leguminosas (feijões, ervilha, lentilha e grão-de-bico). “As frutas e vegetais, em geral, devem ser orgânicos para reduzir a exposição aos compostos químicos maléficos à saúde, denominados xenobióticos”, lembra a nutricionista.
 
 Para manter o foco no seu objetivo, o segredo é variar o que leva ao prato. “É preciso ter cautela e lembrar que dietas engessadas e restritivas são difíceis de serem seguidas em longo prazo e podem desencadear transtornos como a compulsão alimentar”, alerta. E lembre-se de que é importante procurar um especialista antes de começar qualquer regime.
 

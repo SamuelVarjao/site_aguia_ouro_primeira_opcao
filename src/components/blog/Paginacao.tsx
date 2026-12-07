@@ -11,6 +11,10 @@ type Props = {
  * Paginação em links comuns (`<a href>`), um por página: é assim que o
  * Googlebot alcança o arquivo inteiro. Nada de "carregar mais" em JavaScript,
  * que deixaria os posts antigos invisíveis para o rastreador.
+ *
+ * "Anterior" e "Próxima" simplesmente não aparecem nas pontas, em vez de
+ * aparecerem apagados: botão desabilitado em cinza claro reprova no contraste
+ * e não ajuda ninguém.
  */
 export default function Paginacao({ pagina, totalDePaginas, caminho }: Props) {
   if (totalDePaginas <= 1) return null;
@@ -20,8 +24,8 @@ export default function Paginacao({ pagina, totalDePaginas, caminho }: Props) {
   return (
     <nav aria-label="Paginação do blog" className="mt-14 md:mt-20">
       <ul className="label flex flex-wrap items-center justify-center gap-2 text-[0.75rem]">
-        <li>
-          {pagina > 1 ? (
+        {pagina > 1 ? (
+          <li>
             <Link
               href={caminho(pagina - 1)}
               rel="prev"
@@ -29,19 +33,15 @@ export default function Paginacao({ pagina, totalDePaginas, caminho }: Props) {
             >
               Anterior
             </Link>
-          ) : (
-            <span className="btn btn-nav btn-ghost-navy pointer-events-none opacity-40">
-              Anterior
-            </span>
-          )}
-        </li>
+          </li>
+        ) : null}
 
         {paginas.map((n) => (
           <li key={n}>
             {n === pagina ? (
               <span
                 aria-current="page"
-                className="grid size-10 place-items-center rounded-button border-[1.5px] border-navy-900 bg-navy-900 text-white"
+                className="grid size-10 place-items-center rounded-button border border-navy-900 bg-navy-900 text-white"
               >
                 {n}
               </span>
@@ -57,8 +57,8 @@ export default function Paginacao({ pagina, totalDePaginas, caminho }: Props) {
           </li>
         ))}
 
-        <li>
-          {pagina < totalDePaginas ? (
+        {pagina < totalDePaginas ? (
+          <li>
             <Link
               href={caminho(pagina + 1)}
               rel="next"
@@ -66,12 +66,8 @@ export default function Paginacao({ pagina, totalDePaginas, caminho }: Props) {
             >
               Próxima
             </Link>
-          ) : (
-            <span className="btn btn-nav btn-ghost-navy pointer-events-none opacity-40">
-              Próxima
-            </span>
-          )}
-        </li>
+          </li>
+        ) : null}
       </ul>
     </nav>
   );

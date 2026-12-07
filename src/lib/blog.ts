@@ -14,6 +14,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import matter from "gray-matter";
+import rehypeRaw from "rehype-raw";
 import rehypeSanitize, { defaultSchema } from "rehype-sanitize";
 import rehypeSlug from "rehype-slug";
 import rehypeStringify from "rehype-stringify";
@@ -302,14 +303,16 @@ const ESQUEMA = {
   ...defaultSchema,
   attributes: {
     ...defaultSchema.attributes,
+    // Nomes em hast (camelCase), que é o que o sanitizador compara.
     img: [
       ...(defaultSchema.attributes?.img ?? []),
-      "srcset",
+      "srcSet",
       "sizes",
       "loading",
       "decoding",
       "width",
       "height",
+      "fetchPriority",
     ],
     a: [...(defaultSchema.attributes?.a ?? []), "target", "rel"],
   },
@@ -382,10 +385,20 @@ function realcarMidia() {
   };
 }
 
+/*
+ * `allowDangerousHtml` + `rehype-raw` fazem o HTML inline do Markdown ser
+ * entendido como marcação, e não impresso como texto. É necessário porque o
+ * exportador escreve <strong> em alguns trechos: "**UVA–**Este", vindo de
+ * `<strong>UVA–</strong>Este`, não é negrito em CommonMark (o ** de fechamento
+ * fica entre pontuação e letra), e sairia com os asteriscos à mostra.
+ * "Dangerous" só até o passo seguinte: o rehype-sanitize vem logo depois e é
+ * ele que decide o que pode ficar.
+ */
 const processador = unified()
   .use(remarkParse)
   .use(remarkGfm)
-  .use(remarkRehype)
+  .use(remarkRehype, { allowDangerousHtml: true })
+  .use(rehypeRaw)
   .use(rehypeSanitize, ESQUEMA)
   .use(rehypeSlug)
   .use(realcarMidia)

@@ -385,6 +385,74 @@ turndown.addRule("legenda", {
   replacement: (conteudo) => (conteudo.trim() ? `\n\n*${conteudo.trim()}*\n\n` : ""),
 });
 
+/*
+ * Negrito e itálico: quando o Markdown não dá conta, sai HTML.
+ *
+ * CommonMark tem regra de "flanco" para os delimitadores. `<strong>UVA–</strong>Este`
+ * viraria `**UVA–**Este`, que NÃO é negrito: o ** de fechamento está entre
+ * pontuação e letra, então não pode fechar — e a página mostraria os
+ * asteriscos. Nesses casos a marcação sai como HTML, que o lado da leitura
+ * entende (rehype-raw) e sanitiza. Nos outros 99% dos trechos continua
+ * Markdown normal.
+ */
+function textoVizinho(no, lado) {
+  const vizinho = lado === "antes" ? no.previousSibling : no.nextSibling;
+  if (!vizinho) return "";
+  const texto = vizinho.textContent ?? "";
+  return lado === "antes" ? texto.slice(-1) : texto.slice(0, 1);
+}
+
+const PONTUACAO = /[!-/:-@[-`{-~\u2010-\u205e\u00a1-\u00bf\u2018\u2019\u201c\u201d]/;
+const ESPACO = /\s|^$/;
+
+/** O par de delimitadores conseguiria abrir e fechar onde está? */
+function delimitadoresFuncionam(conteudo, no) {
+  const primeiro = conteudo.slice(0, 1);
+  const ultimo = conteudo.slice(-1);
+  if (ESPACO.test(primeiro) || ESPACO.test(ultimo)) return false;
+
+  const antes = textoVizinho(no, "antes");
+  const depois = textoVizinho(no, "depois");
+
+  // Abertura: precisa ser "left-flanking".
+  if (
+    PONTUACAO.test(primeiro) &&
+    !(ESPACO.test(antes) || PONTUACAO.test(antes))
+  ) {
+    return false;
+  }
+  // Fechamento: precisa ser "right-flanking".
+  if (
+    PONTUACAO.test(ultimo) &&
+    !(ESPACO.test(depois) || PONTUACAO.test(depois))
+  ) {
+    return false;
+  }
+  return true;
+}
+
+for (const [nome, etiquetas_, delimitador] of [
+  ["negrito", ["strong", "b"], "**"],
+  ["italico", ["em", "i"], "*"],
+]) {
+  turndown.addRule(nome, {
+    filter: etiquetas_,
+    replacement: (conteudo, no) => {
+      if (!conteudo.trim()) return conteudo;
+      const corte = conteudo.trim();
+      const sobraEsquerda = conteudo.slice(0, conteudo.indexOf(corte[0]));
+      const sobraDireita = conteudo.slice(
+        conteudo.indexOf(corte[0]) + corte.length,
+      );
+      if (delimitadoresFuncionam(corte, no)) {
+        return `${sobraEsquerda}${delimitador}${corte}${delimitador}${sobraDireita}`;
+      }
+      const etiqueta = etiquetas_[0];
+      return `${sobraEsquerda}<${etiqueta}>${corte}</${etiqueta}>${sobraDireita}`;
+    },
+  });
+}
+
 /** Tira o que é só marcação do WordPress, sem tocar no texto. */
 function limparHtml(html) {
   return (
@@ -562,10 +630,22 @@ function trocarLinks(html, { slug, slugsMigrados, resolvidos, relatorio }) {
   });
 }
 
+/* Uma barra invertida seguida de ")", escrita com String.raw: é o escape
+   que o Markdown precisa, e assim o arquivo não depende de barra dobrada. */
+const BARRA_PARENTESE = String.raw`\)`;
+
 /** Markdown enxuto: sem linhas em branco de sobra nem espaços no fim. */
 function arrumarMarkdown(md) {
   return md
     .replace(/ /g, " ")
+    /* Parágrafo que começa com "1)" é texto corrido no WordPress, mas o
+       CommonMark leria como item de lista ordenada — e aí o "1)" viraria
+       marcador e desapareceria do texto. O turndown escapa "1." e esquece o
+       "1)". Itens de lista de verdade saem do turndown como "1. ". */
+    .replace(
+      /^(\d+)\)(\s)/gm,
+      (_tudo, numero, espaco) => `${numero}${BARRA_PARENTESE}${espaco}`,
+    )
     .split("\n")
     .map((linha) => linha.replace(/[ \t]+$/, ""))
     .join("\n")
@@ -818,7 +898,10 @@ async function main() {
     html = trocarLinks(html, { slug, slugsMigrados, resolvidos, relatorio });
     const markdown = arrumarMarkdown(turndown.turndown(html));
 
-    if (/<(?!\/?(?:img|br)\b)[a-z][^>]*>/i.test(markdown)) {
+    /* HTML que o exportador escreve de propósito (img, br e o negrito/itálico
+       que o Markdown não expressa) não conta como sobra. */
+    const SOBRA_HTML = /<(?!\/?(?:img|br|strong|b|em|i)\b)[a-z][^>]*>/i;
+    if (SOBRA_HTML.test(markdown)) {
       relatorio.conversaoSuspeita.push({
         slug,
         motivo: "sobrou HTML no Markdown",

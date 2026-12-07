@@ -30,7 +30,7 @@ Além de procurar ajuda de profissionais da saúde, psicólogos e psiquiatras, q
 
 **4\. Pratique algum exercício físico:** A atividade física é um dos melhores jeitos de liberar a endorfina, hormônio responsável pela sensação de prazer, ajudando a aliviar o estresse e a ansiedade.
 
-**5\. Abrace mais:** Abraçar é a forma mais simples de liberar oxitocina, o hormônio do amor e da felicidade.
+<strong>5\. Abrace mais:</strong> Abraçar é a forma mais simples de liberar oxitocina, o hormônio do amor e da felicidade.
 
 **6\. Fique perto das pessoas que você gosta.**
 

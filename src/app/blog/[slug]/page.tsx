@@ -153,7 +153,7 @@ export default async function PostPage({ params }: Props) {
 
               <h1 className="t-h1 mt-4 text-navy-900">{post.titulo}</h1>
 
-              <p className="t-small mt-6 text-navy-900/60">
+              <p className="t-small mt-6 text-navy-900/70">
                 <span>{post.autor}</span>
                 <span aria-hidden="true"> · </span>
                 Publicado em{" "}

@@ -20,7 +20,7 @@ Entender tudo sobre **proteção solar no verão** é o primeiro passo para deci
 
 Os raios produzidos pelo sol, o  UVA e o UVB , apresentam cerca de 95% da radiação que o corpo  absorve. Isso resulta na aparição de sardas, manchas, rugas, e pintas e em alguns casos mais graves até tumores benignos ou malignos:
 
-**UVA–**Este tipo de raio possui uma variação de intensidade durante o dia, porém ele com uma intensa exposição, acaba por penetrar profundamente na pele, o que resulta no envelhecimento  precoce e possivelmente no câncer de pele;
+<strong>UVA–</strong>Este tipo de raio possui uma variação de intensidade durante o dia, porém ele com uma intensa exposição, acaba por penetrar profundamente na pele, o que resulta no envelhecimento  precoce e possivelmente no câncer de pele;
 **UVB-** É mais comum no horário 10h e 16h. Com a exposição em excesso o raio UVB causa queimaduras em casos mais graves ou forte vermelhidão.
 MAs, basta seguir as orientações e tomar sol com saúde, absorvendo todas as vitaminas necessárias para o nosso bem-estar. Então, confira algumas dicas para ter a pele saudável enquanto se expõe no sol.
 

@@ -6,6 +6,7 @@ import FaleComFarmaceutica from "@/components/blog/FaleComFarmaceutica";
 import ImagemBlog from "@/components/blog/ImagemBlog";
 import PostsRelacionados from "@/components/blog/PostsRelacionados";
 import Trilha from "@/components/blog/Trilha";
+import Chalk from "@/components/Chalk";
 import JsonLd from "@/components/JsonLd";
 import { gerarBreadcrumb, noBlogPosting } from "@/lib/json-ld";
 import {
@@ -123,7 +124,13 @@ export default async function PostPage({ params }: Props) {
       <JsonLd extras={extrasJsonLd} />
 
       <article>
-        <header className="pt-[calc(var(--nav-height)+1.75rem)] md:pt-[calc(var(--nav-height)+2.75rem)]">
+        <header className="relative isolate pt-[calc(var(--nav-height)+1.75rem)] md:pt-[calc(var(--nav-height)+2.75rem)]">
+          <Chalk
+            shape="blob-tall"
+            parallax={0.16}
+            className="absolute -top-4 -left-24 -z-10 w-32 rotate-[24deg] text-navy-900 md:-left-28 md:w-52"
+          />
+
           <div className="container-page">
             <Trilha
               itens={[
@@ -178,6 +185,12 @@ export default async function PostPage({ params }: Props) {
                   </>
                 ) : null}
               </p>
+
+              <Chalk
+                shape="squiggle"
+                draw
+                className="mt-7 w-24 text-gold-400"
+              />
             </div>
           </div>
 
@@ -185,16 +198,27 @@ export default async function PostPage({ params }: Props) {
               Quando o alt_text da mídia vinha vazio no WordPress, o alt sai
               vazio de propósito — inventar descrição de imagem de saúde é
               decisão da farmácia, e está na lista de pendências. */}
-          <div className="container-page mt-10">
-            <div className="relative mx-auto aspect-[16/9] max-w-[900px] overflow-hidden rounded-card bg-navy-050">
-              <ImagemBlog
-                caminho={post.capa}
-                alt={post.capaAlt}
-                sizes="(min-width: 1024px) 900px, 100vw"
-                prioritaria
-                preencher
-                className="object-cover"
+          <div className="container-page mt-12 md:mt-14">
+            <div className="relative mx-auto max-w-[900px]">
+              <div
+                aria-hidden="true"
+                data-parallax="0.06"
+                className="board absolute -top-5 -left-4 h-[72%] w-[58%] -rotate-[1.5deg] md:-top-7 md:-left-8"
               />
+              <Chalk
+                shape="stars"
+                className="absolute -top-7 right-3 z-10 w-14 text-gold-400 md:-top-9 md:right-6 md:w-20"
+              />
+              <div className="relative aspect-[16/9] overflow-hidden bg-navy-050 shadow-lg">
+                <ImagemBlog
+                  caminho={post.capa}
+                  alt={post.capaAlt}
+                  sizes="(min-width: 1024px) 900px, 100vw"
+                  prioritaria
+                  preencher
+                  className="object-cover"
+                />
+              </div>
             </div>
           </div>
         </header>
@@ -207,14 +231,13 @@ export default async function PostPage({ params }: Props) {
 
           <div className="mx-auto max-w-[40rem]">
             <AvisoSaude />
-            <FaleComFarmaceutica />
           </div>
+
+          <FaleComFarmaceutica />
         </div>
       </article>
 
-      <div className="container-page pb-16 md:pb-24">
-        <PostsRelacionados posts={postsRelacionados(post)} />
-      </div>
+      <PostsRelacionados posts={postsRelacionados(post)} />
     </main>
   );
 }

@@ -104,6 +104,9 @@ export default async function CategoriaPaginaPage({ params }: Props) {
         ]}
         eyebrow={`Blog · página ${pagina}`}
         titulo={categoria.nome}
+        lead={categoria.descricao}
+        drawing="pote_capsula"
+        tone="navy"
       />
 
       <Listagem
@@ -111,6 +114,7 @@ export default async function CategoriaPaginaPage({ params }: Props) {
         pagina={pagina}
         totalDePaginas={total}
         caminho={(p) => caminhoDaCategoria(categoria.slug, p)}
+        categoriaAtual={categoria.slug}
       />
     </main>
   );

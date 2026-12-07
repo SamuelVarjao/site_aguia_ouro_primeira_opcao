@@ -82,12 +82,18 @@ export default function Newsletter() {
             className="absolute -top-5 -left-4 h-full w-full rotate-[-1.5deg] bg-pastel-gold md:-top-6 md:-left-6"
           />
           <div className="relative grid items-center gap-8 bg-pastel-navy px-6 py-10 shadow-lg sm:px-10 md:grid-cols-[auto_1fr] md:gap-10 md:px-12 md:py-12">
-            <Drawing
-              name="blog"
-              decorativo
-              sizes="(min-width: 768px) 170px, 130px"
-              className="w-32 -rotate-6 md:w-40"
-            />
+            {/* O desenho precisa deste <div>: o `Drawing` sai como
+                <picture class="contents">, então quem vira item da grade são
+                os FILHOS do <picture> — o <source> do AVIF ocupava a primeira
+                coluna e o <img> ficava com 0 de largura, sumindo da tela. */}
+            <div className="w-32 -rotate-6 md:w-40">
+              <Drawing
+                name="blog"
+                decorativo
+                sizes="(min-width: 768px) 170px, 130px"
+                className="w-full"
+              />
+            </div>
 
             <div>
               <h2 className="t-h2 max-w-[22ch]">

@@ -14,7 +14,15 @@ type Props = {
   drawingAlt?: string;
   /** Linha de dados do post (data, atualização, tempo de leitura). */
   meta?: ReactNode;
+  /** Cor do quadrado pastel atrás do desenho, como no `PageHero`. */
+  tone?: "navy" | "gold" | "gray";
 };
+
+const TONE = {
+  navy: "bg-pastel-navy",
+  gold: "bg-pastel-gold",
+  gray: "bg-pastel-gray",
+} as const;
 
 /**
  * Abertura das páginas do blog. É o `PageHero` do site com a trilha de
@@ -29,6 +37,7 @@ export default function CabecalhoBlog({
   drawing,
   drawingAlt,
   meta,
+  tone = "gold",
 }: Props) {
   return (
     <section className="relative isolate overflow-hidden pt-[calc(var(--nav-height)+1.75rem)] pb-10 md:pt-[calc(var(--nav-height)+2.75rem)] md:pb-14">
@@ -36,6 +45,13 @@ export default function CabecalhoBlog({
         shape="blob-tall"
         parallax={0.16}
         className="absolute -bottom-6 -left-20 -z-10 w-28 rotate-[24deg] text-navy-900 md:top-32 md:bottom-auto md:-left-24 md:w-52"
+      />
+      {/* Hachura à direita, como no hero da home: fecha a composição quando
+          há desenho e sobra espaço na borda. */}
+      <Chalk
+        shape="hatch"
+        parallax={-0.1}
+        className="absolute -right-16 top-[30%] -z-10 hidden w-64 text-gold-400/60 lg:block"
       />
 
       <div className="container-page">
@@ -65,7 +81,7 @@ export default function CabecalhoBlog({
             >
               <div
                 aria-hidden="true"
-                className="absolute inset-[8%] rotate-[-4deg] bg-pastel-gold"
+                className={`absolute inset-[8%] rotate-[-4deg] ${TONE[tone]}`}
               />
               <Chalk
                 shape="stars"

@@ -336,6 +336,40 @@
     border-color: var(--color-navy-600);
   }
 
+  /* Etiqueta de categoria do blog: pílula de papel. A categoria aberta e o
+     ponteiro trocam para marinho cheio, como os botões. */
+  .chip {
+    display: inline-flex;
+    align-items: center;
+    min-height: 38px;
+    padding: 7px 15px;
+    border: 1px solid var(--color-border-subtle);
+    border-radius: var(--radius-pill);
+    background-color: var(--color-white);
+    font-family: var(--font-sans);
+    font-size: 0.8125rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    line-height: 1.2;
+    white-space: nowrap;
+    color: var(--color-navy-900);
+    transition:
+      background-color var(--duration-base) var(--ease),
+      border-color var(--duration-base) var(--ease),
+      color var(--duration-base) var(--ease);
+  }
+
+  .chip:hover {
+    border-color: var(--color-navy-900);
+    background-color: var(--color-navy-050);
+  }
+
+  .chip[aria-current="page"] {
+    background-color: var(--color-navy-900);
+    border-color: var(--color-navy-900);
+    color: var(--color-white);
+  }
+
   /* Painel de lousa: marinho com uma leve poeira de giz. */
   .board {
     position: relative;
@@ -685,6 +719,19 @@ body:has(.overlap-footer) footer {
     margin-top: 1.15em;
   }
 
+  /* Abertura do post em corpo maior, como o .t-lead do resto do site: dá ao
+     texto um degrau de entrada em vez de começar na medida de leitura. */
+  .prose-blog > p:first-of-type {
+    font-size: 1.1875rem;
+    line-height: 1.6;
+  }
+
+  @media (min-width: 768px) {
+    .prose-blog > p:first-of-type {
+      font-size: 1.3125rem;
+    }
+  }
+
   .prose-blog h2,
   .prose-blog h3,
   .prose-blog h4 {
@@ -698,7 +745,18 @@ body:has(.overlap-footer) footer {
   .prose-blog h2 {
     font-size: clamp(1.625rem, 1.2rem + 1.4vw, 2.125rem);
     line-height: 1.18;
-    margin-top: 2em;
+    margin-top: 2.25em;
+  }
+
+  /* Traço dourado curto antes de cada seção — é o mesmo sinal do sublinhado
+     em giz dos títulos da home, em escala de leitura. */
+  .prose-blog h2::before {
+    content: "";
+    display: block;
+    width: 2.25rem;
+    height: 2px;
+    margin-bottom: 0.75rem;
+    background-color: var(--color-gold-400);
   }
 
   .prose-blog h3 {
@@ -763,22 +821,39 @@ body:has(.overlap-footer) footer {
     margin-top: 0.5em;
   }
 
+  /* Mesma citação dos depoimentos da home: aspa dourada grande, sem a barra
+     lateral que lembrava caixa de aviso. */
   .prose-blog blockquote {
-    border-left: 3px solid var(--color-gold-400);
-    padding-left: 1.1em;
+    position: relative;
+    margin-block: 2em;
+    padding-left: 2.75rem;
     font-family: var(--font-serif);
-    font-size: 1.1875rem;
+    font-size: 1.25rem;
     font-style: italic;
+    line-height: 1.4;
     color: var(--color-navy-900);
   }
 
+  .prose-blog blockquote::before {
+    content: "“";
+    position: absolute;
+    top: -0.08em;
+    left: 0;
+    font-family: var(--font-serif);
+    font-size: 3.25rem;
+    line-height: 1;
+    color: var(--color-gold-400);
+  }
+
+  /* Canto reto e sombra leve: no resto do site os blocos são folhas de papel
+     apoiadas na mesa, não cartões de app. */
   .prose-blog img {
     display: block;
     width: 100%;
     height: auto;
-    border-radius: var(--radius-card);
+    box-shadow: var(--shadow-sm);
     /* A imagem respira mais que um parágrafo. */
-    margin-block: 2em;
+    margin-block: 2.25em;
   }
 
   .prose-blog hr {

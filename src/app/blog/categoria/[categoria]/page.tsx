@@ -82,9 +82,11 @@ export default async function CategoriaPage({ params }: Props) {
           { nome: "Blog", caminho: CAMINHO_BLOG },
           { nome: categoria.nome },
         ]}
-        eyebrow="Blog"
+        eyebrow={`Blog · ${posts.length} ${posts.length === 1 ? "artigo" : "artigos"}`}
         titulo={categoria.nome}
         lead={categoria.descricao}
+        drawing="pote_capsula"
+        tone="navy"
       />
 
       <Listagem
@@ -92,6 +94,8 @@ export default async function CategoriaPage({ params }: Props) {
         pagina={1}
         totalDePaginas={totalDePaginas(posts.length)}
         caminho={(pagina) => caminhoDaCategoria(categoria.slug, pagina)}
+        categoriaAtual={categoria.slug}
+        rotuloDoDestaque={`Mais recente em ${categoria.nome}`}
       />
     </main>
   );

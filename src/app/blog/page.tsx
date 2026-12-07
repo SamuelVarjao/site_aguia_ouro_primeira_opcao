@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import CabecalhoBlog from "@/components/blog/CabecalhoBlog";
+import Chalk from "@/components/Chalk";
 import Listagem from "@/components/blog/Listagem";
 import JsonLd from "@/components/JsonLd";
 import { gerarBreadcrumb, noBlog } from "@/lib/json-ld";
@@ -58,8 +59,21 @@ export default function BlogPage() {
 
       <CabecalhoBlog
         trilha={[{ nome: "Início", caminho: "/" }, { nome: "Blog" }]}
-        eyebrow="Blog"
-        titulo="Saúde explicada por quem manipula."
+        eyebrow={`Blog · ${posts.length} artigos`}
+        /* Sublinhado em giz na última parte do título, como no hero da home:
+           é a assinatura tipográfica do site. */
+        titulo={
+          <>
+            Saúde explicada por{" "}
+            <span className="relative inline-block whitespace-nowrap">
+              quem manipula.
+              <Chalk
+                shape="underline"
+                className="absolute -bottom-2 left-0 h-3.5 w-full text-gold-400 md:-bottom-3 md:h-4"
+              />
+            </span>
+          </>
+        }
         lead="O que a equipe da farmácia aprende no balcão e no laboratório, escrito para quem quer entender a própria fórmula."
         drawing="blog"
         drawingAlt="Desenho de uma página de blog com um lápis ao lado"

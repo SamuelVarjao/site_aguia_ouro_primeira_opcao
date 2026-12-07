@@ -98,6 +98,8 @@ export default async function BlogPaginaPage({ params }: Props) {
         eyebrow={`Blog · página ${pagina}`}
         titulo="Saúde explicada por quem manipula."
         drawing="blog"
+        drawingAlt="Desenho de uma página de blog com um lápis ao lado"
+        tone="gray"
       />
 
       <Listagem

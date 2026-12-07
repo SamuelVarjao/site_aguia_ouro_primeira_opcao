@@ -15,10 +15,17 @@ type Props = {
   sizes?: string;
   /** Primeira capa da listagem: sem lazy, é ela que o celular mostra antes. */
   prioritaria?: boolean;
+  /** Inclinação de repouso, para a grade não ficar alinhada como planilha. */
+  inclinacao?: string;
 };
 
 /**
  * Cartão da listagem: capa, categoria, título, resumo e data.
+ *
+ * Canto reto, borda fina e sombra discreta — é o mesmo cartão dos depoimentos
+ * da home, que é a folha de papel apoiada na mesa. Ao passar o ponteiro o
+ * cartão levanta (`.lift`) e a capa aproxima de leve, como as fotos das
+ * páginas internas.
  *
  * Só UM link leva ao post: o do título, esticado por `::before` sobre o
  * cartão inteiro. Assim o cartão todo é clicável sem repetir o mesmo destino
@@ -29,11 +36,15 @@ export default function CartaoPost({
   post,
   sizes = "(min-width: 1024px) 360px, (min-width: 640px) 45vw, 92vw",
   prioritaria = false,
+  inclinacao,
 }: Props) {
   const categoria = categoriaPrincipal(post);
 
   return (
-    <article className="lift relative flex h-full flex-col overflow-hidden rounded-card border border-border-subtle bg-white shadow-sm">
+    <article
+      style={inclinacao ? { ["--r" as string]: inclinacao } : undefined}
+      className="lift group relative flex h-full flex-col border border-border-subtle bg-white shadow-sm"
+    >
       <div className="relative aspect-[16/9] overflow-hidden bg-navy-050">
         <ImagemBlog
           caminho={post.capa}
@@ -41,7 +52,7 @@ export default function CartaoPost({
           sizes={sizes}
           prioritaria={prioritaria}
           preencher
-          className="object-cover"
+          className="object-cover transition-transform duration-500 group-hover:scale-[1.05]"
         />
       </div>
 
@@ -66,9 +77,11 @@ export default function CartaoPost({
 
         <p className="t-small mt-3 text-navy-900/75">{post.resumo}</p>
 
-        <p className="t-small mt-auto pt-5 text-navy-900/65">
+        <p className="t-small mt-auto flex items-center gap-2 border-t border-border-subtle pt-5 text-navy-900/65 md:pt-6">
           <time dateTime={dataCurta(post.data)}>{dataLonga(post.data)}</time>
-          <span aria-hidden="true"> · </span>
+          <span aria-hidden="true" className="text-gold-600">
+            ·
+          </span>
           {post.minutosDeLeitura} min de leitura
         </p>
       </div>

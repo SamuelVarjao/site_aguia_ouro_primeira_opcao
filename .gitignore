@@ -42,3 +42,7 @@ next-env.d.ts
 
 # build da prévia estática do GitHub Pages
 /.next-pages/
+
+# originais baixados do WordPress pelo exportador do blog (cache local;
+# o que o site entrega é public/blog/img, esse sim versionado)
+/scripts/blog/_originais/

@@ -9,14 +9,24 @@
     "lint": "eslint",
     "test": "vitest run",
     "test:watch": "vitest",
-    "imagens": "node scripts/otimizar-imagens.mjs"
+    "imagens": "node scripts/otimizar-imagens.mjs",
+    "blog:exportar": "node scripts/blog/exportar-wordpress.mjs"
   },
   "dependencies": {
     "@next/third-parties": "^15.5.25",
+    "gray-matter": "^4.0.3",
     "lucide-react": "^1.39.0",
     "next": "15.5.25",
     "react": "19.1.0",
-    "react-dom": "19.1.0"
+    "react-dom": "19.1.0",
+    "rehype-sanitize": "^6.0.0",
+    "rehype-slug": "^6.0.0",
+    "rehype-stringify": "^10.0.1",
+    "remark-gfm": "^4.0.1",
+    "remark-parse": "^11.0.0",
+    "remark-rehype": "^11.1.2",
+    "unified": "^11.0.5",
+    "unist-util-visit": "^5.2.0"
   },
   "devDependencies": {
     "@eslint/eslintrc": "^3",
@@ -24,11 +34,13 @@
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
+    "entities": "^9.0.0",
     "eslint": "^9",
     "eslint-config-next": "15.5.25",
     "ffmpeg-static": "^5.3.0",
     "sharp": "^0.34.5",
     "tailwindcss": "^4",
+    "turndown": "^7.2.5",
     "typescript": "^5",
     "vitest": "^3.2.7"
   },

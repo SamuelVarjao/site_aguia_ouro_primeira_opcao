@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-07T13:48:41.888Z",
+  "geradoEm": "2026-12-07T14:14:48.588Z",
   "fonte": "https://farmaciaaguiadeouro.com.br/wp-json/wp/v2 (REST pública, somente leitura)",
   "posts": {
     "esperados": 78,
@@ -90,9 +90,9 @@
   "imagens": {
     "capas": 78,
     "corpo": 16,
-    "variantes": 272,
+    "variantes": 363,
     "bytesOriginais": 16915080,
-    "bytesGerados": 7788262
+    "bytesGerados": 9539428
   },
   "imagensComFalha": [],
   "linksNaoMapeados": [

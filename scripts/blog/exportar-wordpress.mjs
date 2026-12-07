@@ -50,8 +50,15 @@ const MANIFESTO = path.join(CONTEUDO, "_imagens.json");
 const CATEGORIAS_JSON = path.join(CONTEUDO, "_categorias.json");
 const RELATORIO = path.join(RAIZ, "scripts", "blog", "relatorio-exportacao.json");
 
-/** Larguras servidas. Imagem menor que o degrau não é ampliada. */
-const LARGURAS = [640, 960, 1200];
+/**
+ * Larguras servidas. Imagem menor que o degrau não é ampliada.
+ *
+ * O 720 existe por causa da densidade de tela: num celular comum de 412 px
+ * com DPR 1,75 a conta dá 663 px, e sem esse degrau o navegador saltava para
+ * 960 e baixava uns 20% a mais do que precisava — eram 119 KiB de sobra no
+ * Lighthouse. É o mesmo motivo do degrau de 720 em scripts/otimizar-imagens.mjs.
+ */
+const LARGURAS = [640, 720, 960, 1200];
 const QUALIDADE = 75;
 
 /** Intervalo entre requisições ao site, para não castigar a hospedagem. */

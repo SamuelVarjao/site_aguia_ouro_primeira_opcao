@@ -181,6 +181,9 @@ export const WHATSAPP_LINKS = {
   contato: whatsappUrl(
     "Olá! Vim pela página de contato do site e quero enviar minha receita.",
   ),
+  blog: whatsappUrl(
+    "Olá! Li um artigo no blog do site e gostaria de falar com uma farmacêutica.",
+  ),
 } as const;
 
 export function storeUrl(

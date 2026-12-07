@@ -655,3 +655,157 @@ body:has(.overlap-footer) footer {
     display: none;
   }
 }
+
+/* ---------------------------------------------------------------------------
+   Blog — tipografia de leitura
+   O corpo dos posts é HTML gerado no build a partir do Markdown de
+   content/blog/ (ver src/lib/blog.ts), então não há classe Tailwind em cada
+   elemento: as regras abaixo valem para os filhos de .prose-blog.
+   Medida ~70ch e corpo de 17px no celular, que é o tamanho do resto do site.
+   --------------------------------------------------------------------------- */
+@layer components {
+  .prose-blog {
+    max-width: 70ch;
+    font-size: 1.0625rem;
+    line-height: 1.75;
+    color: var(--color-navy-900);
+  }
+
+  @media (min-width: 768px) {
+    .prose-blog {
+      font-size: 1.125rem;
+    }
+  }
+
+  .prose-blog > * + * {
+    margin-top: 1.15em;
+  }
+
+  .prose-blog h2,
+  .prose-blog h3,
+  .prose-blog h4 {
+    font-family: var(--font-serif);
+    font-weight: 380;
+    font-variation-settings: "SOFT" 50;
+    letter-spacing: -0.01em;
+    text-wrap: balance;
+  }
+
+  .prose-blog h2 {
+    font-size: clamp(1.625rem, 1.2rem + 1.4vw, 2.125rem);
+    line-height: 1.18;
+    margin-top: 2em;
+  }
+
+  .prose-blog h3 {
+    font-size: clamp(1.3125rem, 1.1rem + 0.7vw, 1.5rem);
+    line-height: 1.25;
+    margin-top: 1.75em;
+  }
+
+  .prose-blog h4 {
+    font-size: 1.1875rem;
+    line-height: 1.3;
+    margin-top: 1.5em;
+  }
+
+  /* Primeiro título não empurra o texto para baixo: o espaçamento de cima já
+     vem da capa. */
+  .prose-blog > :first-child {
+    margin-top: 0;
+  }
+
+  .prose-blog a {
+    color: var(--color-navy-700);
+    text-decoration: underline;
+    text-decoration-color: var(--color-gold-400);
+    text-decoration-thickness: 1.5px;
+    text-underline-offset: 3px;
+    /* Link longo (URL colada) não estoura a medida no celular. */
+    overflow-wrap: anywhere;
+  }
+
+  .prose-blog a:hover {
+    text-decoration-color: var(--color-navy-700);
+  }
+
+  .prose-blog strong {
+    font-weight: 600;
+  }
+
+  .prose-blog ul,
+  .prose-blog ol {
+    padding-left: 1.35em;
+  }
+
+  .prose-blog ul {
+    list-style: disc;
+  }
+
+  .prose-blog ol {
+    list-style: decimal;
+  }
+
+  .prose-blog li::marker {
+    color: var(--color-gold-600);
+  }
+
+  .prose-blog li + li {
+    margin-top: 0.45em;
+  }
+
+  /* Parágrafo dentro de item de lista (o editor de blocos gera alguns). */
+  .prose-blog li > * + * {
+    margin-top: 0.5em;
+  }
+
+  .prose-blog blockquote {
+    border-left: 3px solid var(--color-gold-400);
+    padding-left: 1.1em;
+    font-family: var(--font-serif);
+    font-size: 1.1875rem;
+    font-style: italic;
+    color: var(--color-navy-900);
+  }
+
+  .prose-blog img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: var(--radius-card);
+    /* A imagem respira mais que um parágrafo. */
+    margin-block: 2em;
+  }
+
+  .prose-blog hr {
+    border: 0;
+    border-top: 1px solid var(--color-border-subtle);
+    margin-block: 2.5em;
+  }
+
+  .prose-blog figcaption,
+  .prose-blog img + em {
+    font-size: 0.9375rem;
+    color: rgba(4, 6, 62, 0.6);
+  }
+
+  .prose-blog table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.9375rem;
+  }
+
+  .prose-blog th,
+  .prose-blog td {
+    border: 1px solid var(--color-border-subtle);
+    padding: 0.5rem 0.75rem;
+    text-align: left;
+  }
+
+  .prose-blog code {
+    font-size: 0.9em;
+    background-color: var(--color-navy-050);
+    padding: 0.1em 0.35em;
+    border-radius: 4px;
+  }
+}

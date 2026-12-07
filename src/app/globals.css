@@ -665,7 +665,11 @@ body:has(.overlap-footer) footer {
    --------------------------------------------------------------------------- */
 @layer components {
   .prose-blog {
-    max-width: 70ch;
+    /* 40rem = 640px. Em DM Sans a 18px dá ~70 caracteres por linha, que é a
+       medida confortável de leitura. Não usamos `ch` porque a unidade mede a
+       largura do zero, bem maior que a da letra minúscula média: 70ch aqui
+       davam 862px, uns 95 caracteres por linha. */
+    max-width: 40rem;
     font-size: 1.0625rem;
     line-height: 1.75;
     color: var(--color-navy-900);

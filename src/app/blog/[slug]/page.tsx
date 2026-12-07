@@ -141,7 +141,7 @@ export default async function PostPage({ params }: Props) {
               ]}
             />
 
-            <div className="mx-auto mt-7 max-w-[70ch]">
+            <div className="mx-auto mt-7 max-w-[40rem]">
               {categoria ? (
                 <Link
                   href={caminhoDaCategoria(categoria.slug)}
@@ -205,7 +205,7 @@ export default async function PostPage({ params }: Props) {
             dangerouslySetInnerHTML={{ __html: conteudoEmHtml(post.slug) }}
           />
 
-          <div className="mx-auto max-w-[70ch]">
+          <div className="mx-auto max-w-[40rem]">
             <AvisoSaude />
             <FaleComFarmaceutica />
           </div>

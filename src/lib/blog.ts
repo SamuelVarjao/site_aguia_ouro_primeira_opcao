@@ -333,7 +333,8 @@ export function variantesDaImagem(
     .join(", ");
 }
 
-const SIZES_CONTEUDO = "(min-width: 768px) 720px, 100vw";
+/* A coluna de leitura tem 640px (max-width do .prose-blog). */
+const SIZES_CONTEUDO = "(min-width: 768px) 640px, 100vw";
 
 /**
  * Completa o HTML do post:

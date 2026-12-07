@@ -48,6 +48,7 @@ const ORIGINAIS = path.join(RAIZ, "scripts", "blog", "_originais");
 const IMG_PUBLICO = path.join(RAIZ, "public", "blog", "img");
 const MANIFESTO = path.join(CONTEUDO, "_imagens.json");
 const CATEGORIAS_JSON = path.join(CONTEUDO, "_categorias.json");
+const CORRECOES = path.join(CONTEUDO, "_correcoes.json");
 const RELATORIO = path.join(RAIZ, "scripts", "blog", "relatorio-exportacao.json");
 
 /**
@@ -186,6 +187,22 @@ function textoSimples(html) {
   return decodeHTML(String(html ?? "").replace(/<[^>]*>/g, " "))
     .replace(/\s+/g, " ")
     .trim();
+}
+
+/**
+ * Descarta `alt` que é só o nome do arquivo.
+ *
+ * Sete capas vieram do WordPress com o alt que o editor deixou ao subir a
+ * imagem — "capa artigo-Vitamina D.png", "7 (1).jpg", "1 2.png". Um leitor de
+ * tela anunciaria exatamente isso, extensão e tudo, o que é pior do que não
+ * anunciar nada: fica um ruído no lugar da descrição. Como inventar a
+ * descrição não é nossa decisão (é conteúdo da farmácia), o alt fica vazio e
+ * o post entra no relatório de `imagensSemAlt`, que é a lista de pendências.
+ */
+function altUtil(texto) {
+  const alt = textoSimples(texto);
+  if (/\.(?:jpe?g|png|webp|avif|gif|svg)$/i.test(alt)) return "";
+  return alt;
 }
 
 /**
@@ -653,6 +670,10 @@ function arrumarMarkdown(md) {
       /^(\d+)\)(\s)/gm,
       (_tudo, numero, espaco) => `${numero}${BARRA_PARENTESE}${espaco}`,
     )
+    /* Título vazio: o editor de blocos deixa <h2></h2> pelo caminho e o
+       turndown os traz como um '##' solto, que vira um espaço em branco do
+       tamanho de um título no meio do texto. */
+    .replace(/^#{2,6}[ \t]*$/gm, "")
     .split("\n")
     .map((linha) => linha.replace(/[ \t]+$/, ""))
     .join("\n")
@@ -674,6 +695,45 @@ function yamlTexto(valor) {
 
 function yamlLista(itens) {
   return `[${itens.map(yamlTexto).join(", ")}]`;
+}
+
+/**
+ * Correções de ortografia e concordância, aplicadas depois da conversão.
+ *
+ * Elas vivem em content/blog/_correcoes.json e NÃO no Markdown porque este
+ * script reescreve os 78 arquivos a cada execução: uma correção feita à mão
+ * no .md sumiria na próxima exportação. O arquivo também é a lista do que foi
+ * mexido, para a farmácia conferir — o texto dos posts é conteúdo de saúde.
+ *
+ * Cada entrada é um par exato `de`/`para`. Se o `de` não aparecer exatamente
+ * uma vez no arquivo gerado, o script para: ou o WordPress mudou o texto, ou
+ * a correção já foi feita lá e esta entrada virou lixo. Falhar é melhor do
+ * que aplicar correção no lugar errado.
+ */
+async function lerCorrecoes() {
+  try {
+    return JSON.parse(await fs.readFile(CORRECOES, "utf8"));
+  } catch (erro) {
+    if (erro.code === "ENOENT") return {};
+    throw erro;
+  }
+}
+
+function aplicarCorrecoes(slug, texto, correcoes, relatorio) {
+  for (const { de, para } of correcoes[slug] ?? []) {
+    const quantas = texto.split(de).length - 1;
+    if (quantas !== 1) {
+      throw new Error(
+        `Correção de "${slug}" não bate: o trecho ${JSON.stringify(de)} ` +
+          `aparece ${quantas} vez(es) no arquivo gerado, e deveria aparecer ` +
+          `exatamente uma. Confira content/blog/_correcoes.json — o texto no ` +
+          `WordPress pode ter mudado.`,
+      );
+    }
+    texto = texto.replace(de, para);
+    relatorio.correcoesAplicadas += 1;
+  }
+  return texto;
 }
 
 function montarFrontmatter(campos) {
@@ -723,7 +783,13 @@ async function main() {
     postsSemCapa: [],
     conversaoSuspeita: [],
     seoSemRankMath: [],
+    correcoesAplicadas: 0,
   };
+
+  /* Correções de ortografia e concordância conferidas à mão. Carregadas antes
+     de qualquer requisição: uma entrada que não bate derruba a exportação, e
+     é melhor descobrir isso agora do que depois de baixar 229 imagens. */
+  const correcoes = await lerCorrecoes();
 
   console.log("Lendo posts…");
   const { itens: postsBrutos, total } = await buscarColecao("posts", {
@@ -824,7 +890,7 @@ async function main() {
     let capa = null;
     let capaAlt = "";
     if (anexoCapa) {
-      capaAlt = textoSimples(anexoCapa.alt_text);
+      capaAlt = altUtil(anexoCapa.alt_text);
       if (!SEM_IMAGENS) {
         const preparada = await prepararImagem({
           slug,
@@ -879,7 +945,7 @@ async function main() {
         if (!preparada) continue;
 
         const alt =
-          (attrs.alt ?? "").trim() || textoSimples(anexo?.alt_text) || "";
+          altUtil(attrs.alt) || altUtil(anexo?.alt_text) || "";
         if (!alt) relatorio.imagensSemAlt.push({ slug, imagem: `${base}.webp` });
 
         mapaImagens.set(src, { ...preparada, alt });
@@ -943,10 +1009,13 @@ async function main() {
       urlOriginal: seo.canonical || post.link,
     });
 
-    await fs.writeFile(
-      path.join(CONTEUDO, `${slug}.md`),
+    const arquivo = aplicarCorrecoes(
+      slug,
       `${frontmatter}\n${markdown}\n`,
+      correcoes,
+      relatorio,
     );
+    await fs.writeFile(path.join(CONTEUDO, `${slug}.md`), arquivo);
     relatorio.posts.exportados += 1;
     relatorio.posts.slugs.push(slug);
     console.log(
@@ -987,6 +1056,8 @@ async function main() {
       `(${kb(relatorio.imagens.bytesOriginais)} de original -> ` +
       `${kb(relatorio.imagens.bytesGerados)} servidos).\n` +
       `${categoriasComPosts.length} categorias com posts.\n` +
+      `${relatorio.correcoesAplicadas} correções de texto aplicadas ` +
+      `(content/blog/_correcoes.json).\n` +
       `Pendências: ${relatorio.imagensComFalha.length} imagens com falha, ` +
       `${relatorio.linksNaoMapeados.length} links não mapeados, ` +
       `${relatorio.linksRedirecionados.length} links seguidos por 301, ` +

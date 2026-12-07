@@ -16,7 +16,7 @@ revisadoPor: ""
 urlOriginal: "https://farmaciaaguiadeouro.com.br/blog/berinjelas-suas-aliadas-na-perda-de-peso/"
 ---
 
-Se há algo no que as três coincidem é no uso das berinjelas.
+Se há algo em que as três coincidem é no uso das berinjelas.
 
 Esta hortaliça é usada na gastronomia cotidiana, em saladas e pratos fortes. Porém, pouco se fala de suas excelentes propriedades que ajudam no processo de conseguir o peso ideal.
 
@@ -72,7 +72,7 @@ Ingredientes
 
 – Introduza as lâminas na jarra e adicione o litro de água e o suco de limão. Misture bem.
 
-Importante: você deve guardar o preparo na geladeira, pelo menos uma noite inteira. Desta forma a berinjela soltará seus nutrientes na água. O suco de limão é muito importante porque potencializará os benefícios da hortaliça e, alem disso, lhe dará um gosto mais agradável.
+Importante: você deve guardar o preparo na geladeira, pelo menos uma noite inteira. Desta forma a berinjela soltará seus nutrientes na água. O suco de limão é muito importante porque potencializará os benefícios da hortaliça e, além disso, lhe dará um gosto mais agradável.
 
 ## Perguntas frequentes sobre Berinjela para perda de peso
 

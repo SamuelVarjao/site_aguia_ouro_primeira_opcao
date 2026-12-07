@@ -20,19 +20,19 @@ A profissional recomenda os 3 melhores exercícios para fortalecer costas e ombr
 
 Remada: esse exercício imita o movimento de remar e puxar. Pode ser realizado no equipamento da academia – remada máquina – ou com halter, quando também é possível fazê-lo de forma unilateral. Apoiar no banco uma mão e um joelho (do mesmo lado) e manter a outra perna de apoio no chão. O quadril deve formar um ângulo de 90° em relação às costas. O braço livre deve segurar um halter e realizar o movimento de puxar (de baixo para cima) apontando o cotovelo para o teto.
 
-Elevação lateral e elevação frontal: de pé, segurar os halteres, cada um em uma mão. Abrir os braços semi estendidos para a lateral (no caso da elevação lateral), ou para frente (no caso da elevação frontal), até alinhar com a altura dos ombros e retornar à posição inicial.
+Elevação lateral e elevação frontal: de pé, segurar os halteres, cada um em uma mão. Abrir os braços semiestendidos para a lateral (no caso da elevação lateral), ou para frente (no caso da elevação frontal), até alinhar com a altura dos ombros e retornar à posição inicial.
 
 Desenvolvimento com peso livre: mesma postura das elevações acima, porém agora os braços devem estar flexionados, alinhando-os com a linha dos ombros, formando um ângulo de 90°. Realizar a extensão dos cotovelos acima da cabeça e retornar à posição inicial.
 
-Priscila lembra que é muito importante manter a coluna estabilizada, sem movimentação, durante a execução dos três exercícios. Além disso, é importante não sobrecarregar as articulações do deltoide – músculo sobre o ombro – pois ele possui ligações tendíneas delicadas. Por isso, a professora da Smart Fit sugere não utilizar altas cargas e respeitar o período de descanso de 24 horas.
+Priscila lembra que é muito importante manter a coluna estabilizada, sem movimentação, durante a execução dos três exercícios. Além disso, é importante não sobrecarregar as articulações do deltoide – músculo sobre o ombro –, pois ele possui ligações tendíneas delicadas. Por isso, a professora da Smart Fit sugere não utilizar altas cargas e respeitar o período de descanso de 24 horas.
 
 ## Perguntas frequentes sobre Exercícios para fortalecer costas e ombros
 
-**O que é exercícios para fortalecer costas e ombros?**
+**O que são exercícios para fortalecer costas e ombros?**
 O conceito de exercícios para fortalecer costas e ombros envolve abordagens personalizadas para resultados mais seguros e eficientes.
 
 **Quais os benefícios de exercícios para fortalecer costas e ombros?**
 Os benefícios incluem personalização, segurança e resultados mais consistentes a longo prazo.
 
-**Exercícios para fortalecer costas e ombros é indicada para todos?**
+**Exercícios para fortalecer costas e ombros são indicados para todos?**
 Com orientação de profissionais de saúde, a abordagem de exercícios para fortalecer costas e ombros pode ser adaptada para diferentes perfis.

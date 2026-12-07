@@ -18,7 +18,7 @@ urlOriginal: "https://farmaciaaguiadeouro.com.br/blog/opcoes-de-alimentos-para-f
 
 Entender tudo sobre **alimentos sem gordura trans** é o primeiro passo para decisões mais conscientes sobre saúde e bem-estar.
 
-Ela é usada pela indústria alimentícia para diversos, mas não é saudável para o organismo e pode aumentar o risco de doenças cardíacas em 21% e mortes em 28%.
+Ela é usada pela indústria alimentícia para diversos fins, mas não é saudável para o organismo e pode aumentar o risco de doenças cardíacas em 21% e mortes em 28%.
 
 Para se ter ideia do tamanho do problema, a Organização Mundial da Saúde (OMS) apresentou neste mês um plano para tentar abolir a gordura trans dos produtos industrializados até 2023, e prevê que pode evitar até 500 mil mortes por ano decorrentes de doenças cardiovasculares que acontecem por maus hábitos alimentares.
 
@@ -28,7 +28,7 @@ A gordura trans é formada quando hidrogênio é adicionado ao óleo vegetal, em
 
 Também estão presentes em carnes e leites – mas em pequenas quantidades se comparadas com os industrializados. O consumo excessivo faz muito mal à saúde, aumenta o colesterol ruim, reduz o colesterol bom – e não se sabe sobre nenhum benefício para a saúde relacionado a seu consumo. A orientação da Anvisa é de, se for consumir gordura trans, 2 g por dia.
 
-Segundo a OMS, vários países já tomaram medidas efetivas para abolir a gordura trans, como o estabelecimento de limites às quantidades permitidas nos alimentos. A primeira recomendação da entidade , em 2002, foi para que adultos e crianças reduzissem o consumo para o máximo de 1% de suas calorias diárias na forma de gorduras trans.
+Segundo a OMS, vários países já tomaram medidas efetivas para abolir a gordura trans, como o estabelecimento de limites às quantidades permitidas nos alimentos. A primeira recomendação da entidade, em 2002, foi para que adultos e crianças reduzissem o consumo para o máximo de 1% de suas calorias diárias na forma de gorduras trans.
 
 Veja ideias para substituir a gordura trans do cardápio:
 
@@ -48,7 +48,7 @@ Outra boa ideia é cortar lascas de outros legumes (inhame, cenoura, mandioquinh
 
 ## Margarina e manteiga
 
-Todas elas são cheias de gordura trans. Mas, o que pode ser gostoso e prático para passar no pão, ou na tapioca de manhã? Uma boa ideia é partir para outros tipos de gordura, das sementes e oleaginosas (semente de girassol, castanhas e amêndoas) por exemplo.
+Todas elas são cheias de gordura trans. Mas o que pode ser gostoso e prático para passar no pão, ou na tapioca de manhã? Uma boa ideia é partir para outros tipos de gordura, das sementes e oleaginosas (semente de girassol, castanhas e amêndoas) por exemplo.
 
 Hidratadas e temperadas, elas podem virar patê. Nos mercados naturais já há bastante opção de manteigas de coco e de oleaginosas variadas, perfeitas para substituir a margarina e a manteiga. Outra alternativa é fazer um patê de abacate com sal e especiarias.
 
@@ -64,19 +64,19 @@ Substitua por cookies integrais. Atenção ao rótulo: se tiver na composição 
 
 ## Pizza
 
-Não tem jeito. Muito queijo e muita massa carrega a pizza na gordura trans. Se for comer pizza fora, escolha sabores com menos queijo e massas feitas com farinhas integrais.
+Não tem jeito. Muito queijo e muita massa carregam a pizza na gordura trans. Se for comer pizza fora, escolha sabores com menos queijo e massas feitas com farinhas integrais.
 
 Se for fazer em casa, melhor ainda. A fermentação natural está na moda e a massa pode virar receita de pizza deliciosa e bem mais leve.
 
-“Eu faço em casa uma pizza com massa de couve-flor, perfeita para substituir a massa tradicional. Também faço uma pizza que uso farinha de aveia, amêndoas, psyllium e fermento biológico. Não precisa esperar crescer, já que esse processo é para a farinha de trigo”, explica Mariana.
+“Eu faço em casa uma pizza com massa de couve-flor, perfeita para substituir a massa tradicional. Também faço uma pizza em que uso farinha de aveia, amêndoas, psyllium e fermento biológico. Não precisa esperar crescer, já que esse processo é para a farinha de trigo”, explica Mariana.
 
 ## Perguntas frequentes sobre Alimentos sem gordura trans
 
-**O que é alimentos sem gordura trans?**
+**O que são alimentos sem gordura trans?**
 O conceito de alimentos sem gordura trans envolve abordagens personalizadas para resultados mais seguros e eficientes.
 
 **Quais os benefícios de alimentos sem gordura trans?**
 Os benefícios incluem personalização, segurança e resultados mais consistentes a longo prazo.
 
-**Alimentos sem gordura trans é indicada para todos?**
+**Alimentos sem gordura trans são indicados para todos?**
 Com orientação de profissionais de saúde, a abordagem de alimentos sem gordura trans pode ser adaptada para diferentes perfis.

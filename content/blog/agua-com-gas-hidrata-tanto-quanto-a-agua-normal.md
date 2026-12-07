@@ -18,7 +18,7 @@ urlOriginal: "https://farmaciaaguiadeouro.com.br/blog/agua-com-gas-hidrata-tanto
 
 Tomar um copão de água com gás parece trapaça, porque a efervescência lembra a dos refrigerantes. E, num mercado de 1,8 bilhão de dólares só nos Estados Unidos (em grande parte graças ao sucesso da empresa La Croix), parece que muita gente está curtindo a água com bolinhas.
 
-O CDC, órgão de saúde do governo federal americano, recomenda água com gás como uma alternativa mais saudável aos refrigerantes. Mas e questão da hidratação?
+O CDC, órgão de saúde do governo federal americano, recomenda água com gás como uma alternativa mais saudável aos refrigerantes. Mas e a questão da hidratação?
 
 Existem muitas marcas e sabores disponíveis, mas neste artigo vamos tratar só das que não têm adição de flavorizantes, ou seja, a água com gás comum.
 
@@ -26,7 +26,7 @@ Vários mitos a respeito de supostos efeitos negativos da água com gás circula
 
 ## Mito 1: Água com gás destrói o esmalte dos dentes.
 
-Boa notícia para quem gosta de água com gás! O pH (em geral 5) desse tipo de bebida não é baixo o suficiente para danificar o esmalte dos dentes, segundo um estudo publicado no Journal of American Dental Association. Mas, embora a carbonação, tome cuidado com os ácidos presentes em outras bebidas com gás (refrigerantes), que podem causar problemas para a sua saúde bucal.
+Boa notícia para quem gosta de água com gás! O pH (em geral 5) desse tipo de bebida não é baixo o suficiente para danificar o esmalte dos dentes, segundo um estudo publicado no Journal of American Dental Association. Mas, apesar da carbonação, tome cuidado com os ácidos presentes em outras bebidas com gás (refrigerantes), que podem causar problemas para a sua saúde bucal.
 
 Confira o rótulo da água com gás: é melhor evitar as que têm adição de flavorizantes, açúcares e ácidos cítricos, pois eles podem causar erosão do esmalte.
 
@@ -40,7 +40,7 @@ Mais boas notícias: a água com gás hidrata tão bem quanto a água normal.
 
 O American Journal of Clinical Nutrition comparou água normal, com gás e outras bebidas (refrigerantes, sucos, café, chá e leite) e concluiu que não há diferença entre elas em termos de hidratação.
 
-Isso pode de encontro à ideia de que café e chá provoquem desidratação, mas estudos mostram que quem toma as duas bebidas regularmente (em quantidades moderadas) não apresenta esse problema. Na realidade, que toma de três a seis xícaras de café por dia não apresenta mudanças significativas na hidratação do corpo. O organismo se acostuma à cafeína, portanto eventuais efeitos diuréticos ou desidratantes são observados apenas em quem não está acostumado a tomar café ou chá.
+Isso vai de encontro à ideia de que café e chá provoquem desidratação, mas estudos mostram que quem toma as duas bebidas regularmente (em quantidades moderadas) não apresenta esse problema. Na realidade, quem toma de três a seis xícaras de café por dia não apresenta mudanças significativas na hidratação do corpo. O organismo se acostuma à cafeína, portanto eventuais efeitos diuréticos ou desidratantes são observados apenas em quem não está acostumado a tomar café ou chá.
 
 Voltando à água com gás: o Ministério da Saúde do governo americano recomenda água com gás em vez de refrigerantes como uma boa alternativa para perder peso.
 

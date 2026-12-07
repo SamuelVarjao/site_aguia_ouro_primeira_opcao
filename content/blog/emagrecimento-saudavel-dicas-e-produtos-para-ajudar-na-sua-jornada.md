@@ -72,5 +72,5 @@ O conceito de emagrecimento saudável envolve abordagens personalizadas para res
 **Quais os benefícios de emagrecimento saudável?**
 Os benefícios incluem personalização, segurança e resultados mais consistentes a longo prazo.
 
-**Emagrecimento saudável é indicada para todos?**
+**Emagrecimento saudável é indicado para todos?**
 Com orientação de profissionais de saúde, a abordagem de emagrecimento saudável pode ser adaptada para diferentes perfis.

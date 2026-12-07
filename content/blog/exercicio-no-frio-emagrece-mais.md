@@ -26,7 +26,7 @@ Diante do frio, o corpo precisa de mais calorias para se aquecer, o que signific
 
 Isso não quer dizer que você deve sair por aí vestido como se estivesse indo para a piscina, nem trocar o café quentinho por um sorvete: é natural que, devido à menor temperatura ambiente, o corpo tenha esse gasto calórico maior, não é preciso forçá-lo.
 
-– As pessoas costumam se recolher no inverno, mas essa é a melhor época para a prática de exercícios: as temperaturas não chegam ao ponto de contribuir para a desidratação e, ainda, se gasta mais calorias com a atividade física – aponta o profissional de educação física Lauro Aguiar.
+– As pessoas costumam se recolher no inverno, mas essa é a melhor época para a prática de exercícios: as temperaturas não chegam ao ponto de contribuir para a desidratação e, ainda, se gastam mais calorias com a atividade física – aponta o profissional de educação física Lauro Aguiar.
 
 Antes de sair correndo para aproveitar esses benefícios, convém fazer uma avaliação física e entender que os resultados dependem do tipo, da frequência e da intensidade do exercício, além da manutenção de outros hábitos adequados.
 
@@ -66,5 +66,5 @@ O conceito de exercício no frio emagrece envolve abordagens personalizadas para
 **Quais os benefícios de exercício no frio emagrece?**
 Os benefícios incluem personalização, segurança e resultados mais consistentes a longo prazo.
 
-**Exercício no frio emagrece é indicada para todos?**
+**Exercício no frio emagrece é indicado para todos?**
 Com orientação de profissionais de saúde, a abordagem de exercício no frio emagrece pode ser adaptada para diferentes perfis.

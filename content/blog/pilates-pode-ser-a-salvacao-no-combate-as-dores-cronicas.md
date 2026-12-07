@@ -18,9 +18,9 @@ urlOriginal: "https://farmaciaaguiadeouro.com.br/blog/pilates-pode-ser-a-salvaca
 
 Segundo a fisioterapeuta e especialista em Pilates, Walkiria Brunetti, a dor crônica afeta de forma significativa a qualidade de vida, pois pode reduzir a mobilidade, levar a quadros de ansiedade e depressão, à incapacidade, entre outros prejuízos. “Nas pessoas que já passaram dos 60 anos, as dores na coluna e nas pernas são as mais comuns. Mas, na população em geral, a coluna ainda é a principal causa das dores crônicas”.
 
-“A dor pode surgir sem uma causa aparente. Quando esta relacionada à coluna, entretanto, pode ter origem em lesões anteriores, problemas de postura, osteoartrite ou fibromialgia. Em todos esses casos, além de medicamentos para combater a dor, o Pilates pode ser um aliado no combate ao problema”, explica a fisioterapeuta.
+“A dor pode surgir sem uma causa aparente. Quando está relacionada à coluna, entretanto, pode ter origem em lesões anteriores, problemas de postura, osteoartrite ou fibromialgia. Em todos esses casos, além de medicamentos para combater a dor, o Pilates pode ser um aliado no combate ao problema”, explica a fisioterapeuta.
 
-Segundo um estudo publicado no jornal Clinical Rehabilitation, um programa de intervenção com Pilates é eficaz para controlar a dor, melhorar a incapacidade de diminuir a cinesiofobia, o medo de sentir dor.
+Segundo um estudo publicado no jornal Clinical Rehabilitation, um programa de intervenção com Pilates é eficaz para controlar a dor, melhorar a incapacidade e diminuir a cinesiofobia, o medo de sentir dor.
 
 ## Movimentos adaptados
 
@@ -36,13 +36,13 @@ Outro benefício, mesmo que indireto do Pilates, é que o método trabalha o cor
 
 ## Dicas para gerenciamento da dor crônica:
 
-Além de praticar Pilates ou fazer fisioterapia, quem sofre com dores crônicas pode adotar alguns hábitos que irão ajudar a controle a dor.
+Além de praticar Pilates ou fazer fisioterapia, quem sofre com dores crônicas pode adotar alguns hábitos que irão ajudar a controlar a dor.
 
 • Gerencie o estresse: o estresse pode piorar a dor já instalada, pois causa tensão nos músculos. Assim, procure maneiras de gerenciar o estresse. Uma delas é fazer respirações profundas e demoradas, aquele famoso ditado “conte até 10” e respire é muito útil para se acalmar.
 
 • Durma bem: O sono é essencial para a recuperação do organismo. Procure dormir de 6 a 8 horas. Se você dorme e acorda cansado, procure um médico para avaliar se há presença de algum distúrbio do sono.
 
-• Sempre em frente: Não deixa a dor impedir você de viver. Procure, na medida do possível, continuar a sua rotina normal, sem se isolar.
+• Sempre em frente: Não deixe a dor impedir você de viver. Procure, na medida do possível, continuar a sua rotina normal, sem se isolar.
 
 • Procure apoio: A dor está insuportável? Busque ajuda, seja de grupos de apoio ou de psicólogos. O impacto da dor crônica nas emoções pode ser grande, então o apoio psicoterápico pode ser de grande valia.
 
@@ -54,5 +54,5 @@ O conceito de pilates para dores crônicas envolve abordagens personalizadas par
 **Quais os benefícios de pilates para dores crônicas?**
 Os benefícios incluem personalização, segurança e resultados mais consistentes a longo prazo.
 
-**Pilates para dores crônicas é indicada para todos?**
+**Pilates para dores crônicas é indicado para todos?**
 Com orientação de profissionais de saúde, a abordagem de pilates para dores crônicas pode ser adaptada para diferentes perfis.

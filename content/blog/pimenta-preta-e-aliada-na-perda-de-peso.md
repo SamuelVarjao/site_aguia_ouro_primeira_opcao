@@ -22,7 +22,7 @@ Reconhecida por seu sabor e características nutricionais, os componentes presen
 
 De acordo com a nutricionista e doutora em Investigação Biomédica pela Faculdade de Medicina de Ribeirão Preto (USP), Roberta Cassani, esses nutrientes possuem grande atividade de eliminação de radicais livres, além de facilitar a digestão, ajudar na proteção cardiovascular e ação termogênica.
 
-“A capsaicina estimula a termogênese e relaciona-se ao aumento da lipólise, e desta forma, eleva o gasto de energia pelo tecido adiposo, levando a uma significativa redução do acúmulo de gordura nos tecidos com maior ênfase na região abdominal”, conta a doutora. Além disso, a capsaicina demonstra influência na saúde vascular, devido à sua atuação na vasodilatação que auxilia no controle da pressão arterial.
+“A capsaicina estimula a termogênese e relaciona-se ao aumento da lipólise e, desta forma, eleva o gasto de energia pelo tecido adiposo, levando a uma significativa redução do acúmulo de gordura nos tecidos com maior ênfase na região abdominal”, conta a doutora. Além disso, a capsaicina demonstra influência na saúde vascular, devido à sua atuação na vasodilatação que auxilia no controle da pressão arterial.
 
 Um estudo concluiu que a administração regular de 1 grama de capsaicina diminui o desejo do consumo de alimentos ricos em gorduras e açúcares em comparação aos indivíduos que não consomem a substância. “Também, é capaz de aumentar o gasto de energia do organismo em repouso e consequentemente a temperatura corporal após as refeições, conduzindo a uma possível redução do índice de massa corporal”, explica Roberta.
 

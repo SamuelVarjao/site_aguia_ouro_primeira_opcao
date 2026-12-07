@@ -18,7 +18,7 @@ urlOriginal: "https://farmaciaaguiadeouro.com.br/blog/entenda-por-que-voce-nao-c
 
 Entender tudo sobre **por que não consigo ganhar músculo** é o primeiro passo para decisões mais conscientes sobre saúde e bem-estar.
 
-Conversamos com o personal trainer Pedro Fernandes, coach do centro de treinamento Hiit Club, em São Paulo sobre quatro lemas que você deve seguir para conquistar pernas, braços e abdômen mais definidos:
+Conversamos com o personal trainer Pedro Fernandes, coach do centro de treinamento Hiit Club, em São Paulo, sobre quatro lemas que você deve seguir para conquistar pernas, braços e abdômen mais definidos:
 
 ## 1\. Saia da zona de conforto
 
@@ -28,7 +28,7 @@ De zero a dez, quão intenso é seu treino? “Para calcular, mensure seu nível
 
 ## 2\. Siga uma periodização
 
-A ordem das fases de um programa de definição deve ser: fortalecimento, hipertrofia e emagrecimento. Parece contraditório, né? Só que para ganhar volume muscular você precisa, antes de tudo, ter força suficiente para realizar os exercícios. “A combinação de movimentos funcionais e isolados, como agachamento e cadeira extensora, é fundamental”, recomenda Pedro. Por último, uma rotina focada em eliminar a gordura que sobrou vai ajudá-la a exibir toda massa magra conquistada (leia-se: abdômen, bíceps e quadríceps).
+A ordem das fases de um programa de definição deve ser: fortalecimento, hipertrofia e emagrecimento. Parece contraditório, né? Só que para ganhar volume muscular você precisa, antes de tudo, ter força suficiente para realizar os exercícios. “A combinação de movimentos funcionais e isolados, como agachamento e cadeira extensora, é fundamental”, recomenda Pedro. Por último, uma rotina focada em eliminar a gordura que sobrou vai ajudá-la a exibir toda a massa magra conquistada (leia-se: abdômen, bíceps e quadríceps).
 
 ## 3\. Reforce a alimentação
 
@@ -46,5 +46,5 @@ O conceito de por que não consigo ganhar músculo envolve abordagens personaliz
 **Quais os benefícios de por que não consigo ganhar músculo?**
 Os benefícios incluem personalização, segurança e resultados mais consistentes a longo prazo.
 
-**Por que não consigo ganhar músculo é indicada para todos?**
+**Por que não consigo ganhar músculo é indicado para todos?**
 Com orientação de profissionais de saúde, a abordagem de por que não consigo ganhar músculo pode ser adaptada para diferentes perfis.

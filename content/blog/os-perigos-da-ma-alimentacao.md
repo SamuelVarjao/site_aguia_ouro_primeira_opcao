@@ -24,7 +24,7 @@ Essas situações causaram um impacto negativo em tudo que está relacionado à 
 
 ## Efeitos negativos e perigos da má alimentação
 
-Uma má alimentação é aquela que tem algum tipo de desequilíbrio. Não são apenas aquelas dietas que contêm muita gordura ou açúcar, isso também inclui as que não possuem nutrientes essenciais ou estão limitadas a um único grupo nutricional.
+Uma má alimentação é aquela que tem algum tipo de desequilíbrio. Não são apenas aquelas dietas que contêm muita gordura ou açúcar; isso também inclui as que não possuem nutrientes essenciais ou estão limitadas a um único grupo nutricional.
 
 O impacto que isso tem no corpo pode variar em cada pessoa. No entanto, em geral, envolve uma série de perigos que podem levar a transtornos que vão necessitar de maiores cuidados.
 
@@ -70,7 +70,7 @@ Pode se originar como um efeito colateral da obesidade, embora também afete as 
 
 Seu tratamento dietético envolve:
 
-– Limitar o consumo de fontes de alimentos processadas e gorduras trans ao máximo.
+– Limitar o consumo de fontes de alimentos processados e gorduras trans ao máximo.
 
 – Aumentar o consumo de frutas e vegetais frescos.
 
@@ -80,7 +80,7 @@ Seu tratamento dietético envolve:
 
 Distúrbios metabólicos que ocorrem devido à má alimentação também causam problemas na regulação dos níveis de glicose no sangue.
 
-O consumo excessivo de açúcares e carboidratos refinados, assim como a ingestão de gordura, estão intimamente relacionados à tendência de sofrer de diabetes mellitus na vida adulta.
+O consumo excessivo de açúcares e carboidratos refinados, assim como a ingestão de gordura, está intimamente relacionado à tendência de sofrer de diabetes mellitus na vida adulta.
 
 ## Doenças cognitivas
 
@@ -119,11 +119,11 @@ Os planos de alimentação podem variar em cada pessoa, de acordo com fatores co
 
 ## Perguntas frequentes sobre Perigos da má alimentação
 
-**O que é perigos da má alimentação?**
+**O que são perigos da má alimentação?**
 O conceito de perigos da má alimentação envolve abordagens personalizadas para resultados mais seguros e eficientes.
 
 **Quais os benefícios de perigos da má alimentação?**
 Os benefícios incluem personalização, segurança e resultados mais consistentes a longo prazo.
 
-**Perigos da má alimentação é indicada para todos?**
+**Perigos da má alimentação são indicados para todos?**
 Com orientação de profissionais de saúde, a abordagem de perigos da má alimentação pode ser adaptada para diferentes perfis.

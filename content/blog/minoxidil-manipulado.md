@@ -34,7 +34,7 @@ Quando a perda ultrapassa 100 fios por dia de forma persistente, é hora de cons
 
 ## O que é o minoxidil manipulado?
 
-O **minoxidil manipulado** é uma formulação tópica desenvolvida individualmente em uma farmácia de manipulação, a partir da prescrição médica ou dermatológica. Diferente das versões industrializadas disponíveis no mercado, o **minoxidil manipulado** permite que a concentração, a base veicular e os ativos complementares sejam ajustados ao perfil de cada paciente.
+O **minoxidil manipulado** é uma formulação tópica desenvolvida individualmente em uma farmácia de manipulação, a partir da prescrição médica ou dermatológica. Diferentemente das versões industrializadas disponíveis no mercado, o **minoxidil manipulado** permite que a concentração, a base veicular e os ativos complementares sejam ajustados ao perfil de cada paciente.
 
 O minoxidil é um vasodilatador periférico originalmente estudado para controle da pressão arterial. Quando aplicado diretamente no couro cabeludo — sempre na forma tópica —, ele prolonga a fase de crescimento dos fios (fase anágena), aumenta o diâmetro de cada fio e estimula a vascularização dos folículos pilosos.
 

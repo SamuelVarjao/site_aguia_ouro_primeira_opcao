@@ -138,5 +138,5 @@ O conceito de creme manipulado para acne envolve abordagens personalizadas para 
 **Quais os benefícios de creme manipulado para acne?**
 Os benefícios incluem personalização, segurança e resultados mais consistentes a longo prazo.
 
-**Creme manipulado para acne é indicada para todos?**
+**Creme manipulado para acne é indicado para todos?**
 Com orientação de profissionais de saúde, a abordagem de creme manipulado para acne pode ser adaptada para diferentes perfis.

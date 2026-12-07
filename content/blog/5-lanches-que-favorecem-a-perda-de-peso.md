@@ -26,7 +26,7 @@ Lanches que favorecem a perda de peso
 
 ## Pipoca caseira
 
-Um dos melhores lanches que favorecem a perda de peso é a pipoca. É deliciosa e todo mundo gosta. São fáceis de preparar e muito econômicas.
+Um dos melhores lanches que favorecem a perda de peso é a pipoca. É deliciosa e todo mundo gosta. É fácil de preparar e muito econômica.
 
 Neste caso daremos a receita com um toque de sabor extra que lhe fará esquecer as pipocas comerciais. Você verá que sugerimos pipocas naturais ao invés das que vêm embaladas e prontas para o micro-ondas.
 
@@ -36,7 +36,7 @@ Ingredientes
 
 – ½ xícara de milho para pipoca (100 g);
 – 1 colher de sal marinho (5 g);
-– 1 pitada de pimenta-do-reino recém moída;
+– 1 pitada de pimenta-do-reino recém-moída;
 – 2 colheres de óleo vegetal (30 ml).
 
 Modo de Preparo
@@ -116,11 +116,11 @@ Em um copo ou prato, misture os dois ingredientes e coma de imediato.
 
 ## Perguntas frequentes sobre Lanches saudáveis para emagrecer
 
-**O que é lanches saudáveis para emagrecer?**
+**O que são lanches saudáveis para emagrecer?**
 O conceito de lanches saudáveis para emagrecer envolve abordagens personalizadas para resultados mais seguros e eficientes.
 
 **Quais os benefícios de lanches saudáveis para emagrecer?**
 Os benefícios incluem personalização, segurança e resultados mais consistentes a longo prazo.
 
-**Lanches saudáveis para emagrecer é indicada para todos?**
+**Lanches saudáveis para emagrecer são indicados para todos?**
 Com orientação de profissionais de saúde, a abordagem de lanches saudáveis para emagrecer pode ser adaptada para diferentes perfis.

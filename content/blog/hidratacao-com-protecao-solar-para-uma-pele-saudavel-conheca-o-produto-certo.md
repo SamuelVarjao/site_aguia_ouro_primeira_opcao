@@ -42,7 +42,7 @@ A hidratação adequada contribui para a renovação celular, o que ajuda a mant
 
 ## Consequências da pele desidratada
 
-A desidratação da pele ocorre por [dieta](https://www.farmaciaaguiadeouro.com.br/blog/vive-de-dieta-veja-equivocos-para-deixar-de-acreditar-67) pobre em água e fatores ambientes, como exposição prolongada ao sol. De qualquer forma, isso traz vários efeitos negativos na aparência e saúde.
+A desidratação da pele ocorre por [dieta](https://www.farmaciaaguiadeouro.com.br/blog/vive-de-dieta-veja-equivocos-para-deixar-de-acreditar-67) pobre em água e fatores ambientais, como exposição prolongada ao sol. De qualquer forma, isso traz vários efeitos negativos na aparência e saúde.
 
 ### Envelhecimento precoce
 
@@ -54,13 +54,13 @@ A pele desidratada muitas vezes torna-se mais sensível e propensa a irritaçõe
 
 ### Redução da eficácia da barreira cutânea
 
-A hidratação adequada é essencial para manter a função de barreira da pele. A desidratação pode comprometê-la, tornando mais suscetível a invasões de substâncias indesejadas e micro-organismos. Isso pode levar a problemas como infecções e inflamações.
+A hidratação adequada é essencial para manter a função de barreira da pele. A desidratação pode comprometê-la, tornando-a mais suscetível a invasões de substâncias indesejadas e micro-organismos. Isso pode levar a problemas como infecções e inflamações.
 
 ## Riscos da exposição solar
 
 Embora a luz solar seja essencial para a vida e forneça [vitamina D](/blog/descubra-as-melhores-formas-de-obter-vitamina-d/) com mais facilidade, a exposição excessiva aos raios ultravioleta (UV) pode trazer diversos riscos à saúde.
 
-Os raios UV, divididos em UVA e UVB, são os principais responsáveis pelos danos causados à pele, tanto a curto quanto a longo prazo. Eles provocam queimaduras solares, vermelhidão, inchaço e descamação da pele, além de danificarem o colágeno e elastina – as proteínas responsáveis pela firmeza e elasticidade.
+Os raios UV, divididos em UVA e UVB, são os principais responsáveis pelos danos causados à pele, tanto a curto quanto a longo prazo. Eles provocam queimaduras solares, vermelhidão, inchaço e descamação da pele, além de danificarem o colágeno e a elastina – as proteínas responsáveis pela firmeza e elasticidade.
 
 Tudo isso contribui para a aceleração do envelhecimento, pois há perda do que mantém a pele mais jovem, além de causar manchas senis, rugas e linhas finas.
 
@@ -86,7 +86,7 @@ Temos o protetor Biobase com FPS 30, 45, 50 e 60 para proteger sua pele como ela
 
 Hidratar a pele com um produto que contenha proteção solar é um passo fundamental para manter a saúde da pele durante o verão, as férias e até mesmo no inverno. Agora, você já sabe como fazer isso!
 
-Proteja e hidrate sua pele de uma vez por todas neste verão com nossos produtos especializados. [Envie sua mensagem para gente](https://api.whatsapp.com/send/?phone=5511964224590&text=Ol%C3%A1%2C+vim+pelo+site+e+gostaria+de+realizar+um+pedido&type=phone_number&app_absent=0) e garanta uma pele impecável e protegida!
+Proteja e hidrate sua pele de uma vez por todas neste verão com nossos produtos especializados. [Envie sua mensagem para a gente](https://api.whatsapp.com/send/?phone=5511964224590&text=Ol%C3%A1%2C+vim+pelo+site+e+gostaria+de+realizar+um+pedido&type=phone_number&app_absent=0) e garanta uma pele impecável e protegida!
 
 ## Perguntas frequentes sobre Hidratação com proteção solar
 

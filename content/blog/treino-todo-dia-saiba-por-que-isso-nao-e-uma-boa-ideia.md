@@ -20,7 +20,7 @@ Entender tudo sobre **treinar todos os dias** é o primeiro passo para tomar dec
 
 De acordo com o professor da Bio Ritmo, Willian Carmo, é de extrema importância separar pelo menos um dia da semana para descansar. “O corpo precisa passar pelo processo fisiológico de recuperação, chamado de anabolismo, tendo assim um melhor desempenho físico nos próximos exercícios”, explica.
 
-A ideia de treino todo dia pode desencadear o overtraing, que é quando acontece a fadiga muscular por falta de repouso. “É nesse momento que o corpo entra em regressão de desempenho, quando o músculo ao invés de crescer, vai sofrer pelo excesso de treino, e o risco de lesões é muito alto”, comenta. Além disso, a pessoa que não descansou o corpo, não conseguirá obter o seu desempenho máximo em todos os treinos, já que os seus músculos e articulações estarão cansados.
+A ideia de treino todo dia pode desencadear o overtraining, que é quando acontece a fadiga muscular por falta de repouso. “É nesse momento que o corpo entra em regressão de desempenho, quando o músculo, em vez de crescer, vai sofrer pelo excesso de treino, e o risco de lesões é muito alto”, comenta. Além disso, a pessoa que não descansou o corpo, não conseguirá obter o seu desempenho máximo em todos os treinos, já que os seus músculos e articulações estarão cansados.
 
 Para quem tem como objetivo ganhar massa muscular, o descanso também é fundamental para o processo. “A hipertrofia não acontece durante a musculação. Nesse momento o músculo está sendo estimulado para ser tonificado e crescer nas horas seguintes após o treino”, explica o profissional da Bio Ritmo.
 
@@ -34,5 +34,5 @@ O conceito de treinar todos os dias envolve cuidados específicos e abordagens p
 **Quais os principais benefícios de treinar todos os dias?**
 Os principais benefícios incluem personalização, maior precisão nos resultados, segurança e efeitos mais consistentes a longo prazo.
 
-**Treinar todos os dias é indicada para todos?**
+**Treinar todos os dias é indicado para todos?**
 Com as devidas orientações de profissionais de saúde, a abordagem de treinar todos os dias pode ser adaptada para diferentes perfis, objetivos e necessidades individuais.

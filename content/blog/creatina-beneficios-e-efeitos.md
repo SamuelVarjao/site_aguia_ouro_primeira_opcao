@@ -38,7 +38,7 @@ Veja como a creatina atua:
 -   Auxilia na recuperação muscular
 -   Contribui para o funcionamento cerebral
 
-Depois de entender esse mecanismo, fica mais fácil perceber por que esse suplemento vem sendo cada vez mais estudada também no contexto da saúde.
+Depois de entender esse mecanismo, fica mais fácil perceber por que esse suplemento vem sendo cada vez mais estudado também no contexto da saúde.
 
 ## **Creatina ajuda na saúde?**
 
@@ -72,7 +72,7 @@ Isso é importante porque:
 -   Melhora força e resistência
 -   Contribui para mobilidade
 
-Com isso, a creatina se torna uma aliada importante para saúde funcional.
+Com isso, a creatina se torna uma aliada importante para a saúde funcional.
 
 ### **3\. Apoio à saúde cerebral**
 
@@ -138,7 +138,7 @@ Depois de seguir essas orientações, os resultados tendem a ser mais seguros e 
 
 ## **Existe algum risco no uso da creatina?**
 
-Quando usada corretamente, a creatina é considerada segura. Porém, é importante evitar o uso sem orientação ou em doses inadequadas. De acordo com especialistas da [Sociedade Brasileira de Medicina do Exercício e do Esporte](https://www.medicinadoesporte.org.br/dr-gustavo-starling-torres-diretor-de-comunicacao-da-sbmee-explica-sobre-creatina-para-o-viva-bem-uol/), a suplementação deve sempre ser acompanhada por um profissional de saúde, especialmente para garantir segurança e eficácia no uso
+Quando usada corretamente, a creatina é considerada segura. Porém, é importante evitar o uso sem orientação ou em doses inadequadas. De acordo com especialistas da [Sociedade Brasileira de Medicina do Exercício e do Esporte](https://www.medicinadoesporte.org.br/dr-gustavo-starling-torres-diretor-de-comunicacao-da-sbmee-explica-sobre-creatina-para-o-viva-bem-uol/), a suplementação deve sempre ser acompanhada por um profissional de saúde, especialmente para garantir segurança e eficácia no uso.
 
 **Alguns cuidados incluem:**
 

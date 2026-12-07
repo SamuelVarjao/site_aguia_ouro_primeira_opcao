@@ -16,9 +16,9 @@ revisadoPor: ""
 urlOriginal: "https://farmaciaaguiadeouro.com.br/blog/nao-saia-de-casa-nos-vamos-ate-voce/"
 ---
 
-Em tempos de Pandemia do Coronavírus a Farmácia Águia de Ouro também vai seguir as recomendações da OMS (Organização Mundial Da Saúde).
+Em tempos de pandemia do coronavírus, a Farmácia Águia de Ouro também vai seguir as recomendações da OMS (Organização Mundial da Saúde).
 
-Nós nos preocupamos com o bem-estar e saúde dos nossos clientes, por isso não saia de casa, Nós vamos até você! [Mande sua receita médica pelo nosso whatsapp 11 96422-4590](https://api.whatsapp.com/send?phone=5511964224590&text=%20Ol%c3%a1%2c%20visitei%20o%20seu%20site%20e%20gostaria%20de%20mais%20Informa%c3%a7%c3%b5es&source=&data=) que nós entregamos sua encomenda.
+Nós nos preocupamos com o bem-estar e a saúde dos nossos clientes, por isso não saia de casa. Nós vamos até você! [Mande sua receita médica pelo nosso WhatsApp 11 96422-4590](https://api.whatsapp.com/send?phone=5511964224590&text=%20Ol%c3%a1%2c%20visitei%20o%20seu%20site%20e%20gostaria%20de%20mais%20Informa%c3%a7%c3%b5es&source=&data=) que nós entregamos sua encomenda.
 
 Cuide de você e de quem você ama!
 

@@ -34,9 +34,9 @@ A cor natural do café não é marrom, mas verde. Assim ele é retirado da plant
 
 Aqueles que desejam aproveitar o café verde para emagrecer devem saber antes o que é o ácido clorogênico. Trata-se de um composto químico concentrado presente nos grãos de café, cuja função é queimar gordura e reduzir os níveis de glicose.
 
-Em cada grão, podemos encontrar até 7 % de concentrado de ácido clorogênico. Além de eliminar o tecido adiposo e controlar o açúcar no sangue, é reconhecido por seu poder antioxidante e anti-inflamatório.
+Em cada grão, podemos encontrar até 7% de concentrado de ácido clorogênico. Além de eliminar o tecido adiposo e controlar o açúcar no sangue, é reconhecido por seu poder antioxidante e anti-inflamatório.
 
-Um estudo apresentado em um congresso da Sociedade Americana de Química, divulgou que o ácido clorogênico foi capaz de ajudar no emagrecimento de 16 pessoas diagnosticadas com sobrepeso.
+Um estudo apresentado em um congresso da Sociedade Americana de Química divulgou que o ácido clorogênico foi capaz de ajudar no emagrecimento de 16 pessoas diagnosticadas com sobrepeso.
 
 Ora, por que não encontramos ácido clorogênico no café escuro? Isso se deve ao fato de que o composto se perde durante o processo de torrefação.
 
@@ -48,5 +48,5 @@ O conceito de café verde para emagrecer envolve abordagens personalizadas para 
 **Quais os benefícios de café verde para emagrecer?**
 Os benefícios incluem personalização, segurança e resultados mais consistentes a longo prazo.
 
-**Café verde para emagrecer é indicada para todos?**
+**Café verde para emagrecer é indicado para todos?**
 Com orientação de profissionais de saúde, a abordagem de café verde para emagrecer pode ser adaptada para diferentes perfis.

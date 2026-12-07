@@ -75,7 +75,7 @@ Benefícios do **Ômega-6**:
 
 O **Ômega-9** é encontrado principalmente no azeite de oliva, no abacate e em oleaginosas.
 
-Ao contrário dos ômega-3 e 6, ele pode ser produzido pelo organismo, mas sua ingestão é recomendada para potencializar seus benefícios.
+Ao contrário do ômega-3 e do ômega-6, ele pode ser produzido pelo organismo, mas sua ingestão é recomendada para potencializar seus benefícios.
 
 Benefícios do **Ômega-9**:
 
@@ -133,5 +133,5 @@ O conceito de ômega 3 envolve abordagens personalizadas para resultados mais se
 **Quais os benefícios de ômega 3?**
 Os benefícios incluem personalização, segurança e resultados mais consistentes a longo prazo.
 
-**Ômega 3 é indicada para todos?**
+**Ômega 3 é indicado para todos?**
 Com orientação de profissionais de saúde, a abordagem de ômega 3 pode ser adaptada para diferentes perfis.

@@ -41,7 +41,7 @@ A manipulação personalizada oferece uma série de vantagens em relação aos m
 -   Melhora na adesão ao tratamento: Com fórmulas personalizadas e acompanhamento individualizado, aumentam as chances de seguir o tratamento corretamente e alcançar os resultados desejados.
 -   Prevenção e tratamento de doenças: A manipulação pode ser utilizada tanto na prevenção quanto no tratamento de diversas doenças, contribuindo para uma vida mais saudável e longeva.
 -   Otimização da performance esportiva: Atletas e praticantes de atividades físicas podem se beneficiar de fórmulas personalizadas para melhorar o desempenho, aumentar a resistência e acelerar a recuperação muscular.
--   Melhora da saúde da pele e cabelos: A manipulação de cosméticos permite a criação de produtos específicos para as necessidades da sua pele e cabelos, promovendo beleza e saúde de forma integrada.
+-   Melhora da saúde da pele e dos cabelos: A manipulação de cosméticos permite a criação de produtos específicos para as necessidades da sua pele e cabelos, promovendo beleza e saúde de forma integrada.
 
 ## Quais as áreas da saúde que a manipulação pode auxiliar?
 

@@ -16,7 +16,7 @@ revisadoPor: ""
 urlOriginal: "https://farmaciaaguiadeouro.com.br/blog/rotina-basica-para-o-cuidado-da-pele/"
 ---
 
-Diante desta realidade, há algo que podemos fazer para cuidar de nossa pele, e é por isso que a seguir compartilhamos o passo a passo de uma rotina de cuidado. Desta maneira, você dará a sua pele o carinho e atenção que ela merece.
+Diante desta realidade, há algo que podemos fazer para cuidar de nossa pele, e é por isso que a seguir compartilhamos o passo a passo de uma rotina de cuidado. Desta maneira, você dará à sua pele o carinho e atenção que ela merece.
 
 Rotina básica para o cuidado da pele
 
@@ -44,7 +44,7 @@ Caso tenha a pele seca, recomendamos que não use este tipo de produto, já que 
 
 Pelo contrário, se sua pele é oleosa, não seria demais aplicar um tonificante adstringente, com um teor de álcool de 20% a 60%.
 
-## 3º Passo: umedeça sua pele 1 ou 2 vezes por dia
+## 3º Passo: Umedeça sua pele 1 ou 2 vezes por dia
 
 Umedecer sua pele nunca é demais, principalmente depois de passar por um processo de limpeza que elimina praticamente toda a sua oleosidade natural.
 

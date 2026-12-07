@@ -18,7 +18,7 @@ urlOriginal: "https://farmaciaaguiadeouro.com.br/blog/15-habitos-que-podem-ajuda
 
 Entender tudo sobre **hábitos para controlar ansiedade** é o primeiro passo para decisões mais conscientes sobre saúde e bem-estar.
 
-Sintomas físicos como dores no peito, de cabeço, suor excessivo, tontura e sensação de morte, também podem aparecer em quem sofre de ansiedade, o que deixa a situação ainda pior. Só que convive com essa companhia indesejada todos os dias, sabe como é angustiante e aflitivo.
+Sintomas físicos como dores no peito, de cabeça, suor excessivo, tontura e sensação de morte, também podem aparecer em quem sofre de ansiedade, o que deixa a situação ainda pior. Só quem convive com essa companhia indesejada todos os dias, sabe como é angustiante e aflitivo.
 
 Além de procurar ajuda de profissionais da saúde, psicólogos e psiquiatras, que podem indicar o uso de medicamentos, existem alguns hábitos simples que têm o poder de acalmar uma pessoa com ansiedade. Confira quais são na galeria de fotos:
 
@@ -54,11 +54,11 @@ Além de procurar ajuda de profissionais da saúde, psicólogos e psiquiatras, q
 
 ## Perguntas frequentes sobre Hábitos para controlar ansiedade
 
-**O que é hábitos para controlar ansiedade?**
+**O que são hábitos para controlar ansiedade?**
 O conceito de hábitos para controlar ansiedade envolve abordagens personalizadas para resultados mais seguros e eficientes.
 
 **Quais os benefícios de hábitos para controlar ansiedade?**
 Os benefícios incluem personalização, segurança e resultados mais consistentes a longo prazo.
 
-**Hábitos para controlar ansiedade é indicada para todos?**
+**Hábitos para controlar ansiedade são indicados para todos?**
 Com orientação de profissionais de saúde, a abordagem de hábitos para controlar ansiedade pode ser adaptada para diferentes perfis.

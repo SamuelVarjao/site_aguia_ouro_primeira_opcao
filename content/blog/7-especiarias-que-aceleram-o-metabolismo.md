@@ -54,7 +54,7 @@ Segundo diferentes pesquisas, ela conta com a capacidade de diminuir a formaçã
 
 Isso significa que, ao consumi-la, reduz-se a gordura corporal e evita-se o aumento de peso.
 
-Além disso, é útil para o tratamento da diabetes, pois melhora a resistência à insulina e regula e hiperglicemia.
+Além disso, é útil para o tratamento da diabetes, pois melhora a resistência à insulina e regula a hiperglicemia.
 
 ## Gengibre
 
@@ -124,11 +124,11 @@ Para perder peso em um curto período de tempo, devemos complementar o consumo d
 
 ## Perguntas frequentes sobre Especiarias para acelerar o metabolismo
 
-**O que é especiarias para acelerar o metabolismo?**
+**O que são especiarias para acelerar o metabolismo?**
 O conceito de especiarias para acelerar o metabolismo envolve abordagens personalizadas para resultados mais seguros e eficientes.
 
 **Quais os benefícios de especiarias para acelerar o metabolismo?**
 Os benefícios incluem personalização, segurança e resultados mais consistentes a longo prazo.
 
-**Especiarias para acelerar o metabolismo é indicada para todos?**
+**Especiarias para acelerar o metabolismo são indicadas para todos?**
 Com orientação de profissionais de saúde, a abordagem de especiarias para acelerar o metabolismo pode ser adaptada para diferentes perfis.

@@ -16,13 +16,13 @@ revisadoPor: ""
 urlOriginal: "https://farmaciaaguiadeouro.com.br/blog/descubra-as-melhores-formas-de-obter-vitamina-d/"
 ---
 
-**Mas qual seria melhor forma de obter este nutriente para prevenir e tratar as várias doenças causadas pela falta de vitamina D, como as doenças ósseas?**
+**Mas qual seria a melhor forma de obter este nutriente para prevenir e tratar as várias doenças causadas pela falta de vitamina D, como as doenças ósseas?**
 
-Segundo a endocrinologista Marise Lazaretti Castro (CRM 42.493–SP), o raio solar UVB sempre foi considerado a principal fonte de vitamina D, porém a exposição ao sol de forma desprotegida não é isenta de riscos para a pele. A alimentação diária do brasileiro também não é composta por peixes gordurosos, como salmão, atum, sardinha ou cogumelos cultivados no sol. Por conta disso, a alimentação e raios solares não são fontes suficientes de vitamina D.
+Segundo a endocrinologista Marise Lazaretti Castro (CRM 42.493–SP), o raio solar UVB sempre foi considerado a principal fonte de vitamina D, porém a exposição ao sol de forma desprotegida não é isenta de riscos para a pele. A alimentação diária do brasileiro também não é composta por peixes gordurosos, como salmão, atum, sardinha ou cogumelos cultivados no sol. Por conta disso, a alimentação e os raios solares não são fontes suficientes de vitamina D.
 
 Para a especialista, a suplementação vitamínica realizada com orientação médica é uma maneira efetiva de garantir a suficiência em Vitamina D. Mas é preciso procurar seu médico caso haja suspeita da deficiência, já que cada faixa etária necessita de uma quantidade da vitamina.
 
-A deficiência de Vitamina D pode ser detectada em indivíduos que possuem pouca exposição solar em seu dia a dia, mas merecem atenção maior aqueles que fizeram cirurgia bariátrica, que possuem doenças inflamatórias crônicas, tem insuficiência renal, que têm pele escura, gestantes e lactantes, ou que são idosos que estão no grupo de risco para insuficiência de vitamina D.
+A deficiência de Vitamina D pode ser detectada em indivíduos que possuem pouca exposição solar em seu dia a dia, mas merecem atenção maior aqueles que fizeram cirurgia bariátrica, que possuem doenças inflamatórias crônicas, têm insuficiência renal, que têm pele escura, gestantes e lactantes, ou que são idosos que estão no grupo de risco para insuficiência de vitamina D.
 
 ## Perguntas frequentes sobre Como obter vitamina D naturalmente
 
@@ -32,5 +32,5 @@ O conceito de como obter vitamina D naturalmente envolve abordagens personalizad
 **Quais os benefícios de como obter vitamina D naturalmente?**
 Os benefícios incluem personalização, segurança e resultados mais consistentes a longo prazo.
 
-**Como obter vitamina D naturalmente é indicada para todos?**
+**Como obter vitamina D naturalmente é indicado para todos?**
 Com orientação de profissionais de saúde, a abordagem de como obter vitamina D naturalmente pode ser adaptada para diferentes perfis.

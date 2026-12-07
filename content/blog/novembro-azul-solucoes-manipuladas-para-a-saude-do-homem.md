@@ -10,7 +10,7 @@ seoTitulo: "Novembro Azul: soluções manipuladas para a saúde do homem - Farm�
 seoDescricao: "Novembro Azul: conheça as soluções manipuladas para saúde masculina e como a farmácia de manipulação apoia a prevenção e o bem-estar do homem."
 noindex: false
 capa: "/blog/img/novembro-azul-solucoes-manipuladas-para-a-saude-do-homem/capa.webp"
-capaAlt: "capa artigo-Novembro azul.png"
+capaAlt: ""
 autor: "Águia de Ouro"
 revisadoPor: ""
 urlOriginal: "https://farmaciaaguiadeouro.com.br/blog/novembro-azul-solucoes-manipuladas-para-a-saude-do-homem/"
@@ -32,7 +32,7 @@ O Novembro Azul nasceu na Austrália, em 2003, inspirado no movimento Movember (
 
 Desde então, o movimento se espalhou pelo mundo, incluindo o Brasil, ganhando força na [conscientização](/blog/15-habitos-que-podem-ajudar-a-controlar-a-ansiedade/) sobre o câncer de próstata e a saúde integral do homem.
 
-Mas o Novembro Azul não fala apenas de câncer. Ele aborda também temas como doenças cardiovasculares, obesidade, saúde mental e equilíbrio hormonal. Afinal, o cuidado masculino vai muito além de um exame anual, trata-se de adotar uma rotina de prevenção e bem-estar contínua.
+Mas o Novembro Azul não fala apenas de câncer. Ele aborda também temas como doenças cardiovasculares, obesidade, saúde mental e equilíbrio hormonal. Afinal, o cuidado masculino vai muito além de um exame anual: trata-se de adotar uma rotina de prevenção e bem-estar contínua.
 
 A detecção precoce é o melhor caminho para evitar complicações. E, junto com hábitos saudáveis, os **compostos manipulados** têm papel essencial nesse processo.
 
@@ -40,7 +40,7 @@ A detecção precoce é o melhor caminho para evitar complicações. E, junto co
 
 As fórmulas manipuladas permitem criar suplementos e compostos adaptados às necessidades individuais de cada homem.
 
-Diferente dos produtos industrializados, elas são desenvolvidas com [dosagens](/blog/omegas-quais-tipos-e-como-escolher-o-melhor/) específicas e combinações personalizadas, respeitando o metabolismo, o estilo de vida e as condições de saúde de cada paciente.
+Diferentemente dos produtos industrializados, elas são desenvolvidas com [dosagens](/blog/omegas-quais-tipos-e-como-escolher-o-melhor/) específicas e combinações personalizadas, respeitando o metabolismo, o estilo de vida e as condições de saúde de cada paciente.
 
 **Com o acompanhamento profissional, é possível manipular fórmulas que auxiliam em diversas áreas da saúde masculina, como:**
 

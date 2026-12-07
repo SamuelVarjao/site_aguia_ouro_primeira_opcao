@@ -20,7 +20,7 @@ Entender tudo sobre **frutas cítricas benefícios para saúde** é o primeiro p
 
 E, por cima, há a casca lustrosa que armazena óleos essenciais, os responsáveis pelo aroma inconfundível. Em todos os cantos dessa estrutura, reside uma porção de substâncias benéficas. E não pense que falamos só da vitamina C.
 
-A família dos cítricos esbanja minerais como o potássio e o magnésio, oferece ácido fólico e outras vitaminas do complexo B, entrega fibras e, pra completar, fornece compostos badalados pela ciência, caso dos carotenoides e dos flavonoides. Neste último, inclusive, cabe destacar a classe das chamadas flavononas e, dentro dela, a dupla hesperidina e naringenina. Um combo e tanto.
+A família dos cítricos esbanja minerais como o potássio e o magnésio, oferece ácido fólico e outras vitaminas do complexo B, entrega fibras e, pra completar, fornece compostos badalados pela ciência, caso dos carotenoides e dos flavonoides. Nestes últimos, inclusive, cabe destacar a classe das chamadas flavononas e, dentro dela, a dupla hesperidina e naringenina. Um combo e tanto.
 
 Assim, fica fácil entender por que cientistas de várias partes do planeta decidiram se reunir para falar só desses alimentos. O 1º Simpósio Internacional de Compostos Bioativos de Citrus e Benefícios à Saúde ocorreu em março, na capital paulista, e colocou limão, tangerina, lima e grapefruit na roda de debates. Mas a laranja roubou a cena. Muito querida em nosso país, a fruta seria a responsável por um terço do consumo diário dos tais flavonoides pelos brasileiros.
 
@@ -70,11 +70,11 @@ Apostar na criatividade ajuda a introduzir os frutos no menu – se fizer um rod
 
 ## Perguntas frequentes sobre Frutas cítricas benefícios para saúde
 
-**O que é frutas cítricas benefícios para saúde?**
+**O que são frutas cítricas e seus benefícios para a saúde?**
 O conceito de frutas cítricas benefícios para saúde envolve abordagens personalizadas para resultados mais seguros e eficientes.
 
 **Quais os benefícios de frutas cítricas benefícios para saúde?**
 Os benefícios incluem personalização, segurança e resultados mais consistentes a longo prazo.
 
-**Frutas cítricas benefícios para saúde é indicada para todos?**
+**Frutas cítricas são indicadas para todos?**
 Com orientação de profissionais de saúde, a abordagem de frutas cítricas benefícios para saúde pode ser adaptada para diferentes perfis.

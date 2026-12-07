@@ -22,9 +22,9 @@ Na contramão dos malefícios, a fisioterapeuta Patrícia Prieto, do Espaço Pat
 
 “Acomode-se em um ambiente tranquilo e sem barulho. Feche os olhos e comece, lentamente, o exercício de inspirar pelo nariz e expirar pela boca. O tempo ideal é de 4 segundos puxando o ar, 2 segundos segurando-o e mais 6 segundos expirando-o”, explica a profissional. A profissional ainda acrescenta que esses e outros exercícios de respiração profunda devem ser realizados pelo período de 5 a 10 minutos por dia. Se achar melhor, realize a técnica antes de dormir.
 
-De acordo com Patrícia, a respiração profunda estimula o fluxo sanguíneo e promove oxigenação na musculatura e articulações, o que auxilia no relaxamento muscular. “É importante mencionar que 90% das lesões musculares em atletas são causadas por esforço, e, quando relaxamos a musculatura com exercícios de respiração, temos um importante aliado contra esse tipo de lesão”, afirma.
+De acordo com Patrícia, a respiração profunda estimula o fluxo sanguíneo e promove oxigenação na musculatura e nas articulações, o que auxilia no relaxamento muscular. “É importante mencionar que 90% das lesões musculares em atletas são causadas por esforço, e, quando relaxamos a musculatura com exercícios de respiração, temos um importante aliado contra esse tipo de lesão”, afirma.
 
-Além disso, a profissional chama atenção para o fato que as crianças já vêm apresentando quadros de ansiedade e até depressão, que podem estar associados à respiração curta. “Esse é um problema difícil de diagnosticar antes que os sintomas comecem a surgir, mas a prática dos exercícios pode aliviar as dores no corpo, além de reduzir a quantidade de cortisol (hormônio do estresse) no nosso organismo”, conclui.
+Além disso, a profissional chama atenção para o fato de que as crianças já vêm apresentando quadros de ansiedade e até depressão, que podem estar associados à respiração curta. “Esse é um problema difícil de diagnosticar antes que os sintomas comecem a surgir, mas a prática dos exercícios pode aliviar as dores no corpo, além de reduzir a quantidade de cortisol (hormônio do estresse) no nosso organismo”, conclui.
 
 ## Perguntas frequentes sobre Exercício de respiração para dores
 
@@ -34,5 +34,5 @@ O conceito de exercício de respiração para dores envolve abordagens personali
 **Quais os benefícios de exercício de respiração para dores?**
 Os benefícios incluem personalização, segurança e resultados mais consistentes a longo prazo.
 
-**Exercício de respiração para dores é indicada para todos?**
+**Exercício de respiração para dores é indicado para todos?**
 Com orientação de profissionais de saúde, a abordagem de exercício de respiração para dores pode ser adaptada para diferentes perfis.

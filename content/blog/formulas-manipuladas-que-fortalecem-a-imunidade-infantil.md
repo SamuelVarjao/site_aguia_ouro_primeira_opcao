@@ -10,7 +10,7 @@ seoTitulo: "Fórmulas manipuladas que fortalecem a imunidade infantil - Farmáci
 seoDescricao: "Conheça as fórmulas manipuladas que fortalecem a imunidade infantil de forma segura e personalizada. Soluções para proteger a saúde das crianças."
 noindex: false
 capa: "/blog/img/formulas-manipuladas-que-fortalecem-a-imunidade-infantil/capa.webp"
-capaAlt: "capa artigo-Formula infantil.png"
+capaAlt: ""
 autor: "Águia de Ouro"
 revisadoPor: ""
 urlOriginal: "https://farmaciaaguiadeouro.com.br/blog/formulas-manipuladas-que-fortalecem-a-imunidade-infantil/"
@@ -36,7 +36,7 @@ As fórmulas manipuladas são preparações feitas sob medida, considerando as n
 
 Essa personalização faz toda a diferença quando o objetivo é fortalecer a imunidade infantil. Veja por quê:
 
--   **Adaptação de dose**: evita excessos e garante a quantidade exata que o organismo infantil precisa.
+-   **Adaptação de dose**: evita excessos e garante a quantidade exata de que o organismo infantil precisa.
 -   **Associação de nutrientes**: combina vitaminas, minerais e compostos naturais que atuam em sinergia.
 -   **Formas agradáveis de consumo**: xaropes, gomas, sachês ou cápsulas adaptadas à idade da criança.
 
@@ -50,7 +50,7 @@ Para que as fórmulas manipuladas cumpram seu papel, alguns nutrientes são indi
 -   **Vitamina D:** essencial para a absorção de cálcio e para a regulação do sistema imunológico.
 -   **Zinco:** mineral que melhora a cicatrização e protege contra resfriados.
 -   **Selênio:** antioxidante que reduz o estresse oxidativo e fortalece as células de defesa.
--   **Pró-bióticos (como Lactobacillus):** ajudam no equilíbrio da flora intestinal, essencial para 70% da imunidade.
+-   **Probióticos (como Lactobacillus):** ajudam no equilíbrio da flora intestinal, essencial para 70% da imunidade.
 -   **Ômega-3:** auxilia na redução de inflamações e na manutenção da saúde celular.
 
 Assim, fórmulas manipuladas que combinam esses nutrientes podem trazer resultados mais eficazes e adaptados ao organismo infantil.
@@ -122,11 +122,11 @@ Aqui você encontra confiança, segurança e inovação em cada fórmula manipul
 
 ## Perguntas frequentes sobre Fórmulas manipuladas para imunidade infantil
 
-**O que é fórmulas manipuladas para imunidade infantil?**
-A fórmulas manipuladas para imunidade infantil é uma abordagem personalizada que oferece resultados mais eficientes e seguros, sempre com acompanhamento profissional especializado.
+**O que são fórmulas manipuladas para imunidade infantil?**
+As fórmulas manipuladas para imunidade infantil são uma abordagem personalizada que oferece resultados mais eficientes e seguros, sempre com acompanhamento profissional especializado.
 
 **Quais os principais benefícios de fórmulas manipuladas para imunidade infantil?**
 Os principais benefícios incluem personalização, maior precisão nos ativos e dosagens, segurança e resultados mais consistentes a longo prazo.
 
-**Fórmulas manipuladas para imunidade infantil é indicada para todos?**
-Sim, com as devidas orientações médicas e farmacêuticas, a fórmulas manipuladas para imunidade infantil pode ser adaptada para diferentes perfis e objetivos.
+**Fórmulas manipuladas para imunidade infantil são indicadas para todos?**
+Sim, com as devidas orientações médicas e farmacêuticas, as fórmulas manipuladas para imunidade infantil podem ser adaptadas para diferentes perfis e objetivos.

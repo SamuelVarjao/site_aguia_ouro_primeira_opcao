@@ -22,7 +22,7 @@ Não se alimente de MITOS como “o adulto não deve tomar leite”.
 
 Os nutrientes do leite, proteínas, cálcio, vitaminas e outros minerais, são essenciais em todas as fases da vida. O consumo de cálcio é vital para manter seu nível estável no sangue, se não, o organismo consome o cálcio dos ossos, gerando osteoporose, por exemplo.
 
-O leite é considerado um alimento completo por conter proteínas, fósforo, potássio e zinco, ser a maior fonte de cálcio e importante fonte de vitaminas A ,D, B2 e B12. O leite pode contribuir ainda para prevenção de doenças do coração, diabetes e controla nível de colesterol no sangue. A recomendação da Organização Mundial de Saúde é de três porções por dia de lácteos.
+O leite é considerado um alimento completo por conter proteínas, fósforo, potássio e zinco, ser a maior fonte de cálcio e importante fonte de vitaminas A, D, B2 e B12. O leite pode contribuir ainda para prevenção de doenças do coração, diabetes e controlar o nível de colesterol no sangue. A recomendação da Organização Mundial de Saúde é de três porções por dia de lácteos.
 
 Existem **10 razões** para manter leite e seus derivados na dieta durante todas as fases da vida:
 
@@ -42,17 +42,17 @@ Existem **10 razões** para manter leite e seus derivados na dieta durante todas
 
 **8 –** Na adolescência: Até a puberdade, durante a adolescência, o corpo requer o aporte adequado de nutrientes, sobretudo cálcio, pois os ossos continuam crescendo. Segundo as recomendações do Institute of Medicine (IOM) o cálcio é de fundamental importância e relevância nesta fase da vida, onde o ser humano completa sua formação biológica. “O consumo de lácteos é muito importante também na adolescência para o desenvolvimento e a consolidação da matriz óssea, que garante a dureza e o crescimento sadio dos ossos, reduzindo o risco de desenvolvimento de osteoporose e outras doenças ósseas no futuro”, alerta Ana Paula.
 
-**9 –** No mundo, a população está envelhecendo: estima-se que em 2050, 20% a população mundial tenha mais de 60 anos. Para que o envelhecer venha junto com uma boa qualidade de vida, a alimentação equilibrada é fundamental. Sendo assim, os lácteos são ótimas opções de alimentos que entregam nutrientes e características sensoriais que são fundamentais e adequadas para os idosos.
+**9 –** No mundo, a população está envelhecendo: estima-se que em 2050, 20% da população mundial tenha mais de 60 anos. Para que o envelhecer venha junto com uma boa qualidade de vida, a alimentação equilibrada é fundamental. Sendo assim, os lácteos são ótimas opções de alimentos que entregam nutrientes e características sensoriais que são fundamentais e adequadas para os idosos.
 
 **10 –** Os produtos lácteos fermentados têm papel importante no processo de prevenção de diabetes, por estarem relacionados com a microbiota intestinal, envolvida no contexto da síndrome metabólica e do diabetes.
 
 ## Perguntas frequentes sobre Benefícios do leite para saúde
 
-**O que é benefícios do leite para saúde?**
+**O que são benefícios do leite para saúde?**
 O conceito de benefícios do leite para saúde envolve abordagens personalizadas para resultados mais seguros e eficientes.
 
 **Quais os benefícios de benefícios do leite para saúde?**
 Os benefícios incluem personalização, segurança e resultados mais consistentes a longo prazo.
 
-**Benefícios do leite para saúde é indicada para todos?**
+**Benefícios do leite para saúde são indicados para todos?**
 Com orientação de profissionais de saúde, a abordagem de benefícios do leite para saúde pode ser adaptada para diferentes perfis.

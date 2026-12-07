@@ -32,7 +32,7 @@ O aipo ajuda a reduzir o colesterol e é utilizado como um supressor de apetite,
 
 Prepare uma panela com quatro litros de água e adicione um ramo de aipo, duas maçãs grandes e duas cebolas grandes.
 
-Deixe ferver até que os ingredientes estejam macios. Coa o líquido e guarde-o na geladeira. Tome uma xícara de caldo meia hora antes de cada refeição principal e, a cada vez, adicione um suco de meio limão.Tome três vezes ao dia.
+Deixe ferver até que os ingredientes estejam macios. Coe o líquido e guarde-o na geladeira. Tome uma xícara de caldo meia hora antes de cada refeição principal e, a cada vez, adicione um suco de meio limão. Tome três vezes ao dia.
 
 Você pode consumir o caldo a hora que quiser, pois é anti-inflamatório e ajuda a perder líquidos acumulados, os resultados chegam após uma semana.
 
@@ -48,11 +48,11 @@ Cabe ressaltar, também, que o limão é um grande diurético. Por isso, é mais
 
 ## Perguntas frequentes sobre Alimentos para perder peso
 
-**O que é alimentos para perder peso?**
+**O que são alimentos para perder peso?**
 O conceito de alimentos para perder peso envolve abordagens personalizadas para resultados mais seguros e eficientes.
 
 **Quais os benefícios de alimentos para perder peso?**
 Os benefícios incluem personalização, segurança e resultados mais consistentes a longo prazo.
 
-**Alimentos para perder peso é indicada para todos?**
+**Alimentos para perder peso são indicados para todos?**
 Com orientação de profissionais de saúde, a abordagem de alimentos para perder peso pode ser adaptada para diferentes perfis.

@@ -22,7 +22,7 @@ Como minimizar a dor muscular pós-treino
 
 ## Alongamentos
 
-Não existem evidências científicas que provam que os alongamentos podem aliviar a dor muscular pós-treino. “Porém na prática, os alongamentos estáticos podem ajudam a melhorar o fluxo sanguíneo entre as fibras musculares, removendo produtos do metabolismo que causam as dores musculares”, explica e recomenda Medeiros.
+Não existem evidências científicas que provam que os alongamentos podem aliviar a dor muscular pós-treino. “Porém na prática, os alongamentos estáticos podem ajudar a melhorar o fluxo sanguíneo entre as fibras musculares, removendo produtos do metabolismo que causam as dores musculares”, explica e recomenda Medeiros.
 
 ## Gelo
 
@@ -34,9 +34,9 @@ Existem várias técnicas de aplicação. O banho de imersão no gelo, por exemp
 
 ## Técnicas corporais
 
-Uma grande variedade de técnicas corporais pode ser usada em casos como esse. Algumas delas, podem ser feitas pelo próprio atleta, como a liberação miofascial com bolas ou o foam roller. “O atleta desliza o corpo sobre um rolo de material plástico rígido, que promove uma melhor circulação sanguínea e melhora a amplitude de movimentos”, diz o profissional.
+Uma grande variedade de técnicas corporais pode ser usada em casos como esse. Algumas delas podem ser feitas pelo próprio atleta, como a liberação miofascial com bolas ou o foam roller. “O atleta desliza o corpo sobre um rolo de material plástico rígido, que promove uma melhor circulação sanguínea e melhora a amplitude de movimentos”, diz o profissional.
 
-Entre as indicações que dependem da ajuda profissional, o treinador destaca as técnicas de massagem, que além de úteis são agradáveis. “Elas ajudam a melhorar o fluxo sanguíneo entre as fibras musculares e promovem a drenagem linfática, fazendo que com os músculos relaxem”, completa.
+Entre as indicações que dependem da ajuda profissional, o treinador destaca as técnicas de massagem, que além de úteis são agradáveis. “Elas ajudam a melhorar o fluxo sanguíneo entre as fibras musculares e promovem a drenagem linfática, fazendo com que os músculos relaxem”, completa.
 
 ## Eletroterapia
 
@@ -58,5 +58,5 @@ O conceito de como aliviar dor muscular pós-treino envolve abordagens personali
 **Quais os benefícios de como aliviar dor muscular pós-treino?**
 Os benefícios incluem personalização, segurança e resultados mais consistentes a longo prazo.
 
-**Como aliviar dor muscular pós-treino é indicada para todos?**
+**Como aliviar dor muscular pós-treino é indicado para todos?**
 Com orientação de profissionais de saúde, a abordagem de como aliviar dor muscular pós-treino pode ser adaptada para diferentes perfis.

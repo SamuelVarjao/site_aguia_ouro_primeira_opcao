@@ -24,7 +24,7 @@ Segundo Sergio Felberg, membro do CBO, normalmente os pacientes que desenvolvem 
 
 ## Algumas dicas práticas para evitar os gatilhos da reação alérgica são:
 
-– Reduzir número de objetos que acumulam poeira com facilidade (roupas de cama, cortinas, bichos de pelúcia).
+– Reduzir o número de objetos que acumulam poeira com facilidade (roupas de cama, cortinas, bichos de pelúcia).
 
 – Priorizar aspiradores de pó e panos úmidos para a faxina, dispensando vassouras e espanadores.
 
@@ -42,11 +42,11 @@ Segundo Sergio Felberg, membro do CBO, normalmente os pacientes que desenvolvem 
 
 A dica do especialista para aliviar os sintomas é aplicar compressas de água mineral gelada sobre as pálpebras. “Se depois de 24 horas não houver melhora ou se aparecerem secreções nos olhos, o indivíduo deve procurar um oftalmologista. Ele provavelmente vai prescrever colírios antialérgicos, que em pouco tempo surtem efeito”, esclarece.
 
-Fellberg também afirma que colírios lubrificantes podem ser usados em crises mais leves. Porém, em casos moderados ou graves, o médico vai precisar receitar antialérgicos mesmo.
+Felberg também afirma que colírios lubrificantes podem ser usados em crises mais leves. Porém, em casos moderados ou graves, o médico vai precisar receitar antialérgicos mesmo.
 
-Ou seja, converse com um profissional. “É importante que o paciente vá ao oftalmologista, principalmente caso não haja melhora, porque a conjuntivite pode ser alérgica ou contagiosa. E, sozinho, ele não consegue distinguir um quadro do outro”, avisa Fellberg.
+Ou seja, converse com um profissional. “É importante que o paciente vá ao oftalmologista, principalmente caso não haja melhora, porque a conjuntivite pode ser alérgica ou contagiosa. E, sozinho, ele não consegue distinguir um quadro do outro”, avisa Felberg.
 
-Além disso, apesar da conjuntivite ser a forma mais comum de manifestação da alergia ocular, ela não é a única. E há quadros mais graves – ainda que raros – que podem até deixar sequelas permanentes na visão. Se o olho não para de coçar, melhor visitar o consultório.
+Além disso, apesar de a conjuntivite ser a forma mais comum de manifestação da alergia ocular, ela não é a única. E há quadros mais graves – ainda que raros – que podem até deixar sequelas permanentes na visão. Se o olho não para de coçar, melhor visitar o consultório.
 
 ## Perguntas frequentes sobre Alergia ocular no inverno
 

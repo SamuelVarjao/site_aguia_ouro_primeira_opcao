@@ -20,13 +20,13 @@ Os avanços da medicina, campanhas de vacinação em massa e até o incentivo à
 
 Segundo o estudo, comandado por pesquisadores da Harvard TH Chan School of Public Health, um estilo de vida adequado pode acrescentar até 14 anos à vida das mulheres e 12 anos e 2 meses à dos homens.
 
-De acordo com Frank Hu, um dos responsáveis pela pesquisa, seguir hábitos saudáveis melhora a longevidade da população, mas muitas pessoas ainda relutam a aderir um estilo de vida adequado. “Por isso, é fundamental, por meio de políticas públicas, incentivar e conscientizar a população”.
+De acordo com Frank Hu, um dos responsáveis pela pesquisa, seguir hábitos saudáveis melhora a longevidade da população, mas muitas pessoas ainda relutam em aderir a um estilo de vida adequado. “Por isso, é fundamental, por meio de políticas públicas, incentivar e conscientizar a população”.
 
 Os especialistas listaram 5 hábitos que podem aumentar a expectativa de vida das pessoas. Confira a seguir:
 
 ## Não fume
 
-Segundo a Organização Mundial da Saúde (OMS), o cigarro é uma das principais causas evitáveis de mortes. No século XX, cerca de 100 milhões de pessoas morreram por conta de complicações provocadas pelo tabaco. Atualmente, o hábito de fumar é responsável por 12% da mortalidade de adultos no mundo. Os dados são alarmantes e tendem a piorar: até 2030, 8 milhões pessoas devem morrer anualmente por conta do cigarro.
+Segundo a Organização Mundial da Saúde (OMS), o cigarro é uma das principais causas evitáveis de mortes. No século XX, cerca de 100 milhões de pessoas morreram por conta de complicações provocadas pelo tabaco. Atualmente, o hábito de fumar é responsável por 12% da mortalidade de adultos no mundo. Os dados são alarmantes e tendem a piorar: até 2030, 8 milhões de pessoas devem morrer anualmente por conta do cigarro.
 
 ## Mantenha uma alimentação saudável
 
@@ -42,15 +42,15 @@ Nos últimos anos, o número de mortes por obesidade triplicou no Brasil. No mun
 
 ## Consuma moderadamente bebidas alcoólicas
 
-A ciência já provou que a ingestão de álcool pode danificar o DNA e consequentemente aumentar o risco de câncer. Para o Instituto Nacional de Câncer (INCA), o consumo de bebidas alcoólicas é sim um fator de risco para a doença. Ainda segundo o INCA, o câncer é a segunda maior causa de morte de pessoas entre 15 a 29 anos no Brasil, perdendo apenas para “causas externas”, que envolvem óbitos por acidentes e violência.
+A ciência já provou que a ingestão de álcool pode danificar o DNA e consequentemente aumentar o risco de câncer. Para o Instituto Nacional de Câncer (INCA), o consumo de bebidas alcoólicas é sim um fator de risco para a doença. Ainda segundo o INCA, o câncer é a segunda maior causa de morte de pessoas entre 15 e 29 anos no Brasil, perdendo apenas para “causas externas”, que envolvem óbitos por acidentes e violência.
 
 ## Perguntas frequentes sobre Hábitos saudáveis para viver mais
 
-**O que é hábitos saudáveis para viver mais?**
+**O que são hábitos saudáveis para viver mais?**
 O conceito de hábitos saudáveis para viver mais envolve abordagens personalizadas para resultados mais seguros e eficientes.
 
 **Quais os benefícios de hábitos saudáveis para viver mais?**
 Os benefícios incluem personalização, segurança e resultados mais consistentes a longo prazo.
 
-**Hábitos saudáveis para viver mais é indicada para todos?**
+**Hábitos saudáveis para viver mais são indicados para todos?**
 Com orientação de profissionais de saúde, a abordagem de hábitos saudáveis para viver mais pode ser adaptada para diferentes perfis.

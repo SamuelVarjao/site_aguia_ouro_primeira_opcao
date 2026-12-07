@@ -34,7 +34,7 @@ Além dos efeitos psicológicos, os óleos essenciais também podem ter impactos
 
 ## Estudos e Evidências Científicas
 
-Um estudo publicado na Research, Society and Development destacou que a aromaterapia pode influenciar parâmetros psicológicos e modular o humor. Outro estudo do Brazilian Journal of Implantology and Health Sciences mostrou que óleos essenciais como lavanda e citrus aurantium são eficazes na redução da ansiedade e do estresse. Esses achados são corroborados por pesquisas que indicam efeitos neuroprotetores e anti-neuroinflamatórios dos óleos essenciais.
+Um estudo publicado na Research, Society and Development destacou que a aromaterapia pode influenciar parâmetros psicológicos e modular o humor. Outro estudo do Brazilian Journal of Implantology and Health Sciences mostrou que óleos essenciais como lavanda e citrus aurantium são eficazes na redução da ansiedade e do estresse. Esses achados são corroborados por pesquisas que indicam efeitos neuroprotetores e antineuroinflamatórios dos óleos essenciais.
 
 ### Estudos de Caso
 

@@ -22,7 +22,7 @@ Mas não adianta focar só neles e se esquecer de hidratar o corpo de dentro par
 
 A nutricionista esportiva Natasha Barros explica: “A hidratação corporal, por fora, serve como uma barreira que impede que a água evapore e saia da pele. Mas, se não ingerir líquidos, não adiantará passar creme ou óleo, pois faltará a hidratação do organismo, de dentro, para completar o processo.”
 
-Nos dias mais secos de inverno, assim como nos muito quentes de verão, isso é particularmente sentido. “A frequência cardíaca se eleva e há uma perda de água. A tendência a desidratar é maior”, afirma. O resultado é uma pele que coça, apresenta rachaduras e vermelhidão e fica mais propensa a linhas de expressão marcadas
+Nos dias mais secos de inverno, assim como nos muito quentes de verão, isso é particularmente sentido. “A frequência cardíaca se eleva e há uma perda de água. A tendência a desidratar é maior”, afirma. O resultado é uma pele que coça, apresenta rachaduras e vermelhidão e fica mais propensa a linhas de expressão marcadas.
 
 Há, ainda, o risco de consequências sérias para a saúde. A nutricionista Renata Bressan, da Associação Brasileira para o Estudo da Obesidade e da Síndrome Metabólica (Abelo), destaca que há um aumento na incidência de doenças pulmonares e cardiovasculares, alergias e propensões a infecções. “É muito importante reforçar a hidratação do organismo para evitar sintomas como o ressecamento dos olhos e das narinas, além do cansaço e dores de cabeça.”
 

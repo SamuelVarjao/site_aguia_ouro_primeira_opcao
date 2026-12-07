@@ -77,7 +77,7 @@ Essa é uma das dúvidas mais comuns entre quem busca esse suplemento.
 
 A dosagem pode variar conforme o objetivo e a condição de saúde de cada pessoa.
 
-De forma geral, as doses variam entre 100mg a 300mg por dia. Para pessoas com doenças específicas, como insuficiência cardíaca ou enxaqueca crônica, a dosagem pode ser ajustada com orientação profissional.
+De forma geral, as doses variam entre 100mg e 300mg por dia. Para pessoas com doenças específicas, como insuficiência cardíaca ou enxaqueca crônica, a dosagem pode ser ajustada com orientação profissional.
 
 **Importante**: o tipo de fórmula também interfere na absorção. Fórmulas manipuladas com veículos lipofílicos (à base de óleos) favorecem a biodisponibilidade.
 
@@ -89,7 +89,7 @@ Com o uso contínuo, é possível observar melhora na firmeza da pele, redução
 
 Não por acaso, a CoQ10 é ingrediente frequente em cremes antirrugas e fórmulas manipuladas para rejuvenescimento.
 
-Portanto, essa relação entre energia, reparação celular e juventude torna esse composto uma aliada poderosa no cuidado com a beleza e a saúde.
+Portanto, essa relação entre energia, reparação celular e juventude torna esse composto um aliado poderoso no cuidado com a beleza e a saúde.
 
 ## Coenzima Q10 realmente funciona?
 

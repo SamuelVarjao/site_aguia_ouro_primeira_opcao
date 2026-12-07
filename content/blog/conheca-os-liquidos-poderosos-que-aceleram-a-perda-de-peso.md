@@ -32,7 +32,7 @@ Termogênica, a canela ajuda a evitar o armazenamento de gordura, pois aumenta a
 
 ## Água de limão
 
-“O limão tem função de “limpeza” do trato gastro intestinal, auxiliando na eliminação de toxinas da mucosa gástrica e contribuindo para a ativação do metabolismo, o que facilita a perda de peso”, garante o nutrólogo André Veinert. Quando ingerido junto com a água, em jejum, promove a alcalinização do pH sanguíneo, ou seja, promove o equilíbrio do meio, evitando até o acúmulo de ácido úrico nas articulações. “A água de limão contém ácido cítrico, que previne também o depósito de cálcio que se acumula nas artérias”, afirma o nutrólogo. Para garantir seus efeitos benéficos, consuma em jejum e aguarde 1 hora para ingerir outros alimentos.
+“O limão tem função de “limpeza” do trato gastrointestinal, auxiliando na eliminação de toxinas da mucosa gástrica e contribuindo para a ativação do metabolismo, o que facilita a perda de peso”, garante o nutrólogo André Veinert. Quando ingerido junto com a água, em jejum, promove a alcalinização do pH sanguíneo, ou seja, promove o equilíbrio do meio, evitando até o acúmulo de ácido úrico nas articulações. “A água de limão contém ácido cítrico, que previne também o depósito de cálcio que se acumula nas artérias”, afirma o nutrólogo. Para garantir seus efeitos benéficos, consuma em jejum e aguarde 1 hora para ingerir outros alimentos.
 
 ## Água de gengibre
 
@@ -40,11 +40,11 @@ Por ser um alimento termogênico, o gengibre é capaz de acelerar o metabolismo 
 
 ## Perguntas frequentes sobre Líquidos para perda de peso
 
-**O que é líquidos para perda de peso?**
+**O que são líquidos para perda de peso?**
 O conceito de líquidos para perda de peso envolve abordagens personalizadas para resultados mais seguros e eficientes.
 
 **Quais os benefícios de líquidos para perda de peso?**
 Os benefícios incluem personalização, segurança e resultados mais consistentes a longo prazo.
 
-**Líquidos para perda de peso é indicada para todos?**
+**Líquidos para perda de peso são indicados para todos?**
 Com orientação de profissionais de saúde, a abordagem de líquidos para perda de peso pode ser adaptada para diferentes perfis.

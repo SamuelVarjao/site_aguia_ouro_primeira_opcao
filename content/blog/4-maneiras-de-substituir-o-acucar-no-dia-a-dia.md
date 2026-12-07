@@ -24,11 +24,11 @@ A stévia é um adoçante natural produzido a partir da planta Stevia Rebaudiana
 
 ## Mel
 
-O mel é um dos mais poderosos adoçantes naturais que nós temos. Seu consumo apresenta diversos benefícios para a saúde: ele tem ação antifúngica e antibacteriana. Outra qualidade é que eles duram por muito, muito tempo. Você pode usá-lo para adoçar chás, vitaminas e também bolos e tortas. Diferente do açúcar refinado, ele possui médio índice glicêmico, que é um indicador da velocidade com que o carboidrato presente em um alimento alcança a corrente sanguínea e altera o nível de açúcar no sangue.
+O mel é um dos mais poderosos adoçantes naturais que nós temos. Seu consumo apresenta diversos benefícios para a saúde: ele tem ação antifúngica e antibacteriana. Outra qualidade é que ele dura por muito, muito tempo. Você pode usá-lo para adoçar chás, vitaminas e também bolos e tortas. Diferente do açúcar refinado, ele possui médio índice glicêmico, que é um indicador da velocidade com que o carboidrato presente em um alimento alcança a corrente sanguínea e altera o nível de açúcar no sangue.
 
 ## Xilitol
 
-O xilitol é um dos adoçantes naturais mais indicados para quem quer substituir o açúcar. Diferente de alguns outros, ele é o que possui menos sabor amargo. Além disso, ele também pode ser usado como açúcar culinário, o que significa que ele pode ser acrescentando no preparo de bolos e biscoitos.
+O xilitol é um dos adoçantes naturais mais indicados para quem quer substituir o açúcar. Diferente de alguns outros, ele é o que possui menos sabor amargo. Além disso, ele também pode ser usado como açúcar culinário, o que significa que ele pode ser acrescentado no preparo de bolos e biscoitos.
 
 ## Açúcar de coco
 
@@ -36,11 +36,11 @@ O açúcar de coco é uma das melhores formas de substituir o consumo do açúca
 
 ## Perguntas frequentes sobre Substitutos do açúcar
 
-**O que é substitutos do açúcar?**
+**O que são substitutos do açúcar?**
 O conceito de substitutos do açúcar envolve abordagens personalizadas para resultados mais seguros e eficientes.
 
 **Quais os benefícios de substitutos do açúcar?**
 Os benefícios incluem personalização, segurança e resultados mais consistentes a longo prazo.
 
-**Substitutos do açúcar é indicada para todos?**
+**Substitutos do açúcar são indicados para todos?**
 Com orientação de profissionais de saúde, a abordagem de substitutos do açúcar pode ser adaptada para diferentes perfis.

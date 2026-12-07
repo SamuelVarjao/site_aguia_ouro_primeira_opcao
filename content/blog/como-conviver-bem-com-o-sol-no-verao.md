@@ -18,11 +18,11 @@ urlOriginal: "https://farmaciaaguiadeouro.com.br/blog/como-conviver-bem-com-o-so
 
 Entender tudo sobre **proteção solar no verão** é o primeiro passo para decisões mais conscientes sobre saúde e bem-estar.
 
-Os raios produzidos pelo sol, o  UVA e o UVB , apresentam cerca de 95% da radiação que o corpo  absorve. Isso resulta na aparição de sardas, manchas, rugas, e pintas e em alguns casos mais graves até tumores benignos ou malignos:
+Os raios produzidos pelo sol, o UVA e o UVB, apresentam cerca de 95% da radiação que o corpo absorve. Isso resulta na aparição de sardas, manchas, rugas, e pintas e em alguns casos mais graves até tumores benignos ou malignos:
 
-<strong>UVA–</strong>Este tipo de raio possui uma variação de intensidade durante o dia, porém ele com uma intensa exposição, acaba por penetrar profundamente na pele, o que resulta no envelhecimento  precoce e possivelmente no câncer de pele;
-**UVB-** É mais comum no horário 10h e 16h. Com a exposição em excesso o raio UVB causa queimaduras em casos mais graves ou forte vermelhidão.
-MAs, basta seguir as orientações e tomar sol com saúde, absorvendo todas as vitaminas necessárias para o nosso bem-estar. Então, confira algumas dicas para ter a pele saudável enquanto se expõe no sol.
+<strong>UVA–</strong>Este tipo de raio possui uma variação de intensidade durante o dia, porém ele com uma intensa exposição, acaba por penetrar profundamente na pele, o que resulta no envelhecimento precoce e possivelmente no câncer de pele;
+**UVB-** É mais comum no horário entre 10h e 16h. Com a exposição em excesso o raio UVB causa queimaduras em casos mais graves ou forte vermelhidão.
+Mas, basta seguir as orientações e tomar sol com saúde, absorvendo todas as vitaminas necessárias para o nosso bem-estar. Então, confira algumas dicas para ter a pele saudável enquanto se expõe no sol.
 
 Primeiro, escolha um protetor solar de qualidade
 
@@ -30,15 +30,15 @@ Optar por um protetor solar de qualidade é essencial para se proteger dos raios
 
 No mercado, há dois tipos de protetores solares, ambos possuem a função de proteção, porém com pequenas diferenças:
 
-**Protetor solar físico ou inorgânico:** Neste fórmula, o protetor é produzido com dióxido de titânio e óxido de zinco. O produto permanece na na pele de forma superficial, o que resulta na radiação sendo refletida.
+**Protetor solar físico ou inorgânico:** Nesta fórmula, o protetor é produzido com dióxido de titânio e óxido de zinco. O produto permanece na pele de forma superficial, o que resulta na radiação sendo refletida.
 
 **Protetor solar químico ou orgânico:** Neste caso, o protetor funciona como um formato de esponja de raios, assim os raios UVA e UVB são transformados em calor. Este processo evita a exposição do sol.
 
-Mesmo com o protetor solar o ideal é evitar a exposição nos horários que os raios UVA e UVB ficam mais expostos, que tem início das 10h com término às 16h.
+Mesmo com o protetor solar o ideal é evitar a exposição nos horários que os raios UVA e UVB ficam mais expostos, que têm início às 10h e término às 16h.
 
 ## Acessórios que ajudam na proteção
 
-Os óculos de sol e os chapéus de abas largas são acessórios que além de deixar o look mais fashion também protegerem dos raios UVA e UVB. Optar por esse tipo de proteção é excelente para os olhos, rosto, pescoço e cabeça.
+Os óculos de sol e os chapéus de abas largas são acessórios que além de deixar o look mais fashion também protegem dos raios UVA e UVB. Optar por esse tipo de proteção é excelente para os olhos, rosto, pescoço e cabeça.
 
 Cobrir as partes do corpo mais expostas pode ser de grande ajuda. Por exemplo, camisas de manga longa e calça podem ser mais apropriadas para quem ficará exposto ao sol por muito tempo.
 

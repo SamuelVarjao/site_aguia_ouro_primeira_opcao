@@ -30,7 +30,7 @@ A dermatologista e o hair stylist dão dicas para deixar os cabelos muito mais b
 
 Tal como a pele de todo o corpo, a do couro cabeludo sofre consequências quando fica ressecada por muito tempo. A principal é o envelhecimento precoce, que leva ao envelhecimento dos fios, tornando os cabelos mais ralos e menos brilhantes. “Aquele rabo de cavalo cheio deixa de existir, e muitas mulheres não sabem que é por causa disso, só procuram tratar os fios”, conta Juliana.
 
-Para cuidar da fonte do problema, Tiago indica shampoo e condicionador da linha Remoção da Oleosidade “Eles hidratam na medida exata e podem ser passados no couro cabeludo sem preocupação. É normal ter um pouco de medo desse tipo de aplicação, mas com eles a raiz do cabelo não fica oleosa”, garante.
+Para cuidar da fonte do problema, Tiago indica shampoo e condicionador da linha Remoção da Oleosidade: “Eles hidratam na medida exata e podem ser passados no couro cabeludo sem preocupação. É normal ter um pouco de medo desse tipo de aplicação, mas com eles a raiz do cabelo não fica oleosa”, garante.
 
 ## Manter a raiz dos cabelos livre de oleosidade
 
@@ -54,11 +54,11 @@ Ao sentir coceira demais nas raízes dos cabelos ou notar alguma descamação na
 
 ## Perguntas frequentes sobre Cuidados com couro cabeludo
 
-**O que é cuidados com couro cabeludo?**
+**O que são cuidados com couro cabeludo?**
 O conceito de cuidados com couro cabeludo envolve abordagens personalizadas para resultados mais seguros e eficientes.
 
 **Quais os benefícios de cuidados com couro cabeludo?**
 Os benefícios incluem personalização, segurança e resultados mais consistentes a longo prazo.
 
-**Cuidados com couro cabeludo é indicada para todos?**
+**Cuidados com couro cabeludo são indicados para todos?**
 Com orientação de profissionais de saúde, a abordagem de cuidados com couro cabeludo pode ser adaptada para diferentes perfis.

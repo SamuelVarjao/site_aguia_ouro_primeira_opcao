@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-07T14:14:48.588Z",
+  "geradoEm": "2026-12-07T16:10:47.361Z",
   "fonte": "https://farmaciaaguiadeouro.com.br/wp-json/wp/v2 (REST pública, somente leitura)",
   "posts": {
     "esperados": 78,
@@ -377,7 +377,15 @@
       "imagem": "capa"
     },
     {
+      "slug": "como-diminuir-o-consumo-de-acucar-no-dia-a-dia",
+      "imagem": "capa"
+    },
+    {
       "slug": "rotina-basica-para-o-cuidado-da-pele",
+      "imagem": "capa"
+    },
+    {
+      "slug": "manipulados-para-ansiedade-como-ativos-naturais-ajudam-no-controle-emocional-no-sono-e-no-bem-estar",
       "imagem": "capa"
     },
     {
@@ -473,6 +481,26 @@
       "imagem": "capa"
     },
     {
+      "slug": "como-escolher-compostos-manipulados-para-estresse-e-sono",
+      "imagem": "capa"
+    },
+    {
+      "slug": "vitamina-d-para-adultos-descubra-como-fortalecer-ossos-imunidade-e-disposicao",
+      "imagem": "capa"
+    },
+    {
+      "slug": "novembro-azul-solucoes-manipuladas-para-a-saude-do-homem",
+      "imagem": "capa"
+    },
+    {
+      "slug": "formulas-manipuladas-que-fortalecem-a-imunidade-infantil",
+      "imagem": "capa"
+    },
+    {
+      "slug": "suplementacao-manipulada-para-atletas-energia-recuperacao-e-performance",
+      "imagem": "capa"
+    },
+    {
       "slug": "creatina-beneficios-e-efeitos",
       "imagem": "capa"
     },
@@ -495,5 +523,6 @@
   ],
   "postsSemCapa": [],
   "conversaoSuspeita": [],
-  "seoSemRankMath": []
+  "seoSemRankMath": [],
+  "correcoesAplicadas": 319
 }

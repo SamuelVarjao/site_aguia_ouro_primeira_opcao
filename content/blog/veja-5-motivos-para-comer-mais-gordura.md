@@ -22,7 +22,7 @@ Mas aqui estamos falando de alimentos ricos em gordura do bem, como abacate, cas
 
 ## Combate à gordura localizada
 
-Parece difícil de acreditar, mas o consumo de gordura do bem ajuda na secreção de hormônios responsáveis por quebrar a gordura localizada e depois eliminá-la. Por isso, mesmo que você esteja fazendo dieta, é bom acrescentar gorduras saudáveis no cardápio como castanhas, azeite extra-virgem e abacate, por exemplo.
+Parece difícil de acreditar, mas o consumo de gordura do bem ajuda na secreção de hormônios responsáveis por quebrar a gordura localizada e depois eliminá-la. Por isso, mesmo que você esteja fazendo dieta, é bom acrescentar gorduras saudáveis no cardápio como castanhas, azeite extravirgem e abacate, por exemplo.
 
 ## Dá mais energia
 
@@ -42,11 +42,11 @@ O Ômega 3 é uma das armas mais poderosas contra doenças cardiovasculares. Seg
 
 ## Perguntas frequentes sobre Motivos para comer gordura
 
-**O que é motivos para comer gordura?**
+**O que são motivos para comer gordura?**
 O conceito de motivos para comer gordura envolve cuidados específicos e abordagens personalizadas que oferecem resultados mais eficientes e seguros, sempre com orientação profissional especializada.
 
 **Quais os principais benefícios de motivos para comer gordura?**
 Os principais benefícios incluem personalização, maior precisão nos resultados, segurança e efeitos mais consistentes a longo prazo.
 
-**Motivos para comer gordura é indicada para todos?**
+**Motivos para comer gordura são indicados para todos?**
 Com as devidas orientações de profissionais de saúde, a abordagem de motivos para comer gordura pode ser adaptada para diferentes perfis, objetivos e necessidades individuais.

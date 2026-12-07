@@ -18,17 +18,17 @@ urlOriginal: "https://farmaciaaguiadeouro.com.br/blog/5-oleos-essenciais-e-suas-
 
 Entender tudo sobre **óleos essenciais para cada tipo de pele** é o primeiro passo para decisões mais conscientes sobre saúde e bem-estar.
 
-No entanto, por serem altamente concentrados, é indicado que sejam diluídos, segundo as especificidades de cada um na hora de serem aplicados na pele. E para que você não fique confusa na hora de inserir algum tipo na sua rotina de beleza, contamos com a ajuda da terapeuta floral Marcia Rissato que reuniu as vantagens 5 tipos. Então, vamos lá?
+No entanto, por serem altamente concentrados, é indicado que sejam diluídos, segundo as especificidades de cada um na hora de serem aplicados na pele. E para que você não fique confusa na hora de inserir algum tipo na sua rotina de beleza, contamos com a ajuda da terapeuta floral Marcia Rissato que reuniu as vantagens de 5 tipos. Então, vamos lá?
 
 5 óleos essenciais e suas vantagens para cada tipo de pele
 
 ## Óleo de gerânio
 
-Eficiente na redução de manchas de cicatrizes, o óleo de gerânio também é eficiente no combate aos radicais livres causadores do envelhecimento. A sua aplicação auxilia na restauração do tom da pele. É indicado para pessoas que tenham pele seca, sem vitalidade e envelhecida. Seu uso regular aumenta o tônus e o brilho natural da pele. Ele ainda estimula a circulação sanguínea, que acontece logo abaixo da derme. “O óleo essencial de gerânio aumenta o fluxo sanguíneo e super hidrata a pele”, indica a especialista.
+Eficiente na redução de manchas de cicatrizes, o óleo de gerânio também é eficiente no combate aos radicais livres causadores do envelhecimento. A sua aplicação auxilia na restauração do tom da pele. É indicado para pessoas que tenham pele seca, sem vitalidade e envelhecida. Seu uso regular aumenta o tônus e o brilho natural da pele. Ele ainda estimula a circulação sanguínea, que acontece logo abaixo da derme. “O óleo essencial de gerânio aumenta o fluxo sanguíneo e super-hidrata a pele”, indica a especialista.
 
 ## Óleo de lavanda
 
-O óleo de lavanda equilibra a oleosidade, e é indicado tanto para pacientes com problemas de pele seca e oleosa. Também pode ser usado no tratamento de acne, psoríase ou queimaduras e é um potente ativo contra o envelhecimento dermal. Suas propriedades tônicas, anti-inflamatórias, adstringentes e cicatrizantes são poderosíssimas e justificam sua recomendação e vários casos. “Também tem efeito calmante, por isso é usado sempre em alguns procedimentos estéticos como a limpeza de pele e a depilação”, esclarece Marcia.
+O óleo de lavanda equilibra a oleosidade, e é indicado tanto para pacientes com problemas de pele seca quanto oleosa. Também pode ser usado no tratamento de acne, psoríase ou queimaduras e é um potente ativo contra o envelhecimento dermal. Suas propriedades tônicas, anti-inflamatórias, adstringentes e cicatrizantes são poderosíssimas e justificam sua recomendação em vários casos. “Também tem efeito calmante, por isso é usado sempre em alguns procedimentos estéticos como a limpeza de pele e a depilação”, esclarece Marcia.
 
 ## Óleo de palmarosa
 
@@ -44,11 +44,11 @@ O óleo de sândalo também pode ser usado no tratamento da pele acneica por ter
 
 ## Perguntas frequentes sobre Óleos essenciais para cada tipo de pele
 
-**O que é óleos essenciais para cada tipo de pele?**
+**O que são óleos essenciais para cada tipo de pele?**
 O conceito de óleos essenciais para cada tipo de pele envolve abordagens personalizadas para resultados mais seguros e eficientes.
 
 **Quais os benefícios de óleos essenciais para cada tipo de pele?**
 Os benefícios incluem personalização, segurança e resultados mais consistentes a longo prazo.
 
-**Óleos essenciais para cada tipo de pele é indicada para todos?**
+**Óleos essenciais para cada tipo de pele são indicados para todos?**
 Com orientação de profissionais de saúde, a abordagem de óleos essenciais para cada tipo de pele pode ser adaptada para diferentes perfis.

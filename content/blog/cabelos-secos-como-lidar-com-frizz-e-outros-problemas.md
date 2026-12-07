@@ -20,15 +20,15 @@ Entender tudo sobre **cabelos secos com frizz** é o primeiro passo para decisõ
 
 O cabelo seco é determinado por uma característica hereditária. “Eles não são sedosos e são opacos devido à produção reduzida de gordura pelas glândulas sebáceas do couro cabeludo”, explica a dermatologista e tricologista Angélica Pimenta, da Sociedade Brasileira de Dermatologia.
 
-“Uma característica do cabelo seco é o fato das escamas que compõem a camada externa dos fios abrirem-se mais facilmente, deixando o cabelo mais vulnerável aos agentes externos, como poluição, vento, sol e processos químicos, como as tinturas e os permanentes”.
+“Uma característica do cabelo seco é o fato de as escamas que compõem a camada externa dos fios abrirem-se mais facilmente, deixando o cabelo mais vulnerável aos agentes externos, como poluição, vento, sol e processos químicos, como as tinturas e os permanentes”.
 
 Já o ressecamento é um problema que pode afetar qualquer tipo de cabelo, do seco, misto, oleoso ao normal, é aquele que sofre os efeitos de agentes externos e em geral está recebendo pouca hidratação. O cabelo ressecado pode ter sido submetido a algum tipo de química ou pode estar saturado pelo uso constante de pranchas e secadores.
 
-No entanto, os dramas do cabelo seco e do ressecado são parecidas: volume fora de controle, com frizz, fios quebradiços, pouco brilho, pontas duplas e fios difíceis de pentear. Mas alguns cuidados básicos ajudam a domar as madeixas e torná-las bonitas e saudáveis. Confira a seguir.
+No entanto, os dramas do cabelo seco e do ressecado são parecidos: volume fora de controle, com frizz, fios quebradiços, pouco brilho, pontas duplas e fios difíceis de pentear. Mas alguns cuidados básicos ajudam a domar as madeixas e torná-las bonitas e saudáveis. Confira a seguir.
 
 ## Hidratantes
 
-Você pode até usar xampu e condicionador potentes, mas nem sempre isso é suficiente para ter cabelos saudáveis. Com tantas agressões externas, como sol, poluição e tratamentos químicos, a hidratação dos cabelos passou a ser fundamental na rotina de qualquer pessoa que deseje ter fios brilhantes e sedosos. Quem tem cabelo seco, deve usar e abusar das hidratações, já que a técnica ajuda a devolver aos fios secos a umidade que eles, por determinação genética, não tem.
+Você pode até usar xampu e condicionador potentes, mas nem sempre isso é suficiente para ter cabelos saudáveis. Com tantas agressões externas, como sol, poluição e tratamentos químicos, a hidratação dos cabelos passou a ser fundamental na rotina de qualquer pessoa que deseje ter fios brilhantes e sedosos. Quem tem cabelo seco deve usar e abusar das hidratações, já que a técnica ajuda a devolver aos fios secos a umidade que eles, por determinação genética, não têm.
 
 Angélica Pimenta explica que o procedimento deve ser feito com máscaras e soluções concentradas, nutritivas e umectantes. “Hoje existem produtos maravilhosos, enriquecidos com aminoácidos, ácidos graxos, proteína e queratina, o ideal é sempre usar produtos profissionais e com pH adequado”.
 
@@ -48,9 +48,9 @@ Os óleos essenciais para os cabelos são a última aposta dos grandes fabricant
 
 ## Corte mais frequente
 
-Todo cabelo precisa de corte pelo menos a cada três meses, mas os cabelos secos provavelmente precisarão encarar as tesoura com frequência ainda maior. “O corte deve ser feito sempre que as pontas estiverem danificadas, independente do tipo, pois pontas duplas, enfraquecidas e quebradiças não podem ser recuperadas”, explica Angélica Pimenta.
+Todo cabelo precisa de corte pelo menos a cada três meses, mas os cabelos secos provavelmente precisarão encarar a tesoura com frequência ainda maior. “O corte deve ser feito sempre que as pontas estiverem danificadas, independente do tipo, pois pontas duplas, enfraquecidas e quebradiças não podem ser recuperadas”, explica Angélica Pimenta.
 
-Quem tem cabelo seco vai se deparar com o problema mais rápido, já que o cabelo seco tem maior propensão ao desenvolvimento de problemas estéticos. A cabeleireira Marília Kikuchi complementa: “pontas saudáveis otimizam a hidratação, pois permitem que os hidratantes sejam absorvido de maneira mais eficiente”.
+Quem tem cabelo seco vai se deparar com o problema mais rápido, já que o cabelo seco tem maior propensão ao desenvolvimento de problemas estéticos. A cabeleireira Marília Kikuchi complementa: “pontas saudáveis otimizam a hidratação, pois permitem que os hidratantes sejam absorvidos de maneira mais eficiente”.
 
 ## Os melhores finalizadores
 
@@ -58,7 +58,7 @@ Quem tem cabelo seco vai se deparar com o problema mais rápido, já que o cabel
 
 ## Protetor solar
 
-Seja seu cabelo oleoso, seco ou normal, você precisará de um bom protetor solar. Você pode não notar, mas ele é um dos principais agressores do fio. O tricologista Valcinir Bedin, explica que o excesso de sol destrói as proteínas do fio de cabelo, detonando a cutícula do fio. O especialista recomenda o uso de leave-in que contenha o protetor contra a luz do sol.
+Seja seu cabelo oleoso, seco ou normal, você precisará de um bom protetor solar. Você pode não notar, mas ele é um dos principais agressores do fio. O tricologista Valcinir Bedin explica que o excesso de sol destrói as proteínas do fio de cabelo, detonando a cutícula do fio. O especialista recomenda o uso de leave-in que contenha o protetor contra a luz do sol.
 
 ## Xampu e condicionador específicos
 
@@ -66,11 +66,11 @@ Nada de pegar o xampu e o condicionador que estiverem mais à mão no chuveiro, 
 
 ## Perguntas frequentes sobre Cabelos secos com frizz
 
-**O que é cabelos secos com frizz?**
+**O que são cabelos secos com frizz?**
 O conceito de cabelos secos com frizz envolve abordagens personalizadas para resultados mais seguros e eficientes.
 
 **Quais os benefícios de cabelos secos com frizz?**
 Os benefícios incluem personalização, segurança e resultados mais consistentes a longo prazo.
 
-**Cabelos secos com frizz é indicada para todos?**
+**Cabelos secos com frizz são indicados para todos?**
 Com orientação de profissionais de saúde, a abordagem de cabelos secos com frizz pode ser adaptada para diferentes perfis.

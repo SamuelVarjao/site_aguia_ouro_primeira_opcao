@@ -20,9 +20,9 @@ Fonte de mais de 100 compostos ativos, vitaminas e sais minerais, o alho traz um
 
 O melhor de tudo é que é muito fácil colocar o alho na dieta e na alimentação diária. A melhor maneira de consumir o alho para aproveitar todas as suas propriedades medicinais é cru ou levemente cozido.
 
-O cozimento em temperaturas acima de 60o C destrói a alicina, reduzindo significativamente os benefícios do alho. Existe a opção de salpicar o alho sobre a salada ou então adicioná-lo a receitas cozidas tão logo elas tenham saído do fogo.
+O cozimento em temperaturas acima de 60 °C destrói a alicina, reduzindo significativamente os benefícios do alho. Existe a opção de salpicar o alho sobre a salada ou então adicioná-lo a receitas cozidas tão logo elas tenham saído do fogo.
 
-01\. A alicina, substância química que sai do dente de alho cru quando cortado ou esmagado é um antibiótico natural, muito eficaz na eliminação de bactérias.
+01\. A alicina, substância química que sai do dente de alho cru quando cortado ou esmagado, é um antibiótico natural, muito eficaz na eliminação de bactérias.
 
 02\. A alicina ajuda a reduzir os níveis de colesterol e triglicérides.
 
@@ -56,11 +56,11 @@ Fonte: Jetss
 
 ## Perguntas frequentes sobre Benefícios do alho
 
-**O que é benefícios do alho?**
+**O que são os benefícios do alho?**
 O conceito de benefícios do alho envolve abordagens personalizadas para resultados mais seguros e eficientes.
 
 **Quais os benefícios de benefícios do alho?**
 Os benefícios incluem personalização, segurança e resultados mais consistentes a longo prazo.
 
-**Benefícios do alho é indicada para todos?**
+**Os benefícios do alho valem para todos?**
 Com orientação de profissionais de saúde, a abordagem de benefícios do alho pode ser adaptada para diferentes perfis.

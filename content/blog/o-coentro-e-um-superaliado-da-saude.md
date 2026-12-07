@@ -40,5 +40,5 @@ O conceito de coentro benefícios para saúde envolve abordagens personalizadas 
 **Quais os benefícios de coentro benefícios para saúde?**
 Os benefícios incluem personalização, segurança e resultados mais consistentes a longo prazo.
 
-**Coentro benefícios para saúde é indicada para todos?**
+**Coentro: os benefícios para a saúde são indicados para todos?**
 Com orientação de profissionais de saúde, a abordagem de coentro benefícios para saúde pode ser adaptada para diferentes perfis.

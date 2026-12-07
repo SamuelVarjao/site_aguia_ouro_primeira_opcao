@@ -111,11 +111,11 @@ Entre em contato com a Farmácia Águia de Ouro para obter orientações persona
 
 ## Perguntas frequentes sobre Óleos essenciais
 
-**O que é óleos essenciais?**
+**O que são óleos essenciais?**
 O conceito de óleos essenciais envolve abordagens personalizadas para resultados mais seguros e eficientes.
 
 **Quais os benefícios de óleos essenciais?**
 Os benefícios incluem personalização, segurança e resultados mais consistentes a longo prazo.
 
-**Óleos essenciais é indicada para todos?**
+**Óleos essenciais são indicados para todos?**
 Com orientação de profissionais de saúde, a abordagem de óleos essenciais pode ser adaptada para diferentes perfis.

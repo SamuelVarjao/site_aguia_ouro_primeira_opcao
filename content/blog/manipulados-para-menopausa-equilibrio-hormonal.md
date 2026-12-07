@@ -73,7 +73,7 @@ O grande diferencial da farmácia de manipulação é justamente poder combinar 
 
 ### O que são hormônios bioidênticos manipulados?
 
-Os hormônios bioidênticos são substâncias com estrutura molecular idêntica à dos hormônios produzidos naturalmente pelo organismo feminino. Diferente dos hormônios sintéticos convencionais, eles são produzidos a partir de fontes vegetais e manipulados na farmácia conforme prescrição médica individualizada.
+Os hormônios bioidênticos são substâncias com estrutura molecular idêntica à dos hormônios produzidos naturalmente pelo organismo feminino. Diferentemente dos hormônios sintéticos convencionais, eles são produzidos a partir de fontes vegetais e manipulados na farmácia conforme prescrição médica individualizada.
 
 Estrogênio bioidêntico (estradiol), progesterona natural micronizada e DHEA são alguns dos exemplos mais comuns. A farmácia de manipulação pode desenvolver esses hormônios em cápsulas, cremes transdérmicos ou géis, de acordo com a preferência da paciente e a orientação do médico.
 

@@ -42,7 +42,7 @@ A seguir, os ativos com maior evidência científica para fortalecer as defesas 
 A vitamina C estimula a produção e a função dos glóbulos brancos, atua como antioxidante e contribui para a integridade da barreira mucosa. Em formulação manipulada, é possível definir a dose exata e a forma (ácido ascórbico, ascorbato de sódio ou vitamina C lipossomal). Saiba mais sobre os benefícios da [vitamina C manipulada no inverno](/blog/vitamina-c-manipulada-inverno-beneficios-doses/).
 
 **Vitamina D**
-Essencial para a ativação dos linfócitos T e para a produção de peptídeos antimicrobianos. A deficiência de vitamina D está diretamente associada a maior susceptibilidade a infecções respiratórias. A dose terapêutica varia de pessoa para pessoa — razão pela qual a manipulação personalizada, baseada em exame laboratorial, é a forma mais segura de suplementar.
+Essencial para a ativação dos linfócitos T e para a produção de peptídeos antimicrobianos. A deficiência de vitamina D está diretamente associada a maior suscetibilidade a infecções respiratórias. A dose terapêutica varia de pessoa para pessoa — razão pela qual a manipulação personalizada, baseada em exame laboratorial, é a forma mais segura de suplementar.
 
 **Zinco**
 O zinco é cofator de mais de 300 enzimas no organismo e tem papel central na maturação de células imunológicas. Em formulação manipulada, é possível combinar zinco com quercetina — um flavonoide que potencializa a entrada do mineral nas células.

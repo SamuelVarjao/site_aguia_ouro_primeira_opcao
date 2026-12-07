@@ -102,7 +102,7 @@ O extrato de própolis para imunidade é especialmente recomendado em situaçõe
 -   **Rotina com estresse elevado:** o estresse crônico suprime a imunidade, e o extrato de própolis para imunidade auxilia na manutenção das defesas naturais.
 -   **Prevenção sazonal:** especialmente em épocas de maior circulação de vírus, o uso preventivo do extrato de própolis para imunidade é uma estratégia eficaz e segura.
 
-Em qualquer um desses cenários, o extrato de própolis para imunidade se destaca pela versatilidade e segurança do uso. Diferente de medicamentos sintéticos, o extrato de própolis para imunidade atua de forma gradual e natural, respeitando o ritmo do organismo. Por isso, profissionais de saúde cada vez mais recomendam o extrato de própolis para imunidade como parte de um protocolo preventivo e integrativo, especialmente para quem busca alternativas naturais para manter a saúde em dia ao longo do ano.
+Em qualquer um desses cenários, o extrato de própolis para imunidade se destaca pela versatilidade e segurança do uso. Diferentemente de medicamentos sintéticos, o extrato de própolis para imunidade atua de forma gradual e natural, respeitando o ritmo do organismo. Por isso, profissionais de saúde cada vez mais recomendam o extrato de própolis para imunidade como parte de um protocolo preventivo e integrativo, especialmente para quem busca alternativas naturais para manter a saúde em dia ao longo do ano.
 
 ### Fortaleça sua imunidade com o extrato de própolis!
 
@@ -118,7 +118,7 @@ Cuide da sua imunidade com o que há de melhor na natureza!
 
 ### O que é extrato de própolis para imunidade?
 
-Extrato de própolis para imunidade é um suplemento natural rico em flavonoides e compostos fenólicos com ação antimicrobiana, anti-inflamatória e antioxidante que fortalece as defesas do organismo. Produzido pelas abelhas a partir de resinas vegetais, o extrato de própolis para imunidade é reconhecido pela medicina integrativa como um dos compostos naturais mais completos para a saúde imunológica.
+O extrato de própolis para imunidade é um suplemento natural rico em flavonoides e compostos fenólicos com ação antimicrobiana, anti-inflamatória e antioxidante que fortalece as defesas do organismo. Produzido pelas abelhas a partir de resinas vegetais, o extrato de própolis para imunidade é reconhecido pela medicina integrativa como um dos compostos naturais mais completos para a saúde imunológica.
 
 ### Quais os principais benefícios do extrato de própolis para imunidade?
 

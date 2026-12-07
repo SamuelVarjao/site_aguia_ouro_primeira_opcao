@@ -70,7 +70,7 @@ Uma coisa que dá para usar sem medo na preparação dos alimentos são especiar
 
 As frutas vermelhas também merecem destaque, visto que fornecem antocianinas, moléculas ativas com alto poder antioxidante e anti-inflamatório. Elas favorecem o equilíbrio celular e a redução do processo inflamatório característico do excesso de gordura no corpo.
 
-Se bater um desânimo no meio do caminho, lembre-se: alcançar o peso adequado e equilibrar os hábitos diários são essenciais não só para aparência física, mas também para promover saúde e prevenir doenças que comprometem a qualidade de vida.
+Se bater um desânimo no meio do caminho, lembre-se: alcançar o peso adequado e equilibrar os hábitos diários são essenciais não só para a aparência física, mas também para promover saúde e prevenir doenças que comprometem a qualidade de vida.
 
 ## Perguntas frequentes sobre Emagrecer sem dieta radical
 
@@ -80,5 +80,5 @@ O conceito de emagrecer sem dieta radical envolve abordagens personalizadas para
 **Quais os benefícios de emagrecer sem dieta radical?**
 Os benefícios incluem personalização, segurança e resultados mais consistentes a longo prazo.
 
-**Emagrecer sem dieta radical é indicada para todos?**
+**Emagrecer sem dieta radical é indicado para todos?**
 Com orientação de profissionais de saúde, a abordagem de emagrecer sem dieta radical pode ser adaptada para diferentes perfis.

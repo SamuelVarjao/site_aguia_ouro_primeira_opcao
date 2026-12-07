@@ -32,5 +32,5 @@ O conceito de suco de laranja no café da manhã envolve abordagens personalizad
 **Quais os benefícios de suco de laranja no café da manhã?**
 Os benefícios incluem personalização, segurança e resultados mais consistentes a longo prazo.
 
-**Suco de laranja no café da manhã é indicada para todos?**
+**Suco de laranja no café da manhã é indicado para todos?**
 Com orientação de profissionais de saúde, a abordagem de suco de laranja no café da manhã pode ser adaptada para diferentes perfis.

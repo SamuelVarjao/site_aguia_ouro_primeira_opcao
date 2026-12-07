@@ -40,9 +40,16 @@ export const BUSINESS = {
   },
 } as const;
 
-/** Blog (WordPress). Endereço absoluto por enquanto; o /blog/ interno é
- *  reescrito para o WordPress pelo next.config quando WORDPRESS_ORIGIN existe. */
-export const BLOG_URL = "https://farmaciaaguiadeouro.com.br/blog/";
+/**
+ * Blog. Caminho interno: os 78 posts do WordPress foram exportados para
+ * `content/blog/` e as páginas são geradas no build (ver `src/lib/blog.ts`).
+ * Era um endereço absoluto para o WordPress enquanto a migração não existia —
+ * o item "Blog" do menu e do rodapé sai daqui, e agora não deixa mais o site.
+ */
+export const BLOG_URL = "/blog/";
+
+/** Feed RSS do blog, gerado no build por src/app/blog/feed.xml/route.ts. */
+export const BLOG_FEED_URL = `${SITE_URL}/blog/feed.xml`;
 
 export const STORE_URL = "https://aguiadeouro.loja.pedidopago.com.br/";
 

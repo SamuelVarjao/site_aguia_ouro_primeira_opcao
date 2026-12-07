@@ -5,12 +5,14 @@
  * nativamente aqui.
  *
  * Já saíram: /quem-somos, /servicos, /contato, /politica-de-privacidade,
- * /termos-de-uso (reconstruídas). /necessidades, /produto, /produtos e
- * /topico não migram — o middleware de redirect (src/data/redirect-map-*)
- * cuida delas.
+ * /termos-de-uso (reconstruídas) e /blog (os 78 posts foram exportados para
+ * `content/blog/` e as páginas são geradas no build — ver `src/lib/blog.ts`).
+ * /necessidades, /produto, /produtos e /topico não migram — o middleware de
+ * redirect (src/data/redirect-map-*) cuida delas.
  *
- * Falta: /blog (78 posts, migração em andamento — enquanto não terminar,
- * `/blog/*` responde 404, já que WORDPRESS_ORIGIN está pausado no lado da
- * hospedagem).
+ * A lista está vazia: não há mais nada servido pelo WordPress. O maquinário
+ * de proxy em next.config.ts fica no lugar porque a decisão sobre hospedagem
+ * e domínio é de fora deste repositório — com a lista vazia ele simplesmente
+ * não gera rewrite nenhum.
  */
-export const WORDPRESS_PATHS = ["blog"] as const;
+export const WORDPRESS_PATHS = [] as const;

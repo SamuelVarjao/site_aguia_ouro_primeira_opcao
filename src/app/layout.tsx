@@ -6,7 +6,7 @@ import FloatingWhatsApp from "@/components/FloatingWhatsApp";
 import Footer from "@/components/Footer";
 import Nav from "@/components/Nav";
 import SiteInteractions from "@/components/SiteInteractions";
-import { BUSINESS, SITE_URL } from "@/lib/site";
+import { BLOG_FEED_URL, BUSINESS, SITE_URL } from "@/lib/site";
 import "./globals.css";
 
 /* Serifa editorial nos títulos, sans limpa no texto — mesma dupla da
@@ -41,7 +41,11 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: TITLE,
   description: DESCRIPTION,
-  alternates: { canonical: `${SITE_URL}/` },
+  alternates: {
+    canonical: `${SITE_URL}/`,
+    // Vira <link rel="alternate" type="application/rss+xml"> no <head>.
+    types: { "application/rss+xml": BLOG_FEED_URL },
+  },
   openGraph: {
     type: "website",
     locale: "pt_BR",

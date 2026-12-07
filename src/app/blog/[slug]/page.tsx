@@ -6,6 +6,8 @@ import FaleComFarmaceutica from "@/components/blog/FaleComFarmaceutica";
 import ImagemBlog from "@/components/blog/ImagemBlog";
 import PostsRelacionados from "@/components/blog/PostsRelacionados";
 import Trilha from "@/components/blog/Trilha";
+import JsonLd from "@/components/JsonLd";
+import { gerarBreadcrumb, noBlogPosting } from "@/lib/json-ld";
 import {
   CAMINHO_BLOG,
   capaAbsoluta,
@@ -21,7 +23,7 @@ import {
   todosOsPosts,
   type Post,
 } from "@/lib/blog";
-import { BUSINESS } from "@/lib/site";
+import { BLOG_FEED_URL, BUSINESS } from "@/lib/site";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -53,7 +55,10 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: titulo,
     description: post.seoDescricao,
-    alternates: { canonical: endereco },
+    alternates: {
+      canonical: endereco,
+      types: { "application/rss+xml": BLOG_FEED_URL },
+    },
     // noindex só onde o WordPress já marcava noindex — o campo vem do
     // frontmatter, que o exportador leu do robots do Rank Math.
     ...(post.noindex ? { robots: { index: false, follow: true } } : {}),
@@ -86,8 +91,37 @@ export default async function PostPage({ params }: Props) {
   const atualizadoDepois =
     dataCurta(post.atualizado) !== dataCurta(post.data);
 
+  const extrasJsonLd = [
+    noBlogPosting({
+      titulo: post.titulo,
+      descricao: post.seoDescricao,
+      url: canonical(caminhoDoPost(post.slug)),
+      imagem: capaAbsoluta(post),
+      publicadoEm: post.data,
+      atualizadoEm: post.atualizado,
+      secao: categoria?.nome,
+      // Só sai no JSON-LD se o nome for de uma farmacêutica cadastrada; vazio
+      // omite o campo, em vez de afirmar revisão que não existe.
+      revisadoPor: post.revisadoPor,
+    }),
+    gerarBreadcrumb([
+      { nome: "Blog", caminho: CAMINHO_BLOG },
+      ...(categoria
+        ? [
+            {
+              nome: categoria.nome,
+              caminho: caminhoDaCategoria(categoria.slug),
+            },
+          ]
+        : []),
+      { nome: post.titulo, caminho: caminhoDoPost(post.slug) },
+    ]),
+  ];
+
   return (
     <main>
+      <JsonLd extras={extrasJsonLd} />
+
       <article>
         <header className="pt-[calc(var(--nav-height)+1.75rem)] md:pt-[calc(var(--nav-height)+2.75rem)]">
           <div className="container-page">

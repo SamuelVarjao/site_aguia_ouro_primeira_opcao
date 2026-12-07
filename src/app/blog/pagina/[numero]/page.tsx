@@ -2,16 +2,20 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import CabecalhoBlog from "@/components/blog/CabecalhoBlog";
 import Listagem from "@/components/blog/Listagem";
+import JsonLd from "@/components/JsonLd";
+import { gerarBreadcrumb, noColecaoDoBlog } from "@/lib/json-ld";
 import {
   CAMINHO_BLOG,
   DESCRICAO_BLOG,
   caminhoDaListagem,
+  caminhoDoPost,
   canonical,
   fatiaDaPagina,
   todosOsPosts,
   totalDePaginas,
   tituloDaListagem,
 } from "@/lib/blog";
+import { BLOG_FEED_URL } from "@/lib/site";
 
 type Props = { params: Promise<{ numero: string }> };
 
@@ -42,7 +46,10 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     description: DESCRICAO_BLOG,
     // Canonical da própria página: apontar todas para /blog/ esconderia os
     // posts antigos do índice.
-    alternates: { canonical: canonical(caminhoDaListagem(pagina)) },
+    alternates: {
+      canonical: canonical(caminhoDaListagem(pagina)),
+      types: { "application/rss+xml": BLOG_FEED_URL },
+    },
     openGraph: {
       type: "website",
       locale: "pt_BR",
@@ -57,9 +64,31 @@ export default async function BlogPaginaPage({ params }: Props) {
   const { numero } = await params;
   const pagina = lerPagina(numero);
   const posts = todosOsPosts();
+  const daPagina = fatiaDaPagina(posts, pagina);
+
+  /* Página 2 em diante é uma coleção com @id próprio, parte do blog — e não
+     outro nó "Blog", que duplicaria a mesma entidade em sete endereços. */
+  const extrasJsonLd = [
+    noColecaoDoBlog({
+      nome: `Blog · página ${pagina}`,
+      descricao: DESCRICAO_BLOG,
+      url: canonical(caminhoDaListagem(pagina)),
+      itens: daPagina.map((post) => ({
+        url: canonical(caminhoDoPost(post.slug)),
+        titulo: post.titulo,
+        publicadoEm: post.data,
+      })),
+    }),
+    gerarBreadcrumb([
+      { nome: "Blog", caminho: CAMINHO_BLOG },
+      { nome: `Página ${pagina}`, caminho: caminhoDaListagem(pagina) },
+    ]),
+  ];
 
   return (
     <main>
+      <JsonLd extras={extrasJsonLd} />
+
       <CabecalhoBlog
         trilha={[
           { nome: "Início", caminho: "/" },
@@ -72,7 +101,7 @@ export default async function BlogPaginaPage({ params }: Props) {
       />
 
       <Listagem
-        posts={fatiaDaPagina(posts, pagina)}
+        posts={daPagina}
         pagina={pagina}
         totalDePaginas={totalDePaginas(posts.length)}
         caminho={caminhoDaListagem}

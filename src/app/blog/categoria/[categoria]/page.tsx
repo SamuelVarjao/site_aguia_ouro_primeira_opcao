@@ -2,11 +2,14 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import CabecalhoBlog from "@/components/blog/CabecalhoBlog";
 import Listagem from "@/components/blog/Listagem";
+import JsonLd from "@/components/JsonLd";
+import { gerarBreadcrumb, noColecaoDoBlog } from "@/lib/json-ld";
 import {
   CAMINHO_BLOG,
   caminhoDaCategoria,
   canonical,
   categoriaPorSlug,
+  caminhoDoPost,
   categorias,
   fatiaDaPagina,
   postsDaCategoria,
@@ -50,9 +53,29 @@ export default async function CategoriaPage({ params }: Props) {
   if (!categoria) notFound();
 
   const posts = postsDaCategoria(categoria.slug);
+  const daPagina = fatiaDaPagina(posts, 1);
+
+  const extrasJsonLd = [
+    noColecaoDoBlog({
+      nome: categoria.nome,
+      descricao: categoria.descricao,
+      url: canonical(caminhoDaCategoria(categoria.slug)),
+      itens: daPagina.map((post) => ({
+        url: canonical(caminhoDoPost(post.slug)),
+        titulo: post.titulo,
+        publicadoEm: post.data,
+      })),
+    }),
+    gerarBreadcrumb([
+      { nome: "Blog", caminho: CAMINHO_BLOG },
+      { nome: categoria.nome, caminho: caminhoDaCategoria(categoria.slug) },
+    ]),
+  ];
 
   return (
     <main>
+      <JsonLd extras={extrasJsonLd} />
+
       <CabecalhoBlog
         trilha={[
           { nome: "Início", caminho: "/" },
@@ -65,7 +88,7 @@ export default async function CategoriaPage({ params }: Props) {
       />
 
       <Listagem
-        posts={fatiaDaPagina(posts, 1)}
+        posts={daPagina}
         pagina={1}
         totalDePaginas={totalDePaginas(posts.length)}
         caminho={(pagina) => caminhoDaCategoria(categoria.slug, pagina)}
